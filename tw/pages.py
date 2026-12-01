@@ -66,6 +66,24 @@ def foot_links(lang="zh"):
     return f'<p><small><a href="{HOME}about/">{about}</a> · <a href="{HOME}privacy/">{privacy}</a></small></p>\n'
 
 
+MORE_HEAD = {"zh": "其他店家的菜單", "en": "Other menus in English", "ja": "ほかのお店のメニュー", "ko": "다른 가게 메뉴"}
+
+
+def more_links(lang, lst, slug, langs=()):
+    """Links to the other pages of the same language, at the foot of a shop or chain page (2026-12-01). Google re-reads
+    pages it already shows, but they linked only the list page, so it never met the newer pages (Search Console: no
+    referring page, URL unknown to Google). lst is (slug, name) in the order that language's list page shows; langs are
+    the languages with a list page, linked from the Chinese pages."""
+    pre = f"{SITE_URL}/" + ("" if lang == "zh" else f"{lang}/")
+    links = " · ".join(f'<a href="{pre}{s}/">{esc(n)}</a>' for s, n in lst if s != slug)
+    if not links:
+        return ""
+    out = f"<h2>{MORE_HEAD[lang]}</h2>\n<p>{links}</p>\n"
+    if langs:
+        out += "<p>外語版：" + " · ".join(f'<a href="{SITE_URL}/{l}/">{LANG[l]}</a>' for l in langs) + "</p>\n"
+    return out
+
+
 def is_shop(rec):
     """A restaurant's own menu, either sent to us (store_provided) or posted on its own page (store_posted):
     one date, no daily re-check."""
@@ -269,7 +287,7 @@ LANG_INDEX = {
 }
 
 
-def shop_page(rec):
+def shop_page(rec, more=""):
     """The menu typed from what the restaurant sent, with the names it prints in other languages; no photo."""
     name, day = rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
@@ -319,10 +337,10 @@ def shop_page(rec):
             + "".join(rows) + "</tbody></table></div>\n"
             + f"<p><small>{foot}</small></p>\n"
             + f"<p><small>Menu Check 不是{esc(name)}的官方網站，跟店家沒有合作關係。</small></p>\n"
-            + foot_links() + f"</main>{GOAT}</body></html>\n")
+            + more + foot_links() + f"</main>{GOAT}</body></html>\n")
 
 
-def shop_page_lang(rec, lang):
+def shop_page_lang(rec, lang, more=""):
     """The same menu in a visitor's language: the shop's own dish name, the Chinese to point at, the price."""
     items = [it for s in rec["sections"] for it in s["items"]]
     t, slug = lang_text(lang, rec, len(items)), rec["slug"]
@@ -366,7 +384,7 @@ def shop_page_lang(rec, lang):
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr>'
             + "".join(f"<th>{esc(h)}</th>" for h in t["th"]) + "</tr></thead>\n<tbody>" + "".join(rows)
             + "</tbody></table></div>\n"
-            + f"<p><small>{esc(t['foot'])}</small></p>\n" + foot_links(lang) + f"</main>{order}{GOAT}</body></html>\n")
+            + f"<p><small>{esc(t['foot'])}</small></p>\n" + more + foot_links(lang) + f"</main>{order}{GOAT}</body></html>\n")
 
 
 def lang_index(lang, recs):
@@ -382,9 +400,9 @@ def lang_index(lang, recs):
             + f"<p><small>{esc(t['foot'])}</small></p>\n" + foot_links(lang) + f"</main>{GOAT}</body></html>\n")
 
 
-def chain_page(rec):
+def chain_page(rec, more=""):
     if is_shop(rec):
-        return shop_page(rec)
+        return shop_page(rec, more)
     lists, name, day = rec["price_lists"], rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
     has_nut = any(it.get("nutrition") for it in items)
@@ -429,23 +447,25 @@ def chain_page(rec):
             + f"<h2>官網上的其他說明</h2><ul>{notes}</ul>\n<p><small>{esc(rec.get('notes_zh', ''))}</small></p>\n"
             + "<p><small>本頁每天自動對官網重查一次；只轉成文字，不放店家照片。發現價格跟門市不同，歡迎告訴我們。</small></p>\n"
             + f"<p><small>Menu Check 不是{esc(name)}的官方網站，跟品牌沒有合作關係。</small></p>\n"
-            + foot_links() + f"</main>{GOAT}</body></html>\n")
+            + more + foot_links() + f"</main>{GOAT}</body></html>\n")
 
 
 def build(root):
     root = Path(root)
     docs = root / "docs"
     recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((root / "data").glob("*.json"))]
+    by_lang = {l: [r for r in recs if l in page_langs(r)] for l in LANG}
+    zh_list, with_list = [(r["slug"], r["name_zh"]) for r in recs], [l for l in LANG if by_lang[l]]
     for rec in recs:
         out = docs / rec["slug"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(chain_page(rec), encoding="utf-8", newline="\n")
-    by_lang = {l: [r for r in recs if l in page_langs(r)] for l in LANG}
+        out.write_text(chain_page(rec, more_links("zh", zh_list, rec["slug"], with_list)), encoding="utf-8", newline="\n")
     for lang, lrecs in by_lang.items():
+        l_list = [(r["slug"], r[f"name_{lang}"]) for r in lrecs]
         for rec in lrecs:
             out = docs / lang / rec["slug"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(shop_page_lang(rec, lang), encoding="utf-8", newline="\n")
+            out.write_text(shop_page_lang(rec, lang, more_links(lang, l_list, rec["slug"])), encoding="utf-8", newline="\n")
         if lrecs:
             (docs / lang / "index.html").write_text(lang_index(lang, lrecs), encoding="utf-8", newline="\n")
     lang_links = " · ".join(f'<a href="{l}/" hreflang="{l}" lang="{l}">{LANG[l]}</a>' for l in LANG if by_lang[l])
