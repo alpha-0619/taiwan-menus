@@ -438,6 +438,9 @@
  ],
  "auto": "watch",
  "watch": {
-  "https://www.sweetriceball.tw/menu.html": "b13e792f5c2afeff13e55a56e2cb6f0cc55a5165fedb8e21b9c449ab74e29c7d"
+  "https://www.sweetriceball.tw/menu.html": "b13e792f5c2afeff13e55a56e2cb6f0cc55a5165fedb8e21b9c449ab74e29c7d",
+  "https://www.sweetriceball.tw/assets/images/s-101556496-558x1196.jpg": "06390c420e41d20cf9d90639e6d948795badde82c586a858fe60e9d6d7aad34f",
+  "https://www.sweetriceball.tw/assets/images/s-101556497-560x1193.jpg": "ef66c66639dc19fa52645779c5d03a9cb771590a9429df93ce6c93257286eb5d",
+  "https://www.sweetriceball.tw/assets/images/s-101556498-560x1200.jpg": "0571e35f780624c7973f8b8e8bff703889847e7a58042bff334213b5f0163386"
  }
 }
