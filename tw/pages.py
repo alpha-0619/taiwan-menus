@@ -259,6 +259,13 @@ def price_buttons(p, lang, zh):
 # The shop's service charge, worked out for each price of a section the shop says it applies to (2026-12-02).
 SVC = {"zh": "含服務費約 {n:,} 元", "en": "≈ NT${n:,} with the {pct}% service charge",
        "ja": "サービス料{pct}%込みで約{n:,}台湾ドル", "ko": "서비스 요금 {pct}% 포함 약 {n:,} 대만 달러"}
+# What the daily bot does with a menu from the shop's own website (update.py: OFFICIAL re-reads it, WATCHED compares).
+AUTO = {"parse": {"zh": "本頁每天自動對官網重讀一次，價錢變了會跟著改；讀不到時保留上一次的資料，查證日期也不動。",
+                  "en": "We re-read the shop's website every day and follow its price changes; on a day it cannot be "
+                        "read, the last data and its check date stay.",
+                  "ja": "お店のサイトを毎日読み直し、料金が変われば反映します。読めなかった日は前回のデータと確認日のままです。",
+                  "ko": "가게 사이트를 매일 다시 읽고 가격이 바뀌면 반영합니다. 읽지 못한 날은 이전 데이터와 확인 날짜가 그대로입니다."},
+        "watch": {"zh": "本頁每天自動確認官網的菜單圖有沒有換；換了要人重新看圖抄，在那之前保留上一次的資料，查證日期也不動。"}}
 OWN_PAGE = {"en": "The shop's own English menu page", "ja": "お店の日本語メニューページ", "ko": "가게의 한국어 메뉴 페이지"}
 SVC_QUOTE = {"en": ". It says: “{q}”", "ja": "。お店のページの記載：「{q}」", "ko": ". 가게 페이지 안내: “{q}”"}
 SVC_CARD = {"en": "The shop adds a {pct}% service charge to the dishes marked with it on the menu.",
@@ -431,6 +438,7 @@ def shop_page(rec, more=""):
             + (f"（店家寫的{'、'.join(langs)}文）" if langs else "") + "</th><th>價格（新台幣）</th></tr></thead>\n<tbody>"
             + "".join(rows) + "</tbody></table></div>\n"
             + f"<p><small>{foot}</small></p>\n"
+            + (f"<p><small>{esc(AUTO[rec['auto']]['zh'])}</small></p>\n" if rec.get("auto") else "")
             + f"<p><small>Menu Check 不是{esc(name)}的官方網站，跟店家沒有合作關係。</small></p>\n"
             + more + foot_links() + f"</main>{GOAT}</body></html>\n")
 
@@ -492,7 +500,9 @@ def shop_page_lang(rec, lang, more=""):
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr>'
             + "".join(f"<th>{esc(h)}</th>" for h in t["th"]) + "</tr></thead>\n<tbody>" + "".join(rows)
             + "</tbody></table></div>\n"
-            + f"<p><small>{esc(t['foot'])}</small></p>\n" + more + foot_links(lang) + f"</main>{order}{GOAT}</body></html>\n")
+            + f"<p><small>{esc(t['foot'])}</small></p>\n"
+            + (f"<p><small>{esc(AUTO[rec['auto']][lang])}</small></p>\n" if rec.get("auto") else "")
+            + more + foot_links(lang) + f"</main>{order}{GOAT}</body></html>\n")
 
 
 def lang_index(lang, recs):
