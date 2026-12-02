@@ -1,0 +1,303 @@
+{
+ "kind": "official_site",
+ "slug": "wumamii-beef-noodles",
+ "name_zh": "門前隱味牛肉麵",
+ "name_en": "Wumamii Beef Noodles",
+ "name_ja": "門前隱味 WUMAMII",
+ "name_ko": "門前隱味 WUMAMII",
+ "city": "台北",
+ "branches": [
+  {
+   "name_zh": "西門漢口店",
+   "name_en": "Ximen Hankou",
+   "name_ja": "西門漢口店",
+   "name_ko": "시먼 한커우점",
+   "address": "台北市萬華區漢口街二段20巷7號",
+   "phone": "02-2331-1393",
+   "hours": "每日 12:00–21:00；最後點餐20:30"
+  },
+  {
+   "name_zh": "台中舊城店",
+   "name_en": "Taichung Old Town",
+   "name_ja": "台中舊城店",
+   "name_ko": "타이중 구도심점",
+   "address": "台中市中區大誠街15號",
+   "phone": "04-2229-7866",
+   "hours": "週一、二、三、五 11:30–14:00、17:00–20:00；週六、日 11:30–20:00；週四公休"
+  },
+  {
+   "name_zh": "三重空軍一村店",
+   "name_en": "Sanchong Air Force Village No. 1",
+   "name_ja": "三重空軍一村店",
+   "name_ko": "싼충 공군일촌점",
+   "address": "新北市三重區正義南路86巷30號（空軍三重一村園區內）",
+   "hours": "每日 12:00–21:00；最後點餐20:00"
+  }
+ ],
+ "source_url": "https://www.wumamii.com.tw/menu.php",
+ "source_url_en": "https://www.wumamii.com.tw/menu.php?lang=en",
+ "source_url_ja": "https://www.wumamii.com.tw/menu.php?lang=ja",
+ "source_url_ko": "https://www.wumamii.com.tw/menu.php?lang=ko",
+ "service": {
+  "pct": 10,
+  "where_zh": "西門漢口店、台中舊城店",
+  "quote_zh": "價格另加10%服務費",
+  "quote_en": "A 10% service charge is added to listed prices.",
+  "quote_ja": "表示価格に別途10%のサービス料がかかります。",
+  "quote_ko": "표시 가격에 10% 서비스 요금이 별도로 추가됩니다."
+ },
+ "provided": "官網有中文、English、日本語、한국어 四種菜單頁，表格裡的英日韓文菜名是店家自己寫的；三重空軍一村店官網只寫套餐 NT$499 起",
+ "info_checked": "2026-12-02",
+ "first_seen": "2026-12-02",
+ "changed": "2026-12-02",
+ "checked": "2026-12-02",
+ "sections": [
+  {
+   "name": "牛肉麵套餐（西門漢口店、台中舊城店內用）",
+   "name_en": "Beef noodle sets (dine-in · Ximen Hankou / Taichung Old Town)",
+   "name_ja": "牛肉麺セット（DINE-IN · 西門漢口店／台中舊城店）",
+   "name_ko": "우육면 세트 (DINE-IN · 시먼 한커우점 / 타이중 구도심점)",
+   "service": true,
+   "items": [
+    {
+     "name_zh": "夢幻組合 半筋半肉牛肉麵（原味）",
+     "name_en": "Dream set · Half-tendon, half-beef noodles",
+     "name_ja": "夢幻セット 半筋半肉牛肉麺",
+     "name_ko": "드림 세트 반힘줄 반고기 우육면",
+     "note": "附酸菜・台式小菜・飲品",
+     "note_en": "With suancai, a Taiwanese side & a drink",
+     "note_ja": "酸菜・台湾式おかず・ドリンク付き",
+     "note_ko": "쏸차이·대만식 반찬·음료 포함",
+     "prices": {
+      "單價": 459
+     }
+    },
+    {
+     "name_zh": "夢幻組合 半筋半肉牛肉麵（麻辣）",
+     "name_en": "Dream set · Half-tendon, half-beef noodles, mala",
+     "name_ja": "夢幻セット 半筋半肉牛肉麺（麻辣）",
+     "name_ko": "드림 세트 반힘줄 반고기 우육면 (마라)",
+     "note": "附酸菜・台式小菜・飲品",
+     "note_en": "With suancai, a Taiwanese side & a drink",
+     "note_ja": "酸菜・台湾式おかず・ドリンク付き",
+     "note_ko": "쏸차이·대만식 반찬·음료 포함",
+     "prices": {
+      "單價": 489
+     }
+    },
+    {
+     "name_zh": "盛夏組合 半筋半肉牛肉麵（原味）",
+     "name_en": "Midsummer set · Half-tendon, half-beef noodles",
+     "name_ja": "盛夏セット 半筋半肉牛肉麺",
+     "name_ko": "한여름 세트 반힘줄 반고기 우육면",
+     "note": "附酸菜・芒果青・飲品",
+     "note_en": "With suancai, pickled green mango & a drink",
+     "note_ja": "酸菜・芒果青・ドリンク付き",
+     "note_ko": "쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 399
+     }
+    },
+    {
+     "name_zh": "盛夏組合 半筋半肉牛肉麵（麻辣）",
+     "name_en": "Midsummer set · Half-tendon, half-beef noodles, mala",
+     "name_ja": "盛夏セット 半筋半肉牛肉麺（麻辣）",
+     "name_ko": "한여름 세트 반힘줄 반고기 우육면 (마라)",
+     "note": "附酸菜・芒果青・飲品",
+     "note_en": "With suancai, pickled green mango & a drink",
+     "note_ja": "酸菜・芒果青・ドリンク付き",
+     "note_ko": "쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 429
+     }
+    },
+    {
+     "name_zh": "盛夏組合 牛筋麵（原味）",
+     "name_en": "Midsummer set · Beef tendon noodles",
+     "name_ja": "盛夏セット 牛すじ麺",
+     "name_ko": "한여름 세트 소힘줄면",
+     "note": "附酸菜・芒果青・飲品",
+     "note_en": "With suancai, pickled green mango & a drink",
+     "note_ja": "酸菜・芒果青・ドリンク付き",
+     "note_ko": "쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 359
+     }
+    },
+    {
+     "name_zh": "盛夏組合 牛筋麵（麻辣）",
+     "name_en": "Midsummer set · Beef tendon noodles, mala",
+     "name_ja": "盛夏セット 牛すじ麺（麻辣）",
+     "name_ko": "한여름 세트 소힘줄면 (마라)",
+     "note": "附酸菜・芒果青・飲品",
+     "note_en": "With suancai, pickled green mango & a drink",
+     "note_ja": "酸菜・芒果青・ドリンク付き",
+     "note_ko": "쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 389
+     }
+    },
+    {
+     "name_zh": "盛夏組合 三寶牛肉麵（原味）",
+     "name_en": "Midsummer set · Trio beef noodles",
+     "name_ja": "盛夏セット 三宝牛肉麺",
+     "name_ko": "한여름 세트 삼보 우육면",
+     "note": "牛肚・牛筋・牛肉｜附酸菜・芒果青・飲品",
+     "note_en": "Tripe, tendon & beef · with suancai, pickled green mango & a drink",
+     "note_ja": "ハチノス・牛すじ・牛肉｜酸菜・芒果青・ドリンク付き",
+     "note_ko": "소 양·힘줄·고기 | 쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 419
+     }
+    },
+    {
+     "name_zh": "盛夏組合 三寶牛肉麵（麻辣）",
+     "name_en": "Midsummer set · Trio beef noodles, mala",
+     "name_ja": "盛夏セット 三宝牛肉麺（麻辣）",
+     "name_ko": "한여름 세트 삼보 우육면 (마라)",
+     "note": "牛肚・牛筋・牛肉｜附酸菜・芒果青・飲品",
+     "note_en": "Tripe, tendon & beef · with suancai, pickled green mango & a drink",
+     "note_ja": "ハチノス・牛すじ・牛肉｜酸菜・芒果青・ドリンク付き",
+     "note_ko": "소 양·힘줄·고기 | 쏸차이·망고칭·음료 포함",
+     "prices": {
+      "單價": 449
+     }
+    }
+   ]
+  },
+  {
+   "name": "台味組合（西門漢口店、台中舊城店內用）",
+   "name_en": "Taiwanese side-dish platters (dine-in · Ximen Hankou / Taichung Old Town)",
+   "name_ja": "台湾式おかず盛り合わせ（DINE-IN · 西門漢口店／台中舊城店）",
+   "name_ko": "대만식 반찬 모둠 (DINE-IN · 시먼 한커우점 / 타이중 구도심점)",
+   "service": true,
+   "items": [
+    {
+     "name_zh": "台味組合 5式小菜",
+     "name_en": "Side-dish platter · 5 kinds",
+     "name_ja": "おかず盛り合わせ 5品",
+     "name_ko": "대만식 반찬 모둠 5가지",
+     "note": "麻辣爆破・豆干・豬皮・春雨・小梅姐",
+     "note_en": "Mala duck blood · Pressed tofu · Braised pork skin · Spicy glass noodles · Plum-cured tomato",
+     "note_ja": "麻辣鴨血・押し豆腐・豚皮の煮込み・ピリ辛春雨・トマトの梅漬け",
+     "note_ko": "마라 오리 선지 · 건두부 · 돼지껍질 조림 · 매운 당면(춘위) · 매실 토마토",
+     "prices": {
+      "單價": 199
+     }
+    },
+    {
+     "name_zh": "台味組合 3式小菜",
+     "name_en": "Side-dish platter · 3 kinds",
+     "name_ja": "おかず盛り合わせ 3品",
+     "name_ko": "대만식 반찬 모둠 3가지",
+     "note": "麻辣爆破・豆干・豬皮",
+     "note_en": "Mala duck blood · Pressed tofu · Braised pork skin",
+     "note_ja": "麻辣鴨血・押し豆腐・豚皮の煮込み",
+     "note_ko": "마라 오리 선지 · 건두부 · 돼지껍질 조림",
+     "prices": {
+      "單價": 99
+     }
+    },
+    {
+     "name_zh": "台味組合 4式小菜",
+     "name_en": "Side-dish platter · 4 kinds",
+     "name_ja": "おかず盛り合わせ 4品",
+     "name_ko": "대만식 반찬 모둠 4가지",
+     "note": "麻辣爆破・豆干・春雨・酸菜牛肚",
+     "note_en": "Mala duck blood · Pressed tofu · Spicy glass noodles · Beef tripe & suancai",
+     "note_ja": "麻辣鴨血・押し豆腐・ピリ辛春雨・酸菜と牛ハチノス",
+     "note_ko": "마라 오리 선지 · 건두부 · 매운 당면(춘위) · 쏸차이 소 양",
+     "prices": {
+      "單價": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "牛肉麵單點（西門漢口店、台中舊城店）",
+   "name_en": "À la carte (Ximen Hankou / Taichung Old Town)",
+   "name_ja": "単品（西門漢口店／台中舊城店）",
+   "name_ko": "단품 (시먼 한커우점 / 타이중 구도심점)",
+   "service": true,
+   "items": [
+    {
+     "name_zh": "牛肉麵單點（原味半筋半肉）",
+     "name_en": "Half-tendon, half-beef noodles à la carte",
+     "name_ja": "半筋半肉牛肉麺（単品）",
+     "name_ko": "반힘줄 반고기 우육면 단품",
+     "prices": {
+      "單價": 279
+     }
+    }
+   ]
+  },
+  {
+   "name": "三重空軍一村店",
+   "name_en": "Sanchong Air Force Village No. 1",
+   "name_ja": "三重空軍一村店",
+   "name_ko": "싼충 공군일촌점",
+   "items": [
+    {
+     "name_zh": "牛肉麵套餐",
+     "name_en": "Beef noodle set",
+     "name_ja": "牛肉麺セット",
+     "name_ko": "우육면 세트",
+     "note": "套餐包含：牛肉麵、豆干、酸菜春雨、甜在心",
+     "note_en": "Set includes beef noodles, pressed tofu (豆干), Suancai Chunyu (酸菜春雨), and Tian Zai Xin (甜在心).",
+     "note_ja": "セット内容：牛肉麺、豆干（押し豆腐）、酸菜春雨、甜在心。",
+     "note_ko": "세트 구성: 우육면, 두간(豆干·대만식 눌린 두부), 쏸차이춘위(酸菜春雨), 톈짜이신(甜在心).",
+     "prices": {
+      "起": 499
+     }
+    }
+   ]
+  },
+  {
+   "name": "伴手禮（西門漢口店、台中舊城店限定）",
+   "name_en": "Souvenirs to take home (Ximen Hankou / Taichung Old Town only)",
+   "name_ja": "おみやげ（西門漢口店／台中舊城店限定）",
+   "name_ko": "기념품 (시먼 한커우점／타이중 구도심점 한정)",
+   "items": [
+    {
+     "name_zh": "台酒麻辣乾拌麵 4入",
+     "name_en": "台酒麻辣乾拌麵 (TTL spicy dry noodles), 4-pack",
+     "name_ja": "台酒麻辣乾拌麵（ジン香る麻辣まぜ麺）4袋入り",
+     "name_ko": "台酒麻辣乾拌麵 (진 향 마라 비빔면) 4개입",
+     "note": "淨重116g",
+     "note_en": "Net wt. 116 g",
+     "note_ja": "内容量116g",
+     "note_ko": "중량 116g",
+     "prices": {
+      "單價": 220
+     }
+    }
+   ]
+  },
+  {
+   "name": "宅配預訂（官網訂購）",
+   "items": [
+    {
+     "name_zh": "饗念燉煮牛肉鍋2.0",
+     "note": "附細麵",
+     "prices": {
+      "單價": 1080
+     }
+    },
+    {
+     "name_zh": "重慶另一邊之酸菜白肉鍋1.5代",
+     "note": "酸白菜、豚骨湯底、松阪豬、可芋不可求；蔬菜與麵條自備",
+     "prices": {
+      "單價": 1193
+     }
+    },
+    {
+     "name_zh": "豆干界霸主",
+     "note": "350公克，約15塊豆干切片",
+     "prices": {
+      "單價": 150
+     }
+    }
+   ]
+  }
+ ]
+}

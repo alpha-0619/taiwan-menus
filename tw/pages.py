@@ -27,11 +27,17 @@ def esc(s):
 
 
 def cell(p):
-    """{'中': 35, '大': 40} -> '中 35 大 40'; {'單價': 50} -> '50'; {'單片': 80} -> '80／單片'; {'加價': 10} -> '+10'."""
+    """{'中': 35, '大': 40} -> '中 35 大 40'; {'單價': 50} -> '50'; {'單片': 80} -> '80／單片'; {'加價': 10} -> '+10';
+    {'起': 499} -> '499 起' (a starting price, as a shop's own site prints 'NT$499 起')."""
     if not p:
         return "—"
-    return " ".join(f"{v}" if k == "單價" else f"+{v}" if k == "加價" else f"{k} {v}" if k in ("小", "中", "大", "M", "L")
-                    else f"{v}／{k}" for k, v in p.items())
+    return " ".join(f"{v}" if k == "單價" else f"+{v}" if k == "加價" else f"{v} 起" if k == "起"
+                    else f"{k} {v}" if k in ("小", "中", "大", "M", "L") else f"{v}／{k}" for k, v in p.items())
+
+
+def with_service(v, pct):
+    """A price with the shop's service charge added, to the nearest dollar (half up): 459 at 10% -> 505."""
+    return (v * (100 + pct) + 50) // 100
 
 
 def price_range(price_dicts):
@@ -85,18 +91,29 @@ def more_links(lang, lst, slug, langs=()):
 
 
 def is_shop(rec):
-    """A restaurant's own menu, either sent to us (store_provided) or posted on its own page (store_posted):
-    one date, no daily re-check."""
-    return rec.get("kind") in ("store_provided", "store_posted")
+    """A restaurant's own menu, either sent to us (store_provided), posted on its own social page (store_posted) or
+    printed on its own website (official_site, typed out by hand from the menu page): one date, no daily re-check."""
+    return rec.get("kind") in ("store_provided", "store_posted", "official_site")
 
 
 def is_posted(rec):
     return rec.get("kind") == "store_posted"
 
 
+def is_official(rec):
+    return rec.get("kind") == "official_site"
+
+
 def shop_dated(rec):
-    """'店家 2026-10-25 提供' for a menu the shop sent us; '店家公布，2026-10-26 查證' for one it posted itself."""
+    """'店家 2026-10-25 提供' for a menu the shop sent us; '店家公布，2026-10-26 查證' for one it posted itself;
+    '官網菜單，2026-12-02 查證' for one typed from its own website."""
+    if is_official(rec):
+        return f"官網菜單，{rec['checked']} 查證"
     return f"店家公布，{rec['checked']} 查證" if is_posted(rec) else f"店家 {rec['checked']} 提供"
+
+
+def has_service(rec):
+    return any(s.get("service") for s in rec["sections"])
 
 
 OTHER_NAMES = (("name_en", "en", "英"), ("name_ja", "ja", "日"), ("name_ko", "ko", "韓"))
@@ -178,11 +195,26 @@ ORDER_JS = """(function () {
 })();"""
 
 
+def lang_sections(rec, lang):
+    """The sections a page in this language shows. A menu from the shop's own website: the sections whose every dish
+    the shop itself named in that language (its foreign-language menu pages leave out what it sells only to people in
+    Taiwan, such as home delivery); a section named for only some dishes is an error. Any other menu: all sections."""
+    if not is_official(rec):
+        return rec["sections"]
+    out = []
+    for s in rec["sections"]:
+        named = [bool(it.get(f"name_{lang}")) for it in s["items"]]
+        if all(named):
+            out.append(s)
+        elif any(named):
+            raise ValueError(f"{rec['slug']}: section {s['name']!r} has {lang} names for only some dishes")
+    return out
+
+
 def page_langs(rec):
     """Languages the shop gave every dish name in, for shops whose own name and city we have in that language."""
-    items = [it for s in rec["sections"] for it in s["items"]]
-    return [l for l in LANG if is_shop(rec) and rec.get(f"name_{l}") and rec["city"] in CITY
-            and all(it.get(f"name_{l}") for it in items)]
+    return [l for l in LANG if is_shop(rec) and rec.get(f"name_{l}") and rec["city"] in CITY and lang_sections(rec, l)
+            and all(it.get(f"name_{l}") for s in lang_sections(rec, l) for it in s["items"])]
 
 
 def alts(rec):
@@ -201,6 +233,8 @@ def cell_lang(p, lang):
         n = re.fullmatch(r"(\d+)個", k)
         if k == "單價":
             out.append(f"{v}")
+        elif k == "起":
+            out.append({"en": f"from {v}", "ja": f"{v}から", "ko": f"{v}부터"}[lang])
         elif k in SIZE[lang]:
             out.append(f"{SIZE[lang][k]} {v}")
         elif n:
@@ -217,21 +251,59 @@ def price_buttons(p, lang, zh):
     shows the staff ('牛肉麵（大）')."""
     if not p:
         return "—"
-    return "".join(f'<button type="button" class="add" data-zh="{esc(zh if k == "單價" else f"{zh}（{k}）")}" '
+    return "".join(f'<span>{esc(cell_lang({k: v}, lang))}</span>' if k == "起"  # a starting price is not an order line
+                   else f'<button type="button" class="add" data-zh="{esc(zh if k == "單價" else f"{zh}（{k}）")}" '
                    f'data-p="{v}">+ {esc(cell_lang({k: v}, lang))}</button>' for k, v in p.items())
+
+
+# The shop's service charge, worked out for each price of a section the shop says it applies to (2026-12-02).
+SVC = {"zh": "含服務費約 {n:,} 元", "en": "≈ NT${n:,} with the {pct}% service charge",
+       "ja": "サービス料{pct}%込みで約{n:,}台湾ドル", "ko": "서비스 요금 {pct}% 포함 약 {n:,} 대만 달러"}
+OWN_PAGE = {"en": "The shop's own English menu page", "ja": "お店の日本語メニューページ", "ko": "가게의 한국어 메뉴 페이지"}
+SVC_QUOTE = {"en": ". It says: “{q}”", "ja": "。お店のページの記載：「{q}」", "ko": ". 가게 페이지 안내: “{q}”"}
+SVC_CARD = {"en": "The shop adds a {pct}% service charge to the dishes marked with it on the menu.",
+            "ja": "メニューでサービス料の表示がある料理には、お店が{pct}%のサービス料を加えます。",
+            "ko": "메뉴에 서비스 요금이 표시된 메뉴에는 가게가 {pct}% 서비스 요금을 더합니다."}
+
+
+def service_line(p, pct, lang):
+    """'<br><small>含服務費約 505 元</small>' under the prices of a section with a service charge; '' otherwise."""
+    vals = [v for k, v in (p or {}).items() if k not in ("加價", "起")]
+    if not pct or not vals:
+        return ""
+    return "<br><small>" + " ／ ".join(esc(SVC[lang].format(n=with_service(v, pct), pct=pct)) for v in vals) + "</small>"
+
+
+def branch_list(rec, lang):
+    """Each branch: its name, its address in Chinese, phone and (on the Chinese page) opening hours, as the shop's
+    own website gives them."""
+    lab = {"zh": None, "en": ("Address in Chinese (show it to your driver)", "Phone"),
+           "ja": ("住所（中国語。タクシーで見せる用）", "電話"), "ko": ("주소(중국어, 택시 기사에게 보여 주세요)", "전화")}[lang]
+    out = []
+    for b in rec["branches"]:
+        if lang == "zh":
+            out.append("．".join([f"{b['name_zh']}：{b['address']}"] + ([f"電話 {b['phone']}"] if b.get("phone") else [])
+                                + ([b["hours"]] if b.get("hours") else [])))
+        else:
+            out.append(f"{b[f'name_{lang}']} · {b['name_zh']} · {lab[0]}: {b['address']}"
+                       + (f" · {lab[1]}: {b['phone']}" if b.get("phone") else ""))
+    return '<ul class="meta">' + "".join(f"<li>{esc(x)}</li>" for x in out) + "</ul>\n"
 
 
 def lang_text(lang, rec, n):
     """The fixed sentences of a shop page in a visitor's language."""
     name, zh, city, day = rec[f"name_{lang}"], rec["name_zh"], CITY[rec["city"]][lang], rec["checked"]
-    addr, posted = rec.get("address", ""), is_posted(rec)
+    addr, posted, official = rec.get("address", ""), is_posted(rec), is_official(rec)
+    one = not rec.get("branches")  # a shop with branches lists each branch's address under this line
     if lang == "en":
         return {"title": f"{name} menu & prices {day[:4]}, {city} (the shop's own English menu) | Menu Check",
                 "desc": f"{name} ({zh}), {city}: the shop's own English menu with prices in NT$ ({n} items), "
                         f"typed out as text. Checked {day}.",
                 "h1": f"{name} menu & prices",
-                "where": f"{zh} · {city} · Address in Chinese (show it to your driver): {addr}", "phone": "Phone",
-                "src": (f"From the menu the shop posted on its own Facebook page, typed out as text (checked {day})."
+                "where": f"{zh} · {city}" + (f" · Address in Chinese (show it to your driver): {addr}" if one else ""),
+                "phone": "Phone",
+                "src": (f"From the menu page on the shop's own website, typed out as text (checked {day})." if official
+                        else f"From the menu the shop posted on its own Facebook page, typed out as text (checked {day})."
                         if posted else f"From the menu the shop gave us on {day}, typed out as text.")
                        + " The English dish names are the shop's own. Prices in NT$; the price at the shop is final.",
                 "th": ("Dish (the shop's English; show the staff the Chinese under it)", "Price (NT$)"),
@@ -242,8 +314,9 @@ def lang_text(lang, rec, n):
         return {"title": f"{name}のメニューと料金 {day[:4]}（{city}・お店の日本語メニュー）｜Menu Check",
                 "desc": f"{city}の{name}：お店自身の日本語メニューと料金（台湾ドル・{n}品）を文字にしました。{day}確認。",
                 "h1": f"{name} メニューと料金",
-                "where": f"{zh}・{city}・住所（中国語。タクシーで見せる用）：{addr}", "phone": "電話",
-                "src": (f"お店が自分のFacebookページに載せたメニューを文字にしました（{day}確認）。"
+                "where": f"{zh}・{city}" + (f"・住所（中国語。タクシーで見せる用）：{addr}" if one else ""), "phone": "電話",
+                "src": (f"お店の公式サイトのメニューページを文字にしました（{day}確認）。" if official
+                        else f"お店が自分のFacebookページに載せたメニューを文字にしました（{day}確認）。"
                         if posted else f"{day}にお店からもらったメニューを文字にしました。")
                        + "日本語の料理名はお店自身の翻訳です。料金は台湾ドル（NT$）で、お店の表示価格が優先です。",
                 "th": ("料理（お店の日本語。注文時は下の中国語を指さし）", "料金（NT$）"),
@@ -252,8 +325,9 @@ def lang_text(lang, rec, n):
     return {"title": f"{name} 메뉴와 가격 {day[:4]} ({city}, 가게의 한국어 메뉴) | Menu Check",
             "desc": f"{city} {name}: 가게가 직접 만든 한국어 메뉴와 가격(대만 달러, {n}개)을 글자로 옮겼습니다. {day} 확인.",
             "h1": f"{name} 메뉴와 가격",
-            "where": f"{zh} · {city} · 주소(중국어, 택시 기사에게 보여 주세요): {addr}", "phone": "전화",
-            "src": (f"가게가 자기 페이스북 페이지에 올린 메뉴를 글자로 옮겼습니다({day} 확인). "
+            "where": f"{zh} · {city}" + (f" · 주소(중국어, 택시 기사에게 보여 주세요): {addr}" if one else ""), "phone": "전화",
+            "src": (f"가게 공식 사이트의 메뉴 페이지를 글자로 옮겼습니다({day} 확인). " if official
+                    else f"가게가 자기 페이스북 페이지에 올린 메뉴를 글자로 옮겼습니다({day} 확인). "
                     if posted else f"{day}에 가게에서 받은 메뉴를 글자로 옮겼습니다. ")
                    + "한국어 메뉴 이름은 가게가 직접 번역한 것입니다. 가격은 대만 달러(NT$)이며, 가게에 표시된 가격이 우선입니다.",
             "th": ("메뉴(가게의 한국어, 주문할 때 아래 중국어를 가리키세요)", "가격(NT$)"),
@@ -292,7 +366,13 @@ def shop_page(rec, more=""):
     name, day = rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
     langs = [zh for k, _, zh in OTHER_NAMES if any(it.get(k) for it in items)]
-    if is_posted(rec):
+    svc = rec.get("service") or {}
+    if is_official(rec):
+        offer_note = f"店家官網的菜單價格（{day} 查證）"
+        desc_src = f"照店家官網的菜單頁抄成文字，{day} 查證"
+        title_src = f"官網菜單{'＋含服務費價' if has_service(rec) else ''}，{day} 查證"
+        foot = f"本頁照店家官網的菜單頁抄成文字，{day} 查證；只放文字，不放店家照片。"
+    elif is_posted(rec):
         offer_note = f"店家公布的菜單價格（{day} 查證）"
         desc_src, title_src = f"照店家自己在粉專公布的菜單抄成文字，{day} 查證", f"店家公布，{day} 查證"
         foot = f"本頁照店家自己在粉專公布的菜單抄成文字，{day} 查證；只放文字，不放店家照片。"
@@ -303,34 +383,49 @@ def shop_page(rec, more=""):
     rows, offers = [], []
     for s in rec["sections"]:
         rows.append(f'<tr class="sec"><th colspan="2">{esc(s["name"])}</th></tr>')
+        pct = svc.get("pct") if s.get("service") else None
         for it in s["items"]:
             other = "".join(f'<br><small lang="{lang}">{esc(it[k])}</small>' for k, lang, _ in OTHER_NAMES if it.get(k))
-            rows.append(f"<tr><td>{esc(it['name_zh'])}{other}</td><td>{esc(cell(it.get('prices')))}</td></tr>")
+            note = f"<br><small>{esc(it['note'])}</small>" if it.get("note") else ""
+            pick = "＊" if it.get("pick") else ""
+            rows.append(f"<tr><td>{pick}{esc(it['name_zh'])}{note}{other}</td>"
+                        f"<td>{esc(cell(it.get('prices')))}{service_line(it.get('prices'), pct, 'zh')}</td></tr>")
             for size, price in (it.get("prices") or {}).items():
-                offers.append({"@type": "MenuItem", "name": it["name_zh"] if size == "單價" else f"{it['name_zh']}（{size}）",
+                offers.append({"@type": "MenuItem", "name": it["name_zh"] if size in ("單價", "起") else f"{it['name_zh']}（{size}）",
                                "offers": {"@type": "Offer", "price": price, "priceCurrency": "TWD",
-                                          "description": offer_note}})
+                                          "description": offer_note + ("；價錢是起價" if size == "起" else "")
+                                          + (f"；另加 {pct}% 服務費" if pct else "")}})
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": f"{name} 菜單", "inLanguage": "zh-TW",
           "url": f"{SITE_URL}/{rec['slug']}/", "hasMenuItem": offers}
     also = f"，附店家自己寫的{'、'.join(langs)}文菜名" if langs else ""
     city = rec["city"]
     rng = price_range(it.get("prices") for it in items)
     span = f"，{rng[0]:,}–{rng[1]:,} 元" if rng else ""
-    desc = f"{city}{name}最新菜單價格（{len(items)} 品項{span}）：{desc_src}{also}。"
+    with_svc = f"，內用價另列含 {svc['pct']}% 服務費的金額" if has_service(rec) else ""
+    desc = f"{city}{name}最新菜單價格（{len(items)} 品項{span}）：{desc_src}{with_svc}{also}。"
     where = f"{esc(rec['address'])}．" if rec.get("address") else ""
-    # Hours and phone as the shop's own Facebook page shows them, left out when it shows none we trust.
+    # Hours and phone as the shop's own Facebook page (or, for official_site, its website) shows them, left out when
+    # it shows none we trust.
     info = "．".join(f"{label}：{esc(rec[k])}" for label, k in (("營業時間", "hours"), ("電話", "phone")) if rec.get(k))
-    info = (f'<p class="meta">{info}（照店家臉書粉專，{rec["info_checked"]} 看；臨時公休或異動以店家公告為準）</p>\n'
+    info_src = "店家官網" if is_official(rec) else "店家臉書粉專"
+    info = (f'<p class="meta">{info}（照{info_src}，{rec["info_checked"]} 看；臨時公休或異動以店家公告為準）</p>\n'
             if info else "")
+    if rec.get("branches"):
+        info += (branch_list(rec, "zh") + f'<p class="meta">（分店地址、電話、營業時間照店家官網，{rec["info_checked"]} 看；'
+                 "臨時公休或異動以店家公告為準）</p>\n")
     other = " · ".join(f'<a href="../{l}/{rec["slug"]}/" hreflang="{l}" lang="{l}">{LANG[l]}</a>' for l in page_langs(rec))
     other = f'<p class="meta">店家自己的外文菜單：{other}</p>\n' if other else ""
     sized = any(len([k for k in (it.get("prices") or {}) if k != "加價"]) > 1 for it in items)
     summary = (f"這份菜單共 {len(items)} 個品項" + (f"，價錢從 {rng[0]:,} 元到 {rng[1]:,} 元" if rng else "")
                + ("，有些品項分不同份量" if sized else "") + "。"
-               + (f"店家自己的菜單上有{'、'.join(langs)}文菜名，表格裡一併列出。" if langs else ""))
+               + (f"店家自己的菜單上有{'、'.join(langs)}文菜名，表格裡一併列出。" if langs else "")
+               + (f"官網寫{svc['where_zh']}「{svc['quote_zh']}」，表格裡「含服務費約」是我們照 {svc['pct']}% 算到元的金額，"
+                  "實收以店內為準。" if has_service(rec) else ""))
+    source = (f'照<a href="{esc(rec["source_url"])}" rel="nofollow">店家官網的菜單頁</a>抄成文字，{day} 查證．'
+              if is_official(rec) else "")
     return (head(f"{city}美食》{name}最新菜單價格 {day[:4]}（{title_src}）| Menu Check", desc, ld, alts=alts(rec))
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 最新菜單價格</h1>\n'
-            + f'<p class="meta">{where}{esc(rec["provided"])}．價格以店內為準</p>\n' + info + other
+            + f'<p class="meta">{where}{source}{esc(rec["provided"])}．價格以店內為準</p>\n' + info + other
             + f"<p>{esc(summary)}</p>\n"
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr><th>品項'
             + (f"（店家寫的{'、'.join(langs)}文）" if langs else "") + "</th><th>價格（新台幣）</th></tr></thead>\n<tbody>"
@@ -342,18 +437,25 @@ def shop_page(rec, more=""):
 
 def shop_page_lang(rec, lang, more=""):
     """The same menu in a visitor's language: the shop's own dish name, the Chinese to point at, the price."""
-    items = [it for s in rec["sections"] for it in s["items"]]
+    sections = lang_sections(rec, lang)
+    items = [it for s in sections for it in s["items"]]
     t, slug = lang_text(lang, rec, len(items)), rec["slug"]
+    svc = rec.get("service") or {}
     rows, offers = [], []
-    for s in rec["sections"]:
+    for s in sections:
         rows.append(f'<tr class="sec"><th colspan="2">{esc(s.get(f"name_{lang}") or s["name"])}</th></tr>')
+        pct = svc.get("pct") if s.get("service") else None
         for it in s["items"]:
-            rows.append(f"<tr><td>{esc(it[f'name_{lang}'])}<br><span lang=\"zh-Hant\" class=\"zh\">{esc(it['name_zh'])}</span>"
-                        f"</td><td>{price_buttons(it.get('prices'), lang, it['name_zh'])}</td></tr>")
+            note = f"<br><small>{esc(it[f'note_{lang}'])}</small>" if it.get(f"note_{lang}") else ""
+            rows.append(f"<tr><td>{esc(it[f'name_{lang}'])}{note}<br><span lang=\"zh-Hant\" class=\"zh\">{esc(it['name_zh'])}</span>"
+                        f"</td><td>{price_buttons(it.get('prices'), lang, it['name_zh'])}"
+                        f"{service_line(it.get('prices'), pct, lang)}</td></tr>")
             for size, price in (it.get("prices") or {}).items():
                 offers.append({"@type": "MenuItem", "name": it[f"name_{lang}"], "alternateName": it["name_zh"],
                                "offers": {"@type": "Offer", "price": price, "priceCurrency": "TWD",
-                                          "description": cell_lang({size: price}, lang)}})
+                                          "description": cell_lang({size: price}, lang)
+                                          + ({"en": f" + {pct}% service charge", "ja": f"＋サービス料{pct}%",
+                                              "ko": f" + 서비스 요금 {pct}%"}[lang] if pct else "")}})
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": t["menu"], "inLanguage": lang,
           "url": f"{SITE_URL}/{lang}/{slug}/", "hasMenuItem": offers}
     others = " · ".join([f'<a href="../../{slug}/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">中文</a>']
@@ -370,7 +472,8 @@ def shop_page_lang(rec, lang, more=""):
              f'<p class="meta" id="card-h">{esc(o["hint"])}</p>\n<p class="big" lang="zh-Hant">你好，我要點：</p>\n'
              f'<ul id="lines"></ul>\n<p class="big" id="tot" lang="zh-Hant"></p>\n'
              f'<p lang="zh-Hant"><small>照網頁上的價錢算，以店內為準</small></p>\n<p><small>{esc(o["note"])}</small></p>\n'
-             f'<button type="button" id="close">{esc(o["close"])}</button></div>\n'
+             + (f'<p><small>{esc(SVC_CARD[lang].format(pct=svc["pct"]))}</small></p>\n' if has_service(rec) else "")
+             + f'<button type="button" id="close">{esc(o["close"])}</button></div>\n'
              f'<div id="bar" hidden><span id="sum" aria-live="polite"></span>'
              f'<button type="button" id="show">{esc(o["show"])}</button><button type="button" id="clr">{esc(o["clear"])}</button></div>\n'
              f'<script type="application/json" id="order-text">'
@@ -378,7 +481,12 @@ def shop_page_lang(rec, lang, more=""):
     return (head(t["title"], t["desc"], ld, lang, alts(rec), LANG_CSS)
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">{esc(LANG_INDEX[lang]["nav"])}</a> · {others}</p>\n'
             + f'<h1>{esc(t["h1"])}</h1>\n'
-            + f'<p class="meta">{esc(t["where"])}{phone}</p>\n<p class="meta">{esc(t["src"])}</p>\n'
+            + f'<p class="meta">{esc(t["where"])}{phone}</p>\n'
+            + (branch_list(rec, lang) if rec.get("branches") else "")
+            + f'<p class="meta">{esc(t["src"])}</p>\n'
+            + (f'<p class="meta"><a href="{esc(rec[f"source_url_{lang}"])}" rel="nofollow">{esc(OWN_PAGE[lang])}</a>'
+               + (esc(SVC_QUOTE[lang].format(q=svc[f"quote_{lang}"])) if has_service(rec) else "") + "</p>\n"
+               if is_official(rec) else "")
             + (f"<p>{esc(summary)}</p>\n" if summary else "")
             + f'<p class="meta">{esc(o["tap"])}</p>\n'
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr>'
@@ -391,7 +499,7 @@ def lang_index(lang, recs):
     """The list of shops that have a page in this language."""
     t = LANG_INDEX[lang]
     items = "".join(f'<li><a href="{esc(r["slug"])}/">{esc(r[f"name_{lang}"])}</a> <small>'
-                    + esc(t["item"](r["name_zh"], CITY[r["city"]][lang], sum(len(s["items"]) for s in r["sections"])))
+                    + esc(t["item"](r["name_zh"], CITY[r["city"]][lang], sum(len(s["items"]) for s in lang_sections(r, lang))))
                     + "</small></li>" for r in recs)
     return (head(t["title"], t["intro"], lang=lang)
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › '
@@ -504,7 +612,8 @@ def build(root):
          f"其他店用{own}抄成文字。每頁寫出處與日期。\n\n" if shops else
          "# Menu Check 台灣\n\n台灣連鎖店的官方菜單價格（新台幣），照官網原文整理，每天自動重查；每頁寫出處網址與查證日期。\n\n")
         + "".join(f"- [{r['name_zh']}]({SITE_URL}/{r['slug']}/): "
-                  + ((f"店家公布的菜單（{r['checked']} 查證）" if is_posted(r) else f"店家提供的菜單（{r['checked']}）")
+                  + (f"店家官網的菜單（{r['checked']} 查證）：{r['source_url']}" if is_official(r) else
+                     (f"店家公布的菜單（{r['checked']} 查證）" if is_posted(r) else f"店家提供的菜單（{r['checked']}）")
                      if is_shop(r) else r["source_url"]) + "\n" for r in recs)
         + "".join(f"- [{r[f'name_{l}']}]({SITE_URL}/{l}/{r['slug']}/): {r['name_zh']}，店家自己的{LANG[l]}菜單（{r['checked']}）\n"
                   for l, lrecs in by_lang.items() for r in lrecs),
