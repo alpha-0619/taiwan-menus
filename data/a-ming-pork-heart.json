@@ -1,0 +1,371 @@
+{
+ "kind": "store_posted",
+ "slug": "a-ming-pork-heart",
+ "name_zh": "阿明豬心冬粉",
+ "name_en": "A-Ming Pork Heart",
+ "name_ja": "阿明豬心",
+ "address": "台南市中西區保安路72號",
+ "city": "台南",
+ "provided": "店家自己在臉書粉專 2026-06-07 貼的中文、英文、日文菜單，我們照著抄成文字，英文、日文菜名是店家自己寫的．2026-12-02 把粉專貼文往回看到 2026 年 1 月，沒看到調價公告．公休和臨時休假以店家粉專、IG 公告為準",
+ "first_seen": "2026-12-02",
+ "changed": "2026-12-02",
+ "checked": "2026-12-02",
+ "sections": [
+  {
+   "name": "湯類",
+   "name_en": "Soups",
+   "name_ja": "スープ",
+   "items": [
+    {
+     "name_zh": "豬心湯",
+     "name_en": "Pork Heart Soup",
+     "name_ja": "豚ハツスープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "豬肝湯",
+     "name_en": "Pork Liver Soup",
+     "name_ja": "豚レバースープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "腰只湯",
+     "name_en": "Pork Kidney Soup",
+     "name_ja": "豚マメスープ",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "鴨腸湯",
+     "name_en": "Duck Intestine Soup",
+     "name_ja": "鴨腸スープ",
+     "prices": {
+      "單價": 75
+     }
+    },
+    {
+     "name_zh": "腦髓湯",
+     "name_en": "Pork Brain Soup",
+     "name_ja": "豚脳スープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "骨髓湯",
+     "name_en": "Pork Bone Marrow Soup",
+     "name_ja": "骨髄スープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "排骨湯",
+     "name_en": "Pork Rib Soup",
+     "name_ja": "豚スペアリブスープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "鴨腳翅湯",
+     "name_en": "Duck Feet and Wings Soup",
+     "name_ja": "鴨足と手羽先のスープ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "綜合湯（心肝腰）",
+     "name_en": "Assorted Pork Offal Soup (Heart, Liver, Kidney)",
+     "name_ja": "ミックススープ（豚ハツ・豚レバー・豚マメ）",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "豬腳湯",
+     "name_en": "Pork Trotter Soup",
+     "name_ja": "豚足スープ",
+     "prices": {
+      "單價": 140
+     }
+    }
+   ]
+  },
+  {
+   "name": "冬粉類（湯）",
+   "name_en": "Glass Noodles Soup",
+   "name_ja": "春雨入りスープ",
+   "items": [
+    {
+     "name_zh": "豬心冬粉",
+     "name_en": "Pork Heart Glass Noodles Soup",
+     "name_ja": "豚ハツ春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "豬肝冬粉",
+     "name_en": "Pork Liver Glass Noodles Soup",
+     "name_ja": "豚レバー春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "腰只冬粉",
+     "name_en": "Pork Kidney Glass Noodles Soup",
+     "name_ja": "豚マメ春雨入りスープ",
+     "prices": {
+      "單價": 105
+     }
+    },
+    {
+     "name_zh": "鴨腸冬粉",
+     "name_en": "Duck Intestine Glass Noodles Soup",
+     "name_ja": "鴨腸春雨入りスープ",
+     "prices": {
+      "單價": 80
+     }
+    },
+    {
+     "name_zh": "腦髓冬粉",
+     "name_en": "Pork Brain Glass Noodles Soup",
+     "name_ja": "豚脳春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "骨髓冬粉",
+     "name_en": "Pork Bone Marrow Glass Noodles Soup",
+     "name_ja": "骨髄春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "排骨冬粉",
+     "name_en": "Pork Rib Glass Noodles Soup",
+     "name_ja": "豚スペアリブ春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "鴨腳翅冬粉",
+     "name_en": "Duck Feet and Wings Glass Noodles Soup",
+     "name_ja": "鴨足と手羽先の春雨入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "綜合冬粉（心肝腰）",
+     "name_en": "Assorted Pork Offal Glass Noodles Soup (Heart, Liver, Kidney)",
+     "name_ja": "ミックス春雨入りスープ（豚ハツ・豚レバー・豚マメ）",
+     "prices": {
+      "單價": 125
+     }
+    },
+    {
+     "name_zh": "豬腳冬粉",
+     "name_en": "Pork Trotter Glass Noodles Soup",
+     "name_ja": "豚足春雨入りスープ",
+     "prices": {
+      "單價": 85
+     }
+    }
+   ]
+  },
+  {
+   "name": "乾類",
+   "name_en": "Dry Dishes",
+   "name_ja": "和え物",
+   "items": [
+    {
+     "name_zh": "麻油豬心",
+     "name_en": "Pork Heart with Sesame Oil",
+     "name_ja": "豚ハツのごま油和え",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "麻油豬肝",
+     "name_en": "Pork Liver with Sesame Oil",
+     "name_ja": "豚レバーのごま油和え",
+     "prices": {
+      "單價": 80
+     }
+    },
+    {
+     "name_zh": "麻油腰只",
+     "name_en": "Pork Kidney with Sesame Oil",
+     "name_ja": "豚マメのごま油和え",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "麻油鴨腸",
+     "name_en": "Duck Intestine with Sesame Oil",
+     "name_ja": "鴨腸のごま油和え",
+     "prices": {
+      "單價": 75
+     }
+    },
+    {
+     "name_zh": "醬拌豬腦",
+     "name_en": "Pork Brain with Savory Sauce",
+     "name_ja": "豚脳のタレ和え",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "醬拌骨髓",
+     "name_en": "Pork Bone Marrow with Savory Sauce",
+     "name_ja": "骨髄のタレ和え",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "蒜味排骨",
+     "name_en": "Garlic Pork Ribs",
+     "name_ja": "豚スペアリブのにんにく和え",
+     "prices": {
+      "單價": 180
+     }
+    },
+    {
+     "name_zh": "蒜味鴨腳翅",
+     "name_en": "Garlic Duck Feet and Wings",
+     "name_ja": "鴨足と手羽先のにんにく和え",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "麻油綜合（心肝腰）",
+     "name_en": "Assorted Pork Offal with Sesame Oil (Heart, Liver, Kidney)",
+     "name_ja": "ミックスのごま油和え（豚ハツ・豚レバー・豚マメ）",
+     "prices": {
+      "單價": 210
+     }
+    },
+    {
+     "name_zh": "蒜味豬腳",
+     "name_en": "Garlic Pork Trotter",
+     "name_ja": "豚足のにんにく和え",
+     "prices": {
+      "單價": 140
+     }
+    }
+   ]
+  },
+  {
+   "name": "麵線類（湯）",
+   "name_en": "Mee Sua Soup",
+   "name_ja": "台湾そうめん入りスープ",
+   "items": [
+    {
+     "name_zh": "豬心麵線",
+     "name_en": "Pork Heart Mee Sua Soup",
+     "name_ja": "豚ハツ台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "豬肝麵線",
+     "name_en": "Pork Liver Mee Sua Soup",
+     "name_ja": "豚レバー台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "腰只麵線",
+     "name_en": "Pork Kidney Mee Sua Soup",
+     "name_ja": "豚マメ台湾そうめん入りスープ",
+     "prices": {
+      "單價": 105
+     }
+    },
+    {
+     "name_zh": "鴨腸麵線",
+     "name_en": "Duck Intestine Mee Sua Soup",
+     "name_ja": "鴨腸台湾そうめん入りスープ",
+     "prices": {
+      "單價": 80
+     }
+    },
+    {
+     "name_zh": "腦髓麵線",
+     "name_en": "Pork Brain Mee Sua Soup",
+     "name_ja": "豚脳台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "骨髓麵線",
+     "name_en": "Pork Bone Marrow Mee Sua Soup",
+     "name_ja": "骨髄台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "排骨麵線",
+     "name_en": "Pork Rib Mee Sua Soup",
+     "name_ja": "豚スペアリブ台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "鴨腳翅麵線",
+     "name_en": "Duck Feet and Wings Mee Sua Soup",
+     "name_ja": "鴨足と手羽先の台湾そうめん入りスープ",
+     "prices": {
+      "單價": 65
+     }
+    },
+    {
+     "name_zh": "綜合麵線（心肝腰）",
+     "name_en": "Assorted Pork Offal Mee Sua Soup (Heart, Liver, Kidney)",
+     "name_ja": "ミックス台湾そうめん入りスープ（豚ハツ・豚レバー・豚マメ）",
+     "prices": {
+      "單價": 125
+     }
+    },
+    {
+     "name_zh": "豬腳麵線",
+     "name_en": "Pork Trotter Mee Sua Soup",
+     "name_ja": "豚足台湾そうめん入りスープ",
+     "prices": {
+      "單價": 85
+     }
+    },
+    {
+     "name_zh": "白飯",
+     "name_en": "Rice",
+     "name_ja": "白ご飯",
+     "prices": {
+      "單價": 10
+     }
+    }
+   ]
+  }
+ ]
+}
