@@ -1,0 +1,68 @@
+{
+ "slug": "xun-yu-ju",
+ "name_zh": "尋魚居",
+ "city": "新北",
+ "address": "新北市新店區新潭路二段93號",
+ "phone": "02-2911-5779、0937-324-176",
+ "hours": "11:00–21:00",
+ "checked": "2026-12-03",
+ "order": "打電話預約；宅配免運、貨到付款",
+ "first_seen": "2026-12-03",
+ "posts": [
+  {
+   "date": "2026-11-26",
+   "url": "https://www.facebook.com/sturgeonarowana/posts/pfbid01MKZmFVXjjQerWbCu5BEpCDXMFrkE1WzsBZ9UFF12bnaZKUzyX6kduXUtRK3SBRDl"
+  }
+ ],
+ "sets": [
+  {
+   "name": "(A) 佛跳牆套組",
+   "people": [
+    10,
+    10
+   ],
+   "price": 5280,
+   "how": "外帶或宅配",
+   "when": "貼文沒寫取餐日",
+   "status": "",
+   "service": 0,
+   "dishes": [
+    "御品佛跳牆",
+    "蟲草菌菇雞湯",
+    "紹興醉蝦",
+    "清蒸鱘魚片",
+    "橙汁排骨",
+    "三杯鱘魚柳",
+    "麻油松板鱘魚肚",
+    "蒲燒鱘魚米糕",
+    "干貝時蔬",
+    "黃金泡菜（贈）"
+   ]
+  },
+  {
+   "name": "(B) 鱘龍藥膳鍋套組",
+   "people": [
+    10,
+    10
+   ],
+   "price": 5280,
+   "how": "外帶或宅配",
+   "when": "貼文沒寫取餐日",
+   "status": "",
+   "service": 0,
+   "dishes": [
+    "鱘龍魚藥膳鍋",
+    "蟲草菌菇雞湯",
+    "紹興醉蝦",
+    "清蒸鱘魚片",
+    "橙汁排骨",
+    "三杯鱘魚柳",
+    "麻油松板鱘魚肚",
+    "蒲燒鱘魚米糕",
+    "干貝時蔬",
+    "黃金泡菜（贈）"
+   ]
+  }
+ ],
+ "singles": []
+}

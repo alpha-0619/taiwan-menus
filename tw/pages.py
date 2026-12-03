@@ -368,7 +368,7 @@ LANG_INDEX = {
 }
 
 
-def shop_page(rec, more=""):
+def shop_page(rec, more="", line=""):
     """The menu typed from what the restaurant sent, with the names it prints in other languages; no photo."""
     name, day = rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
@@ -432,7 +432,7 @@ def shop_page(rec, more=""):
               if is_official(rec) else "")
     return (head(f"{city}美食》{name}最新菜單價格 {day[:4]}（{title_src}）| Menu Check", desc, ld, alts=alts(rec))
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 最新菜單價格</h1>\n'
-            + f'<p class="meta">{where}{source}{esc(rec["provided"])}．價格以店內為準</p>\n' + info + other
+            + f'<p class="meta">{where}{source}{esc(rec["provided"])}．價格以店內為準</p>\n' + info + other + line
             + f"<p>{esc(summary)}</p>\n"
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr><th>品項'
             + (f"（店家寫的{'、'.join(langs)}文）" if langs else "") + "</th><th>價格（新台幣）</th></tr></thead>\n<tbody>"
@@ -518,9 +518,9 @@ def lang_index(lang, recs):
             + f"<p><small>{esc(t['foot'])}</small></p>\n" + foot_links(lang) + f"</main>{GOAT}</body></html>\n")
 
 
-def chain_page(rec, more=""):
+def chain_page(rec, more="", line=""):
     if is_shop(rec):
-        return shop_page(rec, more)
+        return shop_page(rec, more, line)
     lists, name, day = rec["price_lists"], rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
     has_nut = any(it.get("nutrition") for it in items)
@@ -569,15 +569,17 @@ def chain_page(rec, more=""):
 
 
 def build(root):
+    from tw import newyear  # it uses this module's head, foot and styles
     root = Path(root)
     docs = root / "docs"
+    ny = newyear.load(root)
     recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((root / "data").glob("*.json"))]
     by_lang = {l: [r for r in recs if l in page_langs(r)] for l in LANG}
     zh_list, with_list = [(r["slug"], r["name_zh"]) for r in recs], [l for l in LANG if by_lang[l]]
     for rec in recs:
         out = docs / rec["slug"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(chain_page(rec, more_links("zh", zh_list, rec["slug"], with_list)), encoding="utf-8", newline="\n")
+        out.write_text(chain_page(rec, more_links("zh", zh_list, rec["slug"], with_list), newyear.shop_line(rec, ny)), encoding="utf-8", newline="\n")
     for lang, lrecs in by_lang.items():
         l_list = [(r["slug"], r[f"name_{lang}"]) for r in lrecs]
         for rec in lrecs:
@@ -606,13 +608,14 @@ def build(root):
         + crumb + "<h1>台灣連鎖店菜單價格</h1>\n<p class=\"meta\">每一頁都照該品牌官網原文整理，寫出處和查證日期，每天自動重查。</p>\n")
     who = "店家" if shops else "品牌"
     (docs / "index.html").write_text(
-        top + lang_links + f"<ul>{items}</ul>\n<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
+        top + lang_links + newyear.home_line(ny) + f"<ul>{items}</ul>\n<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
         + foot_links() + f"</main>{GOAT}</body></html>\n", encoding="utf-8", newline="\n")
     urls = [(f"{SITE_URL}/", max(r["checked"] for r in recs))] + [(f"{SITE_URL}/{r['slug']}/", r["checked"]) for r in recs]
     for lang, lrecs in by_lang.items():
         if lrecs:
             urls += [(f"{SITE_URL}/{lang}/", max(r["checked"] for r in lrecs))]
             urls += [(f"{SITE_URL}/{lang}/{r['slug']}/", r["checked"]) for r in lrecs]
+    urls += newyear.build(docs, ny, {r["slug"] for r in recs})
     (docs / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n",
@@ -626,6 +629,6 @@ def build(root):
                      (f"店家公布的菜單（{r['checked']} 查證）" if is_posted(r) else f"店家提供的菜單（{r['checked']}）")
                      if is_shop(r) else r["source_url"]) + "\n" for r in recs)
         + "".join(f"- [{r[f'name_{l}']}]({SITE_URL}/{l}/{r['slug']}/): {r['name_zh']}，店家自己的{LANG[l]}菜單（{r['checked']}）\n"
-                  for l, lrecs in by_lang.items() for r in lrecs),
+                  for l, lrecs in by_lang.items() for r in lrecs) + newyear.llms(ny),
         encoding="utf-8", newline="\n")
     return [u for u, _ in urls]

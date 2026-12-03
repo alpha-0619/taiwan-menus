@@ -1,0 +1,39 @@
+{
+ "slug": "zhuang-wei-hai-zhi-wei",
+ "name_zh": "壯圍海之味現撈海鮮餐廳",
+ "city": "宜蘭",
+ "address": "宜蘭縣壯圍鄉吉祥村中央路二段288之3號",
+ "phone": "03-938-8616",
+ "checked": "2026-12-03",
+ "order": "打電話訂；取餐時間打電話問",
+ "note": "店家在留言回覆：除夕晚上只有外帶，初一中午開始可以內用。內用每桌另加 300 元服務費，小菜和酒水另計；生魚片、咖哩軟殼蟹可以另外加點",
+ "first_seen": "2026-12-03",
+ "posts": [
+  {
+   "date": "2026-11-02",
+   "url": "https://www.facebook.com/100063917291056/posts/pfbid02Zsba6WNj78AAEnu2ni9yBvEFWwt66di9f5aCqSxGkjn79BSLCimGbW9eFadjY5Zvl"
+  }
+ ],
+ "sets": [
+  {
+   "name": "2027 年菜（單一價位）",
+   "people": null,
+   "price": 5680,
+   "how": "外帶或內用",
+   "when": "除夕晚上只有外帶，初一中午起可內用",
+   "status": "",
+   "service": 0,
+   "dishes": [
+    "原味鮑魚拼金棗雞卷",
+    "草蝦拼點心",
+    "白斬雞",
+    "蒲燒鯛米糕",
+    "什錦盅",
+    "清蒸石斑",
+    "蟲草雞湯",
+    "香草豬肋排"
+   ]
+  }
+ ],
+ "singles": []
+}

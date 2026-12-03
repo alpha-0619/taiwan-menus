@@ -1,0 +1,105 @@
+{
+ "slug": "hai-tao-toucheng",
+ "name_zh": "海饕四季主流宴",
+ "city": "宜蘭",
+ "address": "宜蘭縣頭城鎮濱海路二段562號",
+ "phone": "03-978-0227",
+ "checked": "2026-12-03",
+ "order": "打電話預定，數量有限",
+ "first_seen": "2026-12-03",
+ "posts": [
+  {
+   "date": "2026-11-02",
+   "url": "https://www.facebook.com/HaiTaoSiJiZhuLiuYan/posts/pfbid02esfApnx8rcuQzxpXmo1bZjx8PCo95isZUNC3YpRq279qJ1HdkbiPMzaBhmqL6RHGl"
+  }
+ ],
+ "sets": [
+  {
+   "name": "金羊迎春年菜（十道）",
+   "people": null,
+   "price": 8800,
+   "how": "外帶",
+   "when": "14:00–16:30 取餐（圖上沒寫哪一天）",
+   "status": "數量有限",
+   "service": 0,
+   "dishes": [
+    "金玉滿堂迎賓盤",
+    "金香酥鴨迎新春",
+    "富貴干貝佛跳牆",
+    "蒜香添福富貴蹄",
+    "草蝦獻瑞長年富",
+    "金酥雙喜迎豐年",
+    "年年有魚",
+    "鰻運亨通富貴飯",
+    "麻香鮑魚獅子頭",
+    "甜甜蜜蜜迎新歲"
+   ]
+  }
+ ],
+ "singles": [
+  {
+   "title": "十道的單價",
+   "note": "",
+   "items": [
+    {
+     "name": "金玉滿堂迎賓盤",
+     "price": 1200
+    },
+    {
+     "name": "金香酥鴨迎新春",
+     "price": 800
+    },
+    {
+     "name": "富貴干貝佛跳牆",
+     "price": 1500
+    },
+    {
+     "name": "蒜香添福富貴蹄",
+     "price": 850
+    },
+    {
+     "name": "草蝦獻瑞長年富",
+     "price": 1600
+    },
+    {
+     "name": "金酥雙喜迎豐年",
+     "price": 500
+    },
+    {
+     "name": "年年有魚",
+     "price": 850
+    },
+    {
+     "name": "鰻運亨通富貴飯",
+     "price": 800
+    },
+    {
+     "name": "麻香鮑魚獅子頭",
+     "price": 1000
+    },
+    {
+     "name": "甜甜蜜蜜迎新歲",
+     "price": 250
+    }
+   ]
+  },
+  {
+   "title": "新春限定加點",
+   "note": "",
+   "items": [
+    {
+     "name": "咖哩軟殼蟹佐麵包",
+     "price": 860
+    },
+    {
+     "name": "奶香鍋",
+     "price": 500
+    },
+    {
+     "name": "松葉蟹奶香鍋（十人份）",
+     "price": 2500
+    }
+   ]
+  }
+ ]
+}

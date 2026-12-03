@@ -1,0 +1,74 @@
+{
+ "slug": "di-yi-ling-seafood",
+ "name_zh": "帝一嶺活海鮮餐廳",
+ "city": "新北",
+ "address": "新北市三峽區信義街21號",
+ "phone": "02-8671-7768",
+ "checked": "2026-12-03",
+ "order": "要到店訂購、結帳，索取取餐單據，除夕當天憑單取餐；訂的時候一起確認取餐時間，單據開立後不提供更改",
+ "first_seen": "2026-12-03",
+ "posts": [
+  {
+   "date": "2026-12-01",
+   "url": "https://www.facebook.com/61561107265765/posts/pfbid0yAXWrjM2U8ucQP29gqjVoHRRfiKNahu43iJBzJXKJc9fkzTeHkPaAAUcRVQGGziNl"
+  }
+ ],
+ "sets": [
+  {
+   "name": "超值套餐",
+   "people": null,
+   "price": 6980,
+   "how": "外帶",
+   "when": "除夕 10:00–16:00，每個整點一個時段",
+   "status": "限量 500 組，售完截止",
+   "service": 0,
+   "dishes": [
+    "三陽開泰喜拼盤",
+    "開運珍寶佛跳牆",
+    "富貴花雕醉大蝦",
+    "麻香雞腰九孔鮑",
+    "蒲鰻櫻蝦尬米糕",
+    "五福財神金蹄膀",
+    "蟲草一品鹿野雞",
+    "清蒸玉露海上鮮",
+    "蘋安喜氣流沙包"
+   ]
+  }
+ ],
+ "singles": [
+  {
+   "title": "單點外帶",
+   "note": "",
+   "items": [
+    {
+     "name": "招牌生菜蝦鬆",
+     "price": 580
+    },
+    {
+     "name": "花雕醉酒蝦",
+     "price": 880
+    },
+    {
+     "name": "御品佛跳牆",
+     "price": 1200
+    },
+    {
+     "name": "蒲燒鰻米糕",
+     "price": 880
+    },
+    {
+     "name": "筍絲滷蹄膀",
+     "price": 880
+    },
+    {
+     "name": "蟲草燉雞湯",
+     "price": 1100
+    },
+    {
+     "name": "清蒸石斑魚",
+     "price": 780
+    }
+   ]
+  }
+ ]
+}

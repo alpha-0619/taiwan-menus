@@ -1,0 +1,103 @@
+{
+ "slug": "hao-ji-dan-zai-noodles",
+ "name_zh": "好記擔仔麵",
+ "city": "台北",
+ "address": "台北市中山區吉林路79號",
+ "phone": "02-2521-5999；外帶年菜訂購 02-2523-5115、02-2523-5395",
+ "checked": "2026-12-03",
+ "order": "外帶年菜打電話訂，寫的是現金價，刷卡 7,000 元；取餐在阿美飯店（台北市中山區吉林路83號）",
+ "deadline": "2027-01-28",
+ "first_seen": "2026-12-03",
+ "posts": [
+  {
+   "date": "2026-11-02",
+   "url": "https://www.facebook.com/haojidanmian/posts/pfbid02d8y3sw5vtznaZWLDc8BykR1e8or1dRXCSTQQgg5dA7Y5i8XDv2gX3BKLBDb93Hwyl"
+  },
+  {
+   "date": "2026-11-02",
+   "url": "https://www.facebook.com/haojidanmian/posts/pfbid0XLi9h9A1syV3ggYeuJJDZg7qA4f51oN6ENJcBwxNhhcrTWz9RsfWmF2wP1cav8Byl"
+  },
+  {
+   "date": "2026-10-17",
+   "url": "https://www.facebook.com/haojidanmian/posts/pfbid02JH7qi1fGM8K1hLsGgbiEQUca1h5YFHajPVbKGvrUbmNiCPT5fmw3Vhf8fWybusb8l"
+  }
+ ],
+ "sets": [
+  {
+   "name": "外帶年菜（整組）",
+   "people": null,
+   "price": 6500,
+   "how": "外帶",
+   "when": "除夕 8:00–12:00 取餐",
+   "status": "限量 150 份",
+   "service": 0,
+   "dishes": [
+    "好記招牌佛跳牆",
+    "紅月紹興活醉蝦",
+    "人蔘雞湯",
+    "古早味元蹄",
+    "古早味宴菜",
+    "櫻花蝦米糕",
+    "五柳鮮魚（鱸魚）",
+    "古早味黑糖糕"
+   ]
+  },
+  {
+   "name": "羊年年節菜單",
+   "people": [
+    10,
+    10
+   ],
+   "price": 16500,
+   "how": "內用",
+   "when": "貼文寫「除夕 初二 初五」",
+   "status": "除夕內用已訂滿",
+   "service": 0,
+   "dishes": [
+    "五福臨門大拼盤",
+    "蔥油玉腐淋龍蝦",
+    "三鮮鮑魚映雙喜",
+    "脆梅蜜汁醬排骨",
+    "櫻花油飯蒲燒鰻",
+    "好記招牌佛跳牆",
+    "酥炸風塘大草蝦",
+    "清蒸蔥油活石斑",
+    "主廚鮑魚燉雞湯",
+    "上鮮雪花燴時蔬",
+    "精緻懷舊小甜點"
+   ]
+  }
+ ],
+ "singles": [
+  {
+   "title": "外帶年菜單點",
+   "note": "",
+   "items": [
+    {
+     "name": "好記招牌佛跳牆",
+     "price": 1800
+    },
+    {
+     "name": "人蔘雞湯",
+     "price": 1080
+    },
+    {
+     "name": "鰻魚米糕",
+     "price": 1000
+    },
+    {
+     "name": "甘蔗燻雞（1 隻）",
+     "price": 800
+    },
+    {
+     "name": "古早味元蹄",
+     "price": 800
+    },
+    {
+     "name": "櫻花蝦米糕",
+     "price": 800
+    }
+   ]
+  }
+ ]
+}
