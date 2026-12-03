@@ -1,0 +1,137 @@
+{
+ "kind": "store_posted",
+ "slug": "gang-yuan-beef-noodles-zhonghua",
+ "name_zh": "港園牛肉麵館（中華店）",
+ "address": "高雄市前金區中華三路225之5號",
+ "city": "高雄",
+ "phone": "07-221-5595",
+ "info_checked": "2026-12-03",
+ "provided": "店家自己在臉書粉專 2026-01-02 貼的牆上菜單（到 2026-12-03 還置頂），我們照著抄成文字．這份是中華店的菜單，其他港園牛肉麵的店價錢不一定一樣．每月店休日期以店家粉專、IG 公告為準",
+ "first_seen": "2026-12-03",
+ "changed": "2026-12-03",
+ "checked": "2026-12-03",
+ "sections": [
+  {
+   "name": "菜單",
+   "items": [
+    {
+     "name_zh": "豬腳拌麵",
+     "name_en": "Pork knuckle noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "肉絲拌麵",
+     "name_en": "Pork bamboo shoot noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "牛肉拌麵",
+     "name_en": "Beef noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "豬腳湯麵",
+     "name_en": "Pork knuckle soup noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "肉絲湯麵",
+     "name_en": "Pork bamboo shoot soup noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "牛肉湯麵",
+     "name_en": "Beef soup noodles",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "三寶湯／拌麵",
+     "prices": {
+      "單價": 280
+     }
+    },
+    {
+     "name_zh": "清麵（無肉）",
+     "prices": {
+      "單價": 70
+     }
+    },
+    {
+     "name_zh": "牛肉湯",
+     "prices": {
+      "單價": 150
+     }
+    },
+    {
+     "name_zh": "牛肉盤",
+     "prices": {
+      "小": 125,
+      "大": 250
+     }
+    },
+    {
+     "name_zh": "牛肉冬粉湯／乾",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "牛筋",
+     "prices": {
+      "小": 100,
+      "大": 200
+     }
+    },
+    {
+     "name_zh": "牛肚",
+     "prices": {
+      "小": 100,
+      "大": 200
+     }
+    },
+    {
+     "name_zh": "豬腳",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "燙青菜",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "皮蛋豆腐",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "各式小菜",
+     "prices": {
+      "單價": 40
+     }
+    },
+    {
+     "name_zh": "加麵（一次，出餐前請事先告知）",
+     "prices": {
+      "單價": 20
+     }
+    }
+   ]
+  }
+ ]
+}

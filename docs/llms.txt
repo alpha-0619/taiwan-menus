@@ -7,6 +7,7 @@
 - [蔡家牛肉麵](https://alpha-0619.github.io/taiwan-menus/cai-jia-beef-noodles/): 店家公布的菜單（2026-12-02 查證）
 - [邱家小卷米粉](https://alpha-0619.github.io/taiwan-menus/chiu-squid-rice-noodles/): 店家公布的菜單（2026-10-28 查證）
 - [春美冰菓室](https://alpha-0619.github.io/taiwan-menus/chun-mei-ice/): 店家提供的菜單（2026-10-25）
+- [港園牛肉麵館（中華店）](https://alpha-0619.github.io/taiwan-menus/gang-yuan-beef-noodles-zhonghua/): 店家公布的菜單（2026-12-03 查證）
 - [公正包子](https://alpha-0619.github.io/taiwan-menus/gong-zheng-bao-zi/): 店家提供的菜單（2026-10-27）
 - [可不可熟成茶行](https://alpha-0619.github.io/taiwan-menus/kebuke/): https://kebuke.com/menu/
 - [兩喜號](https://alpha-0619.github.io/taiwan-menus/liang-xi-hao/): 店家提供的菜單（2026-10-25）
