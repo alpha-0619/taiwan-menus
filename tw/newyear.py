@@ -168,7 +168,8 @@ def shop(rec, recs, menu_page):
 
 
 def hub(recs):
-    day = max(r["checked"] for r in recs)
+    days = sorted({r["checked"] for r in recs})
+    day = days[0] if len(days) == 1 else f"{days[0]} 到 {days[-1]}"  # the restaurants were not all read on the same day
     link = {r["slug"]: f'<a href="{r["slug"]}/">{esc(r["name_zh"])}</a>（{r["city"]}）' for r in recs}
     every = [(r, s) for r in recs for s in r["sets"]]
     sized = sorted(((r, s) for r, s in every if takeaway(s) and s["people"]), key=lambda x: (sold_out(x[1]), each(x[1]), x[1]["price"], x[0]["slug"]))
