@@ -194,7 +194,9 @@
      "name_en": "Stewed pork & dried eel with soy sauce",
      "prices": {
       "單價": 300
-     }
+     },
+     "note": "菜單自己說明：鯗是魚乾",
+     "note_en": "The menu prints “dried-Ele”, which we read as eel; its Chinese says dried fish"
     },
     {
      "name_zh": "酥炸肋邊肉",
@@ -229,7 +231,7 @@
      "prices": {
       "單價": 320
      },
-     "note_en": "The menu prints the line above again; the Chinese says pickled celery and dried chilis"
+     "note_en": "The printed menu repeats the previous dish's English here by mistake; the Chinese says pickled celery and dried chilis"
     },
     {
      "name_zh": "紅油牛肚條",
@@ -319,7 +321,7 @@
   },
   {
    "name": "頂鮮肉湯（每碗從泡饃、冒餄餎、手工拉麵任選一種）",
-   "name_en": "Meat soup (each with your choice of traditional bread \"pao mo\", soba noodles or hand-made noodles)",
+   "name_en": "Meat soup (each with your choice of flatbread \"mo\" torn into the soup, soba noodles or hand-made noodles)",
    "items": [
     {
      "name_zh": "葫蘆頭鮮湯",
@@ -445,7 +447,9 @@
      "name_en": "Deep-fried mozzarella cheese with sugar (2 pieces, daily limited quantity)",
      "prices": {
       "單價": 80
-     }
+     },
+     "note": "店家在預約菜那頁也列了這道",
+     "note_en": "The shop also lists it among the dishes to order 2 days ahead"
     }
    ]
   },
@@ -464,21 +468,21 @@
     },
     {
      "name_zh": "比翼連理魚四饗",
-     "our_en": "Fish served four ways",
+     "our_en": "Fish set in four dishes (one is made with lamb or pork)",
      "prices": {
       "單價": 1100
      },
      "note": "糖醋和橙香雙味魚片、爭鮮泡饃（羊或豬）、水乳奶湯鍋",
-     "note_en": "Fish slices in two flavours (sweet and sour, orange), bread in soup (lamb or pork), milky fish soup"
+     "note_en": "Fish slices in two flavours (sweet and sour, orange), bread in soup (lamb or pork), fish in a milky-white broth"
     },
     {
      "name_zh": "陝西燒魚梅",
-     "our_en": "Shaanxi-style braised whole fish",
+     "our_en": "Shaanxi-style whole fish in sauce",
      "prices": {
       "單價": 580
      },
      "note": "糖醋、蔥椒、柳橙三種口味選一種",
-     "note_en": "Choose one: sweet and sour, scallion and pepper, or orange"
+     "note_en": "Choose one sauce: sweet and sour, scallion with Sichuan pepper and chili (spicy), or orange"
     },
     {
      "name_zh": "臊子魚梅",
@@ -494,7 +498,8 @@
      "our_en": "Fried fish rolls (2 pieces)",
      "prices": {
       "單價": 100
-     }
+     },
+     "note_en": "The menu does not say what is rolled inside"
     },
     {
      "name_zh": "龍穿鳳翼（每只，最低預訂量 4 只）",
@@ -514,28 +519,29 @@
     },
     {
      "name_zh": "魚香茄盒（兩只）",
-     "our_en": "Eggplant stuffed with spiced pork (2 pieces)",
+     "our_en": "Eggplant stuffed with spiced pork, yuxiang style (2 pieces)",
      "prices": {
       "單價": 100
-     }
+     },
+     "note_en": "Yuxiang is a garlicky, sweet-sour, spicy sauce; there is no fish in it"
     },
     {
      "name_zh": "農家蒜香肉",
-     "our_en": "Steamed pork with garlic, farmhouse style",
+     "our_en": "Steamed pork with garlic, Shaanxi farmhouse style",
      "prices": {
       "單價": 280
      }
     },
     {
      "name_zh": "香酥骰子肉",
-     "our_en": "Crispy diced beef with Sichuan pepper",
+     "our_en": "Deep-fried diced beef with Sichuan pepper",
      "prices": {
       "單價": 300
      }
     },
     {
      "name_zh": "西藏肉湯奶茶（每斤）",
-     "our_en": "Tibetan milk tea with beef broth and brick tea (per jin, 600 g)",
+     "our_en": "Tibetan-style drink of brick tea, milk and beef broth (per jin, 600 g)",
      "prices": {
       "單價": 200
      }
