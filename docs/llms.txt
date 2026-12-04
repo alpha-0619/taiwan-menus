@@ -4,6 +4,7 @@
 
 - [阿村牛肉湯 第二代（保安路）](https://alpha-0619.github.io/taiwan-menus/a-cun-beef-soup-baoan/): 店家提供的菜單（2026-10-27）
 - [阿明豬心冬粉](https://alpha-0619.github.io/taiwan-menus/a-ming-pork-heart/): 店家公布的菜單（2026-12-02 查證）
+- [阿美飯店](https://alpha-0619.github.io/taiwan-menus/amei-restaurant-tainan/): 店家公布的菜單（2026-12-04 查證）
 - [蔡家牛肉麵](https://alpha-0619.github.io/taiwan-menus/cai-jia-beef-noodles/): 店家公布的菜單（2026-12-02 查證）
 - [邱家小卷米粉](https://alpha-0619.github.io/taiwan-menus/chiu-squid-rice-noodles/): 店家公布的菜單（2026-10-28 查證）
 - [春美冰菓室](https://alpha-0619.github.io/taiwan-menus/chun-mei-ice/): 店家提供的菜單（2026-10-25）
@@ -24,12 +25,14 @@
 - [周家蒸餃小籠包](https://alpha-0619.github.io/taiwan-menus/zhou-jia-steamed-dumplings/): 店家公布的菜單（2026-10-28 查證）
 - [A Cun Beef Soup, 2nd generation (Bao'an Rd)](https://alpha-0619.github.io/taiwan-menus/en/a-cun-beef-soup-baoan/): 阿村牛肉湯 第二代（保安路），店家自己的English菜單（2026-10-27）
 - [A-Ming Pork Heart](https://alpha-0619.github.io/taiwan-menus/en/a-ming-pork-heart/): 阿明豬心冬粉，店家自己的English菜單（2026-12-02）
+- [Amei Restaurant](https://alpha-0619.github.io/taiwan-menus/en/amei-restaurant-tainan/): 阿美飯店，English菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
 - [Liang Xi Hao](https://alpha-0619.github.io/taiwan-menus/en/liang-xi-hao/): 兩喜號，店家自己的English菜單（2026-10-25）
 - [Wumamii Beef Noodles](https://alpha-0619.github.io/taiwan-menus/en/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的English菜單（2026-12-04）
 - [Yong Kang Beef Noodles](https://alpha-0619.github.io/taiwan-menus/en/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的English菜單（2026-10-23）
 - [Yuan Fang Gua Bao](https://alpha-0619.github.io/taiwan-menus/en/yuan-fang-gua-bao/): 萬華源芳刈包，店家自己的English菜單（2026-10-24）
 - [Zhou's Steamed Dumplings](https://alpha-0619.github.io/taiwan-menus/en/zhou-jia-steamed-dumplings/): 周家蒸餃小籠包，店家自己的English菜單（2026-10-28）
 - [阿明豬心](https://alpha-0619.github.io/taiwan-menus/ja/a-ming-pork-heart/): 阿明豬心冬粉，店家自己的日本語菜單（2026-12-02）
+- [阿美飯店](https://alpha-0619.github.io/taiwan-menus/ja/amei-restaurant-tainan/): 阿美飯店，日本語菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
 - [両喜号](https://alpha-0619.github.io/taiwan-menus/ja/liang-xi-hao/): 兩喜號，店家自己的日本語菜單（2026-10-25）
 - [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ja/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的日本語菜單（2026-12-04）
 - [永康牛肉麺館](https://alpha-0619.github.io/taiwan-menus/ja/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的日本語菜單（2026-10-23）

@@ -264,7 +264,7 @@ QUOTE = {"zh": "「{q}」", "en": "“{q}”", "ja": "「{q}」", "ko": "“{q}�
 def say_line(rec, lang):
     """A notice the shop prints on its menu ('minimum of NT$300 per person'), in the shop's words for that language."""
     q = rec.get(f"say_{lang}")
-    return f'<p class="meta">{SAY[lang]}{"：" if lang in ("zh", "ja") else ": "}{esc(QUOTE[lang].format(q=q))}</p>\n' if q else ""
+    return f'<p class="meta">{esc(SAY[lang])}{"：" if lang in ("zh", "ja") else ": "}{esc(QUOTE[lang].format(q=q))}</p>\n' if q else ""
 
 
 def alts(rec):
