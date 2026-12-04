@@ -98,7 +98,8 @@ def from_price(rec):
     cheapest dish."""
     sets, one = [s for s in rec["sets"] if takeaway(s) and not sold_out(s)], singles_of(rec)
     if sets:
-        return f"外帶整組 {min(s['price'] for s in sets):,} 元起"
+        s = min(sets, key=lambda x: (x["price"], "外帶" not in x["how"]))
+        return f"{'外帶' if '外帶' in s['how'] else '宅配'}整組 {s['price']:,} 元起"
     if rec["sets"] and one:
         return f"外帶單點 {min(it['price'] for it in one):,} 元起、桌菜 {min(s['price'] for s in rec['sets']):,} 元起"
     if rec["sets"]:
