@@ -323,11 +323,15 @@ SVC_CARD = {"en": "The shop adds a {pct}% service charge to the dishes marked wi
             "ko": "메뉴에 서비스 요금이 표시된 메뉴에는 가게가 {pct}% 서비스 요금을 더합니다."}
 
 
-def service_line(p, pct, lang):
-    """'<br><small>含服務費約 505 元</small>' under the prices of a section with a service charge; '' otherwise."""
+def service_line(p, pct, lang, short=False):
+    """'<br><small>含服務費約 505 元</small>' under the prices of a section with a service charge; '' otherwise. short: the
+    amounts of several sizes in one phrase ('含服務費約 495／990 元'), for menus where every dish has the charge."""
     vals = [v for k, v in (p or {}).items() if k not in ("加價", "起")]
     if not pct or not vals:
         return ""
+    if short:
+        n = ("／" if lang == "zh" else " / NT$" if lang == "en" else " / ").join(f"{with_service(v, pct):,}" for v in vals)
+        return f"<br><small>{esc(SVC[lang].replace('{n:,}', '{n}').format(n=n, pct=pct))}</small>"
     return "<br><small>" + " ／ ".join(esc(SVC[lang].format(n=with_service(v, pct), pct=pct)) for v in vals) + "</small>"
 
 
@@ -447,7 +451,7 @@ def shop_page(rec, more="", line=""):
             note = f"<br><small>{esc(it['note'])}</small>" if it.get("note") else ""
             pick = "＊" if it.get("pick") else ""
             rows.append(f"<tr><td>{pick}{esc(it['name_zh'])}{note}{other}</td>"
-                        f"<td>{ASK['zh'] if it.get('ask') else esc(cell(it.get('prices')))}{service_line(it.get('prices'), pct, 'zh')}</td></tr>")
+                        f"<td>{ASK['zh'] if it.get('ask') else esc(cell(it.get('prices')))}{service_line(it.get('prices'), pct, 'zh', not is_official(rec))}</td></tr>")
             for size, price in (it.get("prices") or {}).items():
                 offers.append({"@type": "MenuItem", "name": it["name_zh"] if size in ("單價", "起") else f"{it['name_zh']}（{size}）",
                                "offers": {"@type": "Offer", "price": price, "priceCurrency": "TWD",
@@ -511,7 +515,7 @@ def shop_page_lang(rec, lang, more=""):
             star = STAR[lang] if ours and mixed else ""
             rows.append(f"<tr><td>{star}{esc(dname)}{note}<br><span lang=\"zh-Hant\" class=\"zh\">{esc(it['name_zh'])}</span>"
                         f"</td><td>{ASK[lang] if it.get('ask') else price_buttons(it.get('prices'), lang, it['name_zh'])}"
-                        f"{service_line(it.get('prices'), pct, lang)}</td></tr>")
+                        f"{service_line(it.get('prices'), pct, lang, not is_official(rec))}</td></tr>")
             for size, price in (it.get("prices") or {}).items():
                 offers.append({"@type": "MenuItem", "name": dname, "alternateName": it["name_zh"],
                                "offers": {"@type": "Offer", "price": price, "priceCurrency": "TWD",
