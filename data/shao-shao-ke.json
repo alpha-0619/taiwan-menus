@@ -1,0 +1,546 @@
+{
+ "kind": "store_posted",
+ "slug": "shao-shao-ke",
+ "name_zh": "勺勺客",
+ "name_en": "Shao Shao Ke",
+ "address": "台北市中正區杭州南路一段27號",
+ "city": "台北",
+ "phone": "02-2351-7148",
+ "hours": "週三～週日 11:30～14:30（最後點菜 13:50）、17:30～21:30（最後點菜 20:50）；週一、週二公休，一個月有五個週日時最後一個週日也休（店家置頂貼文寫的）",
+ "info_checked": "2026-12-04",
+ "provided": "店家自己放在臉書粉專相簿「店內菜單」的整本菜單（2023 年 2 月調價時換上的新版，粉專置頂貼文也請客人看這本），我們照著抄成文字；英文是店家寫的，明顯錯字改過，店家沒寫或印錯的由我們補翻，英文頁上有標．2026-12-04 往回看粉專貼文，2023 年 2 月之後沒有調價公告；拿 2026 年 6 月的食記比過 4 樣，價錢都一樣．陝西菜，近善導寺站 5 號出口",
+ "first_seen": "2026-12-04",
+ "changed": "2026-12-04",
+ "checked": "2026-12-04",
+ "sections": [
+  {
+   "name": "前菜小品",
+   "name_en": "Appetizers",
+   "items": [
+    {
+     "name_zh": "油潑醋芹",
+     "name_en": "Pickled celery with green onions & fagara oil",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "酸嗆土豆絲",
+     "name_en": "Stir-fried strips of potato with vinegar & dried chilis",
+     "prices": {
+      "單價": 150
+     }
+    },
+    {
+     "name_zh": "金邊娃娃菜",
+     "name_en": "Stir-fried baby Chinese cabbage with vinegar & soy sauce",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "椒拌雙耳",
+     "name_en": "Stir-fried wood ear with vinegar & dried chilis",
+     "prices": {
+      "單價": 190
+     }
+    }
+   ]
+  },
+  {
+   "name": "土坡混炒青",
+   "name_en": "Farmer-style stir-fried vegetables",
+   "items": [
+    {
+     "name_zh": "鮮溜A菠雙綠",
+     "name_en": "Stir-fried spinach & Chinese lettuce",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "嗆肉高麗",
+     "name_en": "Stir-fried cabbage with marinated pork slices & dried chilis",
+     "prices": {
+      "單價": 150
+     }
+    },
+    {
+     "name_zh": "快炒半天花穗",
+     "name_en": "Stir-fried betel blossoms & mushroom",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "快炒時令野蔬",
+     "name_en": "Stir-fried seasonal field vegetables",
+     "prices": {
+      "起": 140
+     },
+     "note": "菜單寫 140～240 元，不定時推出",
+     "note_en": "The menu says 140 to 240, not always available"
+    }
+   ]
+  },
+  {
+   "name": "風味豆腐",
+   "name_en": "Tofu dishes",
+   "items": [
+    {
+     "name_zh": "臊子豆腐",
+     "name_en": "Stir-fried tofu with vinegar sauce, diced pork and vegetables",
+     "prices": {
+      "單價": 170
+     }
+    },
+    {
+     "name_zh": "花齋豆腐",
+     "name_en": "Stir-fried tofu with pickled vegetables & bamboo",
+     "prices": {
+      "單價": 170
+     }
+    },
+    {
+     "name_zh": "虎皮會",
+     "name_en": "Stir-fried tofu with chilis",
+     "prices": {
+      "單價": 170
+     }
+    }
+   ]
+  },
+  {
+   "name": "雞肉料理",
+   "name_en": "Chicken",
+   "items": [
+    {
+     "name_zh": "抓炒桂花雞脯",
+     "name_en": "Stir-fried strips of chicken breast with eggs",
+     "prices": {
+      "單價": 220
+     }
+    },
+    {
+     "name_zh": "風酥雞",
+     "name_en": "Deep-fried de-boned chicken leg stuffed with green onions",
+     "prices": {
+      "單價": 320
+     }
+    }
+   ]
+  },
+  {
+   "name": "鮮魚料理",
+   "name_en": "Fish",
+   "items": [
+    {
+     "name_zh": "金齏玉膾",
+     "name_en": "Stir-fried fish filets with orange sauce",
+     "prices": {
+      "單價": 260
+     }
+    },
+    {
+     "name_zh": "蔥椒魚片",
+     "name_en": "Stir-fried fish filets with dried chilis & fagara sauce",
+     "prices": {
+      "單價": 260
+     }
+    },
+    {
+     "name_zh": "溜炒鮮",
+     "name_en": "Stir-fried fish filets and lamb meat with green onion sauce",
+     "prices": {
+      "單價": 300
+     }
+    }
+   ]
+  },
+  {
+   "name": "大肉料理",
+   "name_en": "Pork dishes",
+   "items": [
+    {
+     "name_zh": "溜炒大肉片",
+     "name_en": "Stir-fried sliced pork with anise-pepper & onion sauce",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "酸嗆大肉片",
+     "name_en": "Stir-fried sliced pork with pickled celery & pepper sauce",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "辣炒葫蘆頭",
+     "name_en": "Stir-fried pork intestine with chilis & mushroom",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "椒麻蹄筋",
+     "name_en": "Pork tendon with fagara hot sauce & cucumber strips",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "鯗鮮燒大肉",
+     "name_en": "Stewed pork & dried eel with soy sauce",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "酥炸肋邊肉",
+     "name_en": "Deep-fried strips of pork with ground cumin mix",
+     "prices": {
+      "單價": 220
+     }
+    },
+    {
+     "name_zh": "炙子骨排",
+     "name_en": "Deep-fried pork ribs with mixed ground spice",
+     "prices": {
+      "單價": 380
+     }
+    }
+   ]
+  },
+  {
+   "name": "牛肉料理",
+   "name_en": "Beef dishes",
+   "items": [
+    {
+     "name_zh": "爆炒牛肚條",
+     "name_en": "Stir-fried tripe strips with green onion sauce",
+     "prices": {
+      "單價": 320
+     }
+    },
+    {
+     "name_zh": "酸嗆牛肚條",
+     "our_en": "Stir-fried tripe strips with pickled celery & dried chilis",
+     "prices": {
+      "單價": 320
+     },
+     "note_en": "The menu prints the line above again; the Chinese says pickled celery and dried chilis"
+    },
+    {
+     "name_zh": "紅油牛肚條",
+     "name_en": "Tripe strips cooked with chili & pepper sauce",
+     "prices": {
+      "單價": 320
+     }
+    },
+    {
+     "name_zh": "甲乙膏",
+     "name_en": "Stir-fried sliced beef with onion and fermented soya beans",
+     "prices": {
+      "單價": 320
+     }
+    },
+    {
+     "name_zh": "酸嗆牛肉",
+     "name_en": "Stir-fried sliced beef with garlic and pickled celery",
+     "prices": {
+      "單價": 320
+     }
+    },
+    {
+     "name_zh": "辣炒牛肉",
+     "name_en": "Stir-fried sliced beef with chili & pepper sauce",
+     "prices": {
+      "單價": 320
+     }
+    },
+    {
+     "name_zh": "紅燜牛尾",
+     "name_en": "Stewed oxtail with carrots and seasonal vegetables",
+     "prices": {
+      "單價": 320
+     }
+    }
+   ]
+  },
+  {
+   "name": "羊肉料理",
+   "name_en": "Lamb dishes",
+   "items": [
+    {
+     "name_zh": "爆炒羊柳",
+     "name_en": "Stir-fried lamb pieces with onion sauce",
+     "prices": {
+      "單價": 340
+     }
+    },
+    {
+     "name_zh": "孜然羊柳",
+     "our_en": "Stir-fried lamb with cumin, onion and green pepper",
+     "prices": {
+      "單價": 340
+     },
+     "note_en": "The menu's English says pork here by mistake; the Chinese says lamb with cumin"
+    },
+    {
+     "name_zh": "辣炒羊柳",
+     "name_en": "Stir-fried lamb pieces with chili & pepper sauce",
+     "prices": {
+      "單價": 340
+     }
+    },
+    {
+     "name_zh": "醬滷羊排",
+     "name_en": "Stewed lamb ribs with star anise and soy sauce",
+     "prices": {
+      "單價": 410
+     }
+    },
+    {
+     "name_zh": "香酥羊排塊",
+     "name_en": "Deep-fried lamb with ground spice (cumin or pepper)",
+     "prices": {
+      "單價": 380
+     }
+    },
+    {
+     "name_zh": "新疆香酥羊肉串（一份四串）",
+     "name_en": "Deep-fried lamb skewers with cumin (4 skewers)",
+     "prices": {
+      "單價": 180
+     }
+    }
+   ]
+  },
+  {
+   "name": "頂鮮肉湯（每碗從泡饃、冒餄餎、手工拉麵任選一種）",
+   "name_en": "Meat soup (each with your choice of traditional bread \"pao mo\", soba noodles or hand-made noodles)",
+   "items": [
+    {
+     "name_zh": "葫蘆頭鮮湯",
+     "name_en": "Pork meat & intestine soup",
+     "prices": {
+      "單價": 180
+     }
+    },
+    {
+     "name_zh": "雙紅鮮湯",
+     "name_en": "Beef & duck's blood soup",
+     "prices": {
+      "單價": 200
+     }
+    },
+    {
+     "name_zh": "燒羊肉鮮湯",
+     "name_en": "Lamb soup",
+     "prices": {
+      "單價": 200
+     }
+    }
+   ]
+  },
+  {
+   "name": "風味澆頭麵",
+   "name_en": "Noodles and traditional bread",
+   "items": [
+    {
+     "name_zh": "寶雞涼條",
+     "name_en": "Cold noodles with spicy vinegar and deep-fried strips of chicken breast",
+     "prices": {
+      "單價": 280
+     }
+    },
+    {
+     "name_zh": "岐山臊子麵",
+     "name_en": "Hand-made noodles with vinegar sauce, diced pork and vegetables",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "小蔥羊肉拌麵",
+     "name_en": "Hand-made noodles with green onion, chili, diced lamb and vegetables",
+     "prices": {
+      "單價": 140
+     }
+    },
+    {
+     "name_zh": "小蔥醋汁涼餄餎",
+     "name_en": "Cold soba noodles with onion vinegar",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "油潑辣子溫餄餎",
+     "name_en": "Warm soba noodles with chili oil sauce",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "一兩元寶（一份五只）",
+     "name_en": "Boiled dumplings stuffed with pork, chives and spices (5 pieces)",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "饃餅（一只）",
+     "our_en": "Flatbread \"mo\" (one piece)",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "光麵（一份）",
+     "our_en": "Plain noodles (one portion)",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "白飯（一碗）",
+     "our_en": "Steamed rice (one bowl)",
+     "prices": {
+      "單價": 15
+     }
+    }
+   ]
+  },
+  {
+   "name": "甜點",
+   "name_en": "Dessert",
+   "items": [
+    {
+     "name_zh": "西桂稠酒",
+     "name_en": "Sweet Chinese rice wine",
+     "prices": {
+      "單價": 200
+     },
+     "note": "菜單寫酒精濃度約 2%",
+     "note_en": "About 2% alcohol, the menu says"
+    },
+    {
+     "name_zh": "核桃酪",
+     "name_en": "Walnut, dates and glutinous rice drink",
+     "prices": {
+      "單價": 200
+     }
+    },
+    {
+     "name_zh": "奶香小饅（一份兩只）",
+     "name_en": "Fried Chinese bread with condensed milk (2 pieces)",
+     "prices": {
+      "單價": 30
+     }
+    },
+    {
+     "name_zh": "蒙古炸奶豆腐（一份兩只，每日限量）",
+     "name_en": "Deep-fried mozzarella cheese with sugar (2 pieces, daily limited quantity)",
+     "prices": {
+      "單價": 80
+     }
+    }
+   ]
+  },
+  {
+   "name": "預約菜色（請提早 2 天預訂）",
+   "name_en": "Dishes to order 2 days in advance",
+   "items": [
+    {
+     "name_zh": "五福羊腿",
+     "our_en": "Lamb leg feast in five dishes",
+     "prices": {
+      "單價": 3000
+     },
+     "note": "涼拌羊皮凍、孜然香酥羊腿、醬滷羊排塊、扣湯泡饃、羊骨鮮湯",
+     "note_en": "Cold lamb-skin jelly, crispy lamb leg with cumin, soy-stewed lamb ribs, bread in broth, lamb bone soup"
+    },
+    {
+     "name_zh": "比翼連理魚四饗",
+     "our_en": "Fish served four ways",
+     "prices": {
+      "單價": 1100
+     },
+     "note": "糖醋和橙香雙味魚片、爭鮮泡饃（羊或豬）、水乳奶湯鍋",
+     "note_en": "Fish slices in two flavours (sweet and sour, orange), bread in soup (lamb or pork), milky fish soup"
+    },
+    {
+     "name_zh": "陝西燒魚梅",
+     "our_en": "Shaanxi-style braised whole fish",
+     "prices": {
+      "單價": 580
+     },
+     "note": "糖醋、蔥椒、柳橙三種口味選一種",
+     "note_en": "Choose one: sweet and sour, scallion and pepper, or orange"
+    },
+    {
+     "name_zh": "臊子魚梅",
+     "our_en": "Whole fish with diced meat sauce",
+     "prices": {
+      "單價": 680
+     },
+     "note": "豬肉、羊肉選一種",
+     "note_en": "Choose pork or lamb"
+    },
+    {
+     "name_zh": "魚藏劍（兩只）",
+     "our_en": "Fried fish rolls (2 pieces)",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "龍穿鳳翼（每只，最低預訂量 4 只）",
+     "our_en": "Boneless chicken wing stuffed with shiitake, bamboo shoot and ham (each, minimum 4)",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "新疆雙味羊盤飯",
+     "our_en": "Xinjiang lamb platter with rice",
+     "prices": {
+      "單價": 1000
+     },
+     "note": "羊肉抓飯、椒鹽羊排、孜然羊串、皮牙子和醋芹",
+     "note_en": "Lamb pilaf, salt-and-pepper lamb ribs, cumin lamb skewers, onion and pickled celery"
+    },
+    {
+     "name_zh": "魚香茄盒（兩只）",
+     "our_en": "Eggplant stuffed with spiced pork (2 pieces)",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "農家蒜香肉",
+     "our_en": "Steamed pork with garlic, farmhouse style",
+     "prices": {
+      "單價": 280
+     }
+    },
+    {
+     "name_zh": "香酥骰子肉",
+     "our_en": "Crispy diced beef with Sichuan pepper",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "西藏肉湯奶茶（每斤）",
+     "our_en": "Tibetan milk tea with beef broth and brick tea (per jin, 600 g)",
+     "prices": {
+      "單價": 200
+     }
+    }
+   ]
+  }
+ ]
+}
