@@ -1,0 +1,1055 @@
+{
+ "kind": "store_posted",
+ "slug": "jiabon-taiwanese-table",
+ "name_zh": "喫飯食堂",
+ "name_en": "Jiabon Taiwanese Table (Chi Fan Shi Tang)",
+ "name_ja": "喫飯食堂",
+ "name_ko": "츠판스탕(喫飯食堂)",
+ "address": "台北市大安區永康街8巷5號",
+ "city": "台北",
+ "phone": "02-2322-2632",
+ "info_checked": "2026-12-04",
+ "say_zh": "每人低消 300 元",
+ "say_en": "minimum of NT$300 per person",
+ "say_ja": "最低消費額 お一人様300元",
+ "say_ko": "한사람마다 최저300신대만달러",
+ "provided": "店家自己放在臉書粉專置頂貼文的菜單，我們照著抄成文字．貼文是 2024 年 3 月發的，菜單圖在 2026 年 7 到 11 月之間換過新的（從圖的編號推的）．店家寫 5 位以上可以點中份（小份的 1.5 倍）或大份（2 倍），大份的價錢圖上沒印．2027 年菜另外一頁",
+ "first_seen": "2026-12-04",
+ "changed": "2026-12-04",
+ "checked": "2026-12-04",
+ "sections": [
+  {
+   "name": "冷盤滷菜",
+   "name_en": "Cold plates and braised dishes",
+   "name_ja": "冷菜と煮込み",
+   "name_ko": "냉채와 조림",
+   "items": [
+    {
+     "name_zh": "烏魚子",
+     "our_en": "Mullet roe (karasumi)",
+     "our_ja": "カラスミ（ボラの卵）",
+     "our_ko": "숭어 어란",
+     "prices": {
+      "小": 480,
+      "中": 720
+     }
+    },
+    {
+     "name_zh": "蘆筍沙拉",
+     "our_en": "Asparagus salad",
+     "our_ja": "アスパラガスのサラダ",
+     "our_ko": "아스파라거스 샐러드",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "滷大腸",
+     "our_en": "Braised pork intestine",
+     "our_ja": "豚ホルモンの醤油煮込み",
+     "our_ko": "돼지 대창 간장 조림",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "黑豬肉香腸",
+     "our_en": "Black pork sausage",
+     "our_ja": "黒豚の台湾ソーセージ",
+     "our_ko": "흑돼지 소시지",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "滷桂竹筍",
+     "our_en": "Braised makino bamboo shoots",
+     "our_ja": "桂竹のたけのこの煮込み",
+     "our_ko": "대만 죽순 간장 조림(桂竹筍)",
+     "prices": {
+      "小": 150,
+      "中": 225
+     }
+    },
+    {
+     "name_zh": "滷豬腳（3 塊）",
+     "our_en": "Braised pork knuckle (3 pieces)",
+     "our_ja": "豚足の煮込み（3切れ）",
+     "our_ko": "족발 조림 (3조각)",
+     "prices": {
+      "單價": 180
+     }
+    },
+    {
+     "name_zh": "醬燒秋刀魚（2 塊）",
+     "our_en": "Pacific saury braised in soy sauce (2 pieces)",
+     "our_ja": "サンマの醤油煮（2切れ）",
+     "our_ko": "꽁치 간장 조림 (2조각)",
+     "prices": {
+      "單價": 140
+     }
+    }
+   ]
+  },
+  {
+   "name": "雞",
+   "name_en": "Chicken",
+   "name_ja": "鶏肉",
+   "name_ko": "닭고기",
+   "items": [
+    {
+     "name_zh": "白斬雞",
+     "our_en": "Poached chicken, served cold with dipping sauce",
+     "our_ja": "ゆで鶏（白斬鶏）",
+     "our_ko": "삶은 닭고기(바이잔지)",
+     "prices": {
+      "小": 320,
+      "中": 640
+     }
+    },
+    {
+     "name_zh": "油雞腿",
+     "our_en": "Soy-poached chicken leg",
+     "our_ja": "鶏もも肉の醤油煮（油鶏）",
+     "our_ko": "간장에 조린 닭다리(油雞)",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "三杯雞",
+     "our_en": "Three-cup chicken (soy sauce, sesame oil, rice wine, basil)",
+     "our_ja": "三杯鶏（醤油・ごま油・米酒とバジルの鶏炒め）",
+     "our_ko": "싼베이지(간장·참기름·쌀술·바질 닭볶음)",
+     "prices": {
+      "小": 300,
+      "中": 450
+     }
+    }
+   ]
+  },
+  {
+   "name": "牛",
+   "name_en": "Beef",
+   "name_ja": "牛肉",
+   "name_ko": "소고기",
+   "items": [
+    {
+     "name_zh": "沙茶牛肉",
+     "our_en": "Stir-fried beef with sacha sauce",
+     "our_ja": "牛肉の沙茶ソース炒め",
+     "our_ko": "사차 소스 소고기볶음",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "蔥爆牛肉",
+     "our_en": "Stir-fried beef with scallions",
+     "our_ja": "牛肉のねぎ炒め",
+     "our_ko": "소고기 파볶음",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    }
+   ]
+  },
+  {
+   "name": "豬",
+   "name_en": "Pork",
+   "name_ja": "豚肉",
+   "name_ko": "돼지고기",
+   "items": [
+    {
+     "name_zh": "麻油松阪腰花",
+     "our_en": "Pork neck and kidney in sesame oil and ginger",
+     "our_ja": "豚トロと豚マメ（腎臓）のごま油・生姜仕立て",
+     "our_ko": "돼지 항정살과 콩팥 참기름·생강 요리",
+     "prices": {
+      "小": 400,
+      "中": 540
+     }
+    },
+    {
+     "name_zh": "麻油腰花",
+     "our_en": "Pork kidney in sesame oil and ginger",
+     "our_ja": "豚マメ（腎臓）のごま油・生姜仕立て",
+     "our_ko": "돼지 콩팥 참기름·생강 요리",
+     "prices": {
+      "小": 280,
+      "中": 420
+     }
+    },
+    {
+     "name_zh": "麻油松阪",
+     "our_en": "Pork neck in sesame oil and ginger",
+     "our_ja": "豚トロのごま油・生姜仕立て",
+     "our_ko": "돼지 항정살 참기름·생강 요리",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "味噌松阪",
+     "our_en": "Pork neck with miso",
+     "our_ja": "豚トロの味噌風味",
+     "our_ko": "돼지 항정살 미소 양념",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "和風松阪",
+     "our_en": "Pork neck with Japanese-style sauce",
+     "our_ja": "豚トロの和風ソース",
+     "our_ko": "돼지 항정살 일본식 소스",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "蒜泥松阪",
+     "our_en": "Pork neck with garlic sauce",
+     "our_ja": "豚トロのニンニクソース",
+     "our_ko": "돼지 항정살 마늘 소스",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "蒜泥五花",
+     "our_en": "Pork belly with garlic sauce",
+     "our_ja": "豚バラのニンニクソース",
+     "our_ko": "삼겹살 마늘 소스",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "糖醋排骨",
+     "our_en": "Sweet and sour pork ribs",
+     "our_ja": "豚スペアリブの甘酢あん",
+     "our_ko": "탕수 돼지갈비",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "蒜香排骨",
+     "our_en": "Fried garlic pork ribs",
+     "our_ja": "揚げ豚スペアリブのニンニク風味",
+     "our_ko": "마늘향 돼지갈비튀김",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "芋香排骨",
+     "our_en": "Pork ribs with taro",
+     "our_ja": "豚スペアリブとタロイモ",
+     "our_ko": "토란 돼지갈비",
+     "prices": {
+      "單價": 240
+     }
+    },
+    {
+     "name_zh": "招牌煎豬肝",
+     "our_en": "Signature pan-fried pork liver",
+     "our_ja": "看板料理・豚レバーの炒め焼き",
+     "our_ko": "대표 메뉴 돼지 간 볶음",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "封肉（1 塊）",
+     "our_en": "Slow-braised block of pork belly \"feng rou\" (1 piece)",
+     "our_ja": "豚バラの塊の煮込み（封肉・1個）",
+     "our_ko": "통삼겹 간장찜(펑러우, 1덩이)",
+     "prices": {
+      "單價": 200
+     }
+    }
+   ]
+  },
+  {
+   "name": "小吃",
+   "name_en": "Small dishes",
+   "name_ja": "一品料理",
+   "name_ko": "간단한 요리",
+   "items": [
+    {
+     "name_zh": "宜蘭西魯肉",
+     "our_en": "Yilan-style thick cabbage and pork soup with egg floss \"xi lu rou\"",
+     "our_ja": "宜蘭風・白菜と豚肉のとろみ煮（西魯肉、揚げ卵入り）",
+     "our_ko": "대만 이란(宜蘭)식 걸쭉한 배추·돼지고기탕(시루러우)",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "南瓜豆腐",
+     "our_en": "Soft tofu in pumpkin sauce",
+     "our_ja": "豆腐のかぼちゃあんかけ",
+     "our_ko": "단호박 소스 연두부",
+     "prices": {
+      "小": 200,
+      "中": 300
+     },
+     "note_en": "Diners mention small shrimp and shiitake in the sauce",
+     "note_ja": "小エビやしいたけが入るという客の報告があります",
+     "note_ko": "작은 새우와 표고버섯이 들어간다는 손님 후기가 있습니다"
+    },
+    {
+     "name_zh": "紅燒豆腐",
+     "our_en": "Tofu braised in soy sauce",
+     "our_ja": "豆腐の醤油煮込み",
+     "our_ko": "두부 간장 조림",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "丁香小炒",
+     "our_en": "Stir-fried small dried fish (silver-stripe herring)",
+     "our_ja": "キビナゴ（小魚）の炒め物",
+     "our_ko": "말린 샛줄멸(멸치처럼 작은 생선) 볶음",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "四季肥腸",
+     "our_en": "Stir-fried green beans with pork intestine",
+     "our_ja": "いんげんと豚ホルモンの炒め物",
+     "our_ko": "줄기콩과 돼지 대창볶음",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "豆干肉絲",
+     "our_en": "Stir-fried pressed tofu with shredded pork",
+     "our_ja": "押し豆腐と豚肉の細切り炒め",
+     "our_ko": "말린 두부와 돼지고기채 볶음",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    }
+   ]
+  },
+  {
+   "name": "海鮮",
+   "name_en": "Seafood",
+   "name_ja": "海鮮",
+   "name_ko": "해산물",
+   "items": [
+    {
+     "name_zh": "清蒸小卷",
+     "our_en": "Steamed small squid",
+     "our_ja": "小イカの蒸し物",
+     "our_ko": "작은 오징어찜",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "五味小卷",
+     "our_en": "Small squid with five-flavour sauce",
+     "our_ja": "小イカの五味ソース",
+     "our_ko": "작은 오징어 오미 소스",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "蒜香小卷",
+     "our_en": "Crispy fried small squid with garlic",
+     "our_ja": "揚げ小イカのニンニク風味",
+     "our_ko": "마늘향 작은 오징어튀김",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "蔥薑小卷",
+     "our_en": "Small squid with scallion and ginger",
+     "our_ja": "小イカのねぎ生姜炒め",
+     "our_ko": "작은 오징어 파·생강볶음",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "茭白筍小卷",
+     "our_en": "Small squid with water bamboo",
+     "our_ja": "小イカとマコモダケの炒め物",
+     "our_ko": "작은 오징어와 줄풀순볶음",
+     "prices": {
+      "小": 280,
+      "中": 420
+     }
+    },
+    {
+     "name_zh": "蘆筍小卷",
+     "our_en": "Small squid with asparagus",
+     "our_ja": "小イカとアスパラガスの炒め物",
+     "our_ko": "작은 오징어와 아스파라거스볶음",
+     "prices": {
+      "小": 280,
+      "中": 420
+     }
+    },
+    {
+     "name_zh": "蒸蛤仔",
+     "our_en": "Steamed clams",
+     "our_ja": "ハマグリの蒸し物",
+     "our_ko": "대합찜",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "蒸絲瓜蛤仔",
+     "our_en": "Steamed loofah with clams",
+     "our_ja": "ヘチマとハマグリの蒸し物",
+     "our_ko": "수세미오이와 대합찜",
+     "prices": {
+      "小": 200,
+      "中": 300
+     },
+     "note": "這道在「青菜」也印了一次，寫 220／330",
+     "note_en": "Printed again under vegetables, there at 220 / 330",
+     "note_ja": "野菜のところにもう一度あり、そちらは220／330",
+     "note_ko": "'채소' 항목에도 한 번 더 나오며, 그쪽 가격은 220 / 330입니다"
+    },
+    {
+     "name_zh": "炒海瓜子",
+     "our_en": "Stir-fried small clams \"hai gua zi\"",
+     "our_ja": "海瓜子（小さな二枚貝）の炒め物",
+     "our_ko": "하이과쯔(작은 조개)볶음",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "蒜泥蚵",
+     "our_en": "Blanched oysters with garlic sauce",
+     "our_ja": "ゆでガキのニンニクソースがけ",
+     "our_ko": "마늘 소스를 끼얹은 데친 굴",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "蔭豉蚵",
+     "our_en": "Oysters with fermented black beans",
+     "our_ja": "カキの豆豉炒め",
+     "our_ko": "굴과 발효 검은콩(더우츠)볶음",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "紅燒花膠",
+     "our_en": "Fish maw braised in soy sauce",
+     "our_ja": "魚の浮き袋（花膠）の醤油煮込み",
+     "our_ko": "생선 부레 간장 조림",
+     "prices": {
+      "小": 320,
+      "中": 480
+     }
+    },
+    {
+     "name_zh": "鹹水蝦",
+     "our_en": "Shrimp boiled in salted water",
+     "our_ja": "エビの塩ゆで",
+     "our_ko": "소금물에 삶은 새우",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "枸杞蝦",
+     "our_en": "Shrimp with goji berries",
+     "our_ja": "エビのクコの実風味",
+     "our_ko": "구기자 새우",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "鳳梨蝦球",
+     "our_en": "Fried shrimp with pineapple and mayonnaise-style dressing",
+     "our_ja": "揚げエビとパイナップルのマヨネーズ系ソース和え",
+     "our_ko": "파인애플 새우튀김(마요네즈 계열 소스)",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "蘆筍蝦仁",
+     "our_en": "Shrimp with asparagus",
+     "our_ja": "エビとアスパラガスの炒め物",
+     "our_ko": "새우와 아스파라거스볶음",
+     "prices": {
+      "小": 280,
+      "中": 420
+     }
+    }
+   ]
+  },
+  {
+   "name": "魚",
+   "name_en": "Fish",
+   "name_ja": "魚",
+   "name_ko": "생선",
+   "items": [
+    {
+     "name_zh": "蒸午仔魚",
+     "our_en": "Steamed threadfin",
+     "our_ja": "ミナミコノシロ（白身魚）の蒸し物",
+     "our_ko": "네날가지찜(우짜이위, 흰살생선)",
+     "prices": {
+      "單價": 360
+     }
+    },
+    {
+     "name_zh": "蒸海鱸魚",
+     "our_en": "Steamed sea bass",
+     "our_ja": "スズキの蒸し物",
+     "our_ko": "농어찜",
+     "prices": {
+      "單價": 360
+     }
+    },
+    {
+     "name_zh": "紅燒海鱸魚",
+     "our_en": "Sea bass braised in soy sauce",
+     "our_ja": "スズキの醤油煮込み",
+     "our_ko": "농어 간장 조림",
+     "prices": {
+      "單價": 360
+     }
+    },
+    {
+     "name_zh": "蒸比目魚",
+     "our_en": "Steamed flatfish (halibut type)",
+     "our_ja": "ヒラメ・カレイ類の蒸し物",
+     "our_ko": "가자미찜(할리벗류)",
+     "prices": {
+      "單價": 360
+     }
+    }
+   ]
+  },
+  {
+   "name": "蛋",
+   "name_en": "Eggs",
+   "name_ja": "卵",
+   "name_ko": "달걀",
+   "items": [
+    {
+     "name_zh": "蝦仁炒蛋",
+     "our_en": "Scrambled eggs with shrimp",
+     "our_ja": "エビの卵炒め",
+     "our_ko": "새우 달걀볶음",
+     "prices": {
+      "小": 260,
+      "中": 390
+     }
+    },
+    {
+     "name_zh": "蕃茄炒蛋",
+     "our_en": "Scrambled eggs with tomato",
+     "our_ja": "トマトの卵炒め",
+     "our_ko": "토마토 달걀볶음",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "炒菜脯蛋",
+     "our_en": "Eggs with preserved radish",
+     "our_ja": "切り干し大根の卵焼き",
+     "our_ko": "말린 무절임 달걀부침",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "蔥炒蛋",
+     "our_en": "Scrambled eggs with scallions",
+     "our_ja": "ねぎの卵炒め",
+     "our_ko": "파 달걀볶음",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    }
+   ]
+  },
+  {
+   "name": "炸物",
+   "name_en": "Deep-fried",
+   "name_ja": "揚げ物",
+   "name_ko": "튀김",
+   "items": [
+    {
+     "name_zh": "起司軟殼蟹",
+     "our_en": "Soft-shell crab with cheese",
+     "our_ja": "ソフトシェルクラブのチーズ風味",
+     "our_ko": "치즈 소프트쉘 크랩",
+     "prices": {
+      "小": 300,
+      "中": 450
+     }
+    },
+    {
+     "name_zh": "梅汁比目魚",
+     "our_en": "Fried flatfish (halibut type) with plum sauce",
+     "our_ja": "揚げたヒラメ・カレイ類の梅ソース",
+     "our_ko": "매실 소스 가자미튀김(할리벗류)",
+     "prices": {
+      "小": 300,
+      "中": 450
+     }
+    },
+    {
+     "name_zh": "五香雞卷（8 塊）",
+     "our_en": "Five-spice rolls \"ji juan\" (8 pieces)",
+     "our_ja": "五香巻き（鶏巻・8切れ）",
+     "our_ko": "오향말이(지쥐안, 8조각)",
+     "prices": {
+      "單價": 280
+     },
+     "note_en": "The Chinese name says “chicken” (雞), but diners say the filling is pork",
+     "note_ja": "名前は「鶏」ですが、中身は豚肉という客の報告があります",
+     "note_ko": "중국어 이름에는 닭(雞)이 들어가지만 속은 돼지고기라는 손님 후기가 있습니다"
+    },
+    {
+     "name_zh": "炸花枝丸（4 顆）",
+     "our_en": "Fried cuttlefish balls (4 pieces)",
+     "our_ja": "イカ団子の揚げ物（4個）",
+     "our_ko": "갑오징어볼 튀김 (4개)",
+     "prices": {
+      "單價": 200
+     }
+    },
+    {
+     "name_zh": "招牌芋頭卷（4 塊）",
+     "our_en": "Signature taro rolls (4 pieces)",
+     "our_ja": "看板料理・タロイモ巻き（4切れ）",
+     "our_ko": "대표 메뉴 토란말이 (4조각)",
+     "prices": {
+      "單價": 160
+     }
+    },
+    {
+     "name_zh": "奇香豆腐（6 塊）",
+     "our_en": "Fried cakes of tofu and fish paste with coriander (6 pieces)",
+     "our_ja": "豆腐と魚介のすり身の揚げ物（香菜入り・6切れ）",
+     "our_ko": "어묵 두부튀김(생선·오징어살, 고수 들어감, 6조각)",
+     "prices": {
+      "單價": 150
+     }
+    }
+   ]
+  },
+  {
+   "name": "青菜",
+   "name_en": "Vegetables",
+   "name_ja": "野菜",
+   "name_ko": "채소",
+   "items": [
+    {
+     "name_zh": "椒鹽杏鮑菇",
+     "our_en": "Salt-and-pepper king oyster mushrooms",
+     "our_ja": "エリンギの塩胡椒風味",
+     "our_ko": "새송이버섯 소금후추볶음",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "三杯杏鮑菇",
+     "our_en": "Three-cup king oyster mushrooms (soy sauce, sesame oil, rice wine, basil)",
+     "our_ja": "エリンギの三杯鶏風炒め（醤油・ごま油・米酒とバジル）",
+     "our_ko": "새송이버섯 싼베이볶음(간장·참기름·쌀술·바질)",
+     "prices": {
+      "小": 240,
+      "中": 360
+     }
+    },
+    {
+     "name_zh": "塔香茄子",
+     "our_en": "Eggplant with basil",
+     "our_ja": "ナスのバジル炒め",
+     "our_ko": "가지 바질볶음",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "炒茭白筍",
+     "our_en": "Stir-fried water bamboo",
+     "our_ja": "マコモダケの炒め物",
+     "our_ko": "줄풀순볶음",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "炒蘆筍",
+     "our_en": "Stir-fried asparagus",
+     "our_ja": "アスパラガスの炒め物",
+     "our_ko": "아스파라거스볶음",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "櫻花蝦高麗菜",
+     "our_en": "Cabbage with sakura shrimp",
+     "our_ja": "桜エビとキャベツの炒め物",
+     "our_ko": "벚꽃새우 양배추볶음",
+     "prices": {
+      "小": 160,
+      "中": 240
+     }
+    },
+    {
+     "name_zh": "炒水蓮",
+     "our_en": "Stir-fried shuilian (crunchy water-plant stems)",
+     "our_ja": "水蓮（水草の茎）の炒め物",
+     "our_ko": "수이롄 줄기볶음(水蓮, 아삭한 수생 채소)",
+     "prices": {
+      "小": 160,
+      "中": 240
+     }
+    },
+    {
+     "name_zh": "炒空心菜（夏季）",
+     "our_en": "Stir-fried water spinach (summer)",
+     "our_ja": "空心菜の炒め物（夏）",
+     "our_ko": "공심채볶음 (여름)",
+     "prices": {
+      "小": 160,
+      "中": 240
+     }
+    },
+    {
+     "name_zh": "高山菠菜（冬季）",
+     "our_en": "High-mountain spinach (winter)",
+     "our_ja": "高山ほうれん草（冬）",
+     "our_ko": "고산 시금치 (겨울)",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "鹹蛋苦瓜",
+     "our_en": "Bitter melon with salted duck egg",
+     "our_ja": "ゴーヤと塩漬け卵（アヒル）の炒め物",
+     "our_ko": "소금에 절인 오리알을 얹은 여주볶음",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "鹹蛋花椰菜",
+     "our_en": "Broccoli with salted duck egg",
+     "our_ja": "ブロッコリーの塩漬け卵（アヒル）がけ",
+     "our_ko": "소금에 절인 오리알을 얹은 브로콜리",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "蒸絲瓜蛤仔",
+     "our_en": "Steamed loofah with clams",
+     "our_ja": "ヘチマとハマグリの蒸し物",
+     "our_ko": "수세미오이와 대합찜",
+     "prices": {
+      "小": 220,
+      "中": 330
+     }
+    },
+    {
+     "name_zh": "蒸莧菜吻仔魚",
+     "our_en": "Steamed amaranth greens with whitebait",
+     "our_ja": "ヒユ菜としらすの蒸し物",
+     "our_ko": "비름나물과 잔멸치찜",
+     "prices": {
+      "小": 200,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "蒸高麗菜",
+     "our_en": "Steamed cabbage",
+     "our_ja": "キャベツの蒸し物",
+     "our_ko": "양배추찜",
+     "prices": {
+      "小": 180,
+      "中": 270
+     }
+    }
+   ]
+  },
+  {
+   "name": "湯",
+   "name_en": "Soups",
+   "name_ja": "スープ",
+   "name_ko": "국",
+   "items": [
+    {
+     "name_zh": "薑絲魚湯",
+     "our_en": "Fish soup with ginger",
+     "our_ja": "魚と生姜のスープ",
+     "our_ko": "생강채 생선국",
+     "prices": {},
+     "note": "菜單圖上沒印價錢",
+     "note_en": "No price on the menu",
+     "note_ja": "メニューに料金なし",
+     "note_ko": "메뉴에 가격 없음"
+    },
+    {
+     "name_zh": "味噌魚湯",
+     "our_en": "Miso fish soup",
+     "our_ja": "魚の味噌スープ",
+     "our_ko": "미소 생선국",
+     "prices": {},
+     "note": "菜單圖上沒印價錢",
+     "note_en": "No price on the menu",
+     "note_ja": "メニューに料金なし",
+     "note_ko": "메뉴에 가격 없음"
+    },
+    {
+     "name_zh": "刈菜湯（冬季）",
+     "our_en": "Mustard green soup (winter)",
+     "our_ja": "カラシナのスープ（冬）",
+     "our_ko": "갓국 (겨울)",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "冬瓜湯（夏季）",
+     "our_en": "Winter melon soup (summer)",
+     "our_ja": "冬瓜のスープ（夏）",
+     "our_ko": "동과국 (여름)",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "酸菜竹筍肉片湯",
+     "our_en": "Pork, pickled mustard green and bamboo shoot soup",
+     "our_ja": "豚肉と酸菜（高菜漬け）とたけのこのスープ",
+     "our_ko": "돼지고기·갓절임·죽순국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "味噌芋丸湯",
+     "our_en": "Miso soup with taro balls",
+     "our_ja": "タロイモ団子の味噌スープ",
+     "our_ko": "토란 완자 미소국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "蛤仔湯",
+     "our_en": "Clam soup",
+     "our_ja": "ハマグリのスープ",
+     "our_ko": "대합국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "絲瓜蛤仔湯",
+     "our_en": "Loofah and clam soup",
+     "our_ja": "ヘチマとハマグリのスープ",
+     "our_ko": "수세미오이와 대합국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "莧菜小魚湯",
+     "our_en": "Amaranth greens and small fish soup",
+     "our_ja": "ヒユ菜と小魚のスープ",
+     "our_ko": "비름나물 잔멸치국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "蘆筍湯",
+     "our_en": "Asparagus soup",
+     "our_ja": "アスパラガスのスープ",
+     "our_ko": "아스파라거스국",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    }
+   ]
+  },
+  {
+   "name": "主食",
+   "name_en": "Rice and noodles",
+   "name_ja": "ご飯と麺",
+   "name_ko": "밥과 국수",
+   "items": [
+    {
+     "name_zh": "白飯",
+     "our_en": "Steamed rice",
+     "our_ja": "白ご飯",
+     "our_ko": "흰밥",
+     "prices": {
+      "單價": 20
+     }
+    },
+    {
+     "name_zh": "豬油拌飯",
+     "our_en": "Rice with lard",
+     "our_ja": "ラードの混ぜご飯",
+     "our_ko": "돼지기름 비빔밥",
+     "prices": {
+      "單價": 20
+     }
+    },
+    {
+     "name_zh": "滷肉飯",
+     "our_en": "Braised pork rice (lu rou fan)",
+     "our_ja": "魯肉飯（豚肉の煮込みかけご飯）",
+     "our_ko": "루러우판(돼지고기조림 덮밥)",
+     "prices": {
+      "單價": 30
+     }
+    },
+    {
+     "name_zh": "麻油麵線",
+     "our_en": "Thin noodles with sesame oil",
+     "our_ja": "ごま油の麺線",
+     "our_ko": "참기름 소면(몐셴)",
+     "prices": {
+      "單價": 40
+     }
+    },
+    {
+     "name_zh": "烏魚子炒飯",
+     "our_en": "Fried rice with mullet roe",
+     "our_ja": "カラスミチャーハン",
+     "our_ko": "숭어 어란 볶음밥",
+     "prices": {
+      "單價": 400
+     }
+    },
+    {
+     "name_zh": "蝦仁炒飯",
+     "our_en": "Shrimp fried rice",
+     "our_ja": "エビチャーハン",
+     "our_ko": "새우볶음밥",
+     "prices": {
+      "單價": 220
+     }
+    },
+    {
+     "name_zh": "肉絲炒飯",
+     "our_en": "Fried rice with shredded pork",
+     "our_ja": "豚肉の細切りチャーハン",
+     "our_ko": "돼지고기채 볶음밥",
+     "prices": {
+      "單價": 200
+     }
+    }
+   ]
+  },
+  {
+   "name": "桌菜（每桌 10 人；店家貼文寫不加一成，也可以客製）",
+   "name_en": "Banquet tables for 10 (no 10% service charge, the shop's post says; other menus on request)",
+   "name_ja": "10人用の宴席コース（お店の投稿ではサービス料10%なし、内容の相談も可）",
+   "name_ko": "10인용 연회 코스 (가게 게시물에 따르면 봉사료 10% 없음, 구성 변경 문의 가능)",
+   "items": [
+    {
+     "name_zh": "8,800 元桌菜",
+     "our_en": "NT$8,800 table, 11 courses",
+     "our_ja": "8,800元コース（11品）",
+     "our_ko": "NT$8,800 코스 (11가지)",
+     "prices": {
+      "單價": 8800
+     },
+     "note": "三陽開泰、白玉放山雞、清蒸海上鮮、碧綠海大蝦、樹子蒸鮑魚、花膠燒雙寶、宜蘭西魯鍋、櫻花蝦米糕、季節時蔬湯、甜點雙美味、寶島鮮水果",
+     "note_en": "Three-item cold platter, poached free-range chicken, steamed fish, prawns with greens, steamed abalone with pickled cordia berries, braised fish maw, Yilan-style cabbage and pork pot, sticky rice with sakura shrimp, seasonal vegetable soup, two desserts, fruit",
+     "note_ja": "三種の冷菜、ゆで地鶏（白斬鶏）、魚の蒸し物、大エビと青菜、アワビの破布子（塩漬けの木の実）蒸し、魚の浮き袋の煮込み、宜蘭風・白菜と豚肉の煮込み鍋、桜エビのおこわ、季節野菜のスープ、デザート2種、果物",
+     "note_ko": "세 가지 냉채, 놓아기른 닭 백숙, 생선찜, 왕새우와 채소, 전복찜, 생선 부레 조림, 대만 이란(宜蘭)식 배추전골, 벚꽃새우 찰밥, 제철 채소국, 디저트 두 가지, 과일"
+    },
+    {
+     "name_zh": "12,800 元桌菜",
+     "our_en": "NT$12,800 table, 11 courses",
+     "our_ja": "12,800元コース（11品）",
+     "our_ko": "NT$12,800 코스 (11가지)",
+     "prices": {
+      "單價": 12800
+     },
+     "note": "山珍海味拼、雙味放山雞、樹子海上鮮、碧綠海大蝦、清蒸大鮑魚、花膠燒干貝、正宗佛跳牆、蓮子香米糕、養生四寶湯、甜點雙美味、寶島鮮水果",
+     "note_en": "Assorted cold platter, free-range chicken two ways, fish with pickled cordia berries, prawns with greens, steamed large abalone, fish maw with dried scallops, Buddha jumps over the wall, sticky rice with lotus seeds, four-treasure soup, two desserts, fruit",
+     "note_ja": "冷菜の盛り合わせ、地鶏の二種仕立て、魚の破布子（塩漬けの木の実）蒸し、大エビと青菜、大アワビの蒸し物、魚の浮き袋と干し貝柱の煮込み、佛跳牆、蓮の実のおこわ、四宝スープ、デザート2種、果物",
+     "note_ko": "모둠 냉채, 두 가지 맛 놓아기른 닭, 생선찜, 왕새우와 채소, 큰 전복찜, 생선 부레와 말린 관자 조림, 불도장, 연자 찰밥, 네 가지 재료로 끓인 보양탕(四寶湯), 디저트 두 가지, 과일"
+    }
+   ]
+  }
+ ]
+}
