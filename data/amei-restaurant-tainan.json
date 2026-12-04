@@ -43,7 +43,9 @@
      "prices": {
       "小": 250,
       "大": 450
-     }
+     },
+     "note_en": "Usually made with pork as well",
+     "note_ja": "ふつう豚肉も入ります"
     },
     {
      "name_zh": "蟳丸",
@@ -180,7 +182,7 @@
     {
      "name_zh": "雙合紅蟳米糕",
      "our_en": "Double crab migao (sticky rice with crab)",
-     "our_ja": "蟹おこわ（蟹を2倍）",
+     "our_ja": "蟹おこわ（蟹2倍）",
      "prices": {
       "單價": 1800
      }
@@ -233,7 +235,8 @@
      "prices": {
       "小": 500,
       "大": 1000
-     }
+     },
+     "note_en": "Contains pork"
     },
     {
      "name_zh": "白灼蝦",
@@ -256,7 +259,7 @@
     {
      "name_zh": "洋燒草蝦",
      "our_en": "Sweet and sour tiger shrimp",
-     "our_ja": "ウシエビの洋風焼き",
+     "our_ja": "揚げウシエビ（ブラックタイガー）の甘酢だれ",
      "prices": {
       "小": 450,
       "大": 900
@@ -297,8 +300,8 @@
       "單價": 750
      },
      "note": "外文菜單寫要等 30 分鐘",
-     "note_en": "Allow 30 minutes, the shop says",
-     "note_ja": "30分待ちます"
+     "note_en": "Allow 30 minutes, the shop says. A halibut-type flatfish, not cod",
+     "note_ja": "お店の案内では約30分かかります。オヒョウ・カラスガレイ類の白身魚です"
     },
     {
      "name_zh": "蔥油龍虎斑",
@@ -309,7 +312,7 @@
      },
      "note": "外文菜單寫要等 40 分鐘",
      "note_en": "Allow 40 minutes, the shop says",
-     "note_ja": "40分待ちます"
+     "note_ja": "お店の案内では約40分かかります"
     },
     {
      "name_zh": "五柳枝魚",
@@ -320,7 +323,7 @@
      },
      "note": "外文菜單寫「五柳枝龍虎斑」，要等 50 分鐘",
      "note_en": "Allow 50 minutes, the shop says",
-     "note_ja": "50分待ちます"
+     "note_ja": "お店の案内では約50分かかります"
     },
     {
      "name_zh": "蔥油紅鰷",
@@ -385,7 +388,8 @@
      "prices": {
       "小": 500,
       "大": 1000
-     }
+     },
+     "note_ja": "揚げてから甘酸っぱいたれをからめた料理です"
     },
     {
      "name_zh": "洋燒花枝",
@@ -394,7 +398,8 @@
      "prices": {
       "小": 400,
       "大": 800
-     }
+     },
+     "note_ja": "揚げてから甘酸っぱいたれをからめた料理です"
     },
     {
      "name_zh": "糖醋排骨",
@@ -514,7 +519,7 @@
       "大": 800
      },
      "note": "店家同一天貼的外文菜單，大份寫 700",
-     "note_en": "The shop's foreign-language menu, posted the same day, says 700 for the large",
+     "note_en": "The shellfish is surf clam (hokkigai). The shop's foreign-language menu, posted the same day, says 700 for the large",
      "note_ja": "同じ日に載せた外国語メニューでは大が700"
     },
     {
@@ -601,8 +606,8 @@
       "單價": 4200
      },
      "note": "烏魚子（小）、三色拼盤（小）、乾炒鱔魚（小）、桂花干貝（小）、紅蟳米糕、砂鍋鴨、布丁．外文菜單寫 4~5 人",
-     "note_en": "Mullet roe (small), three kind platter (small), stir-fried eel (small), stir-fried scallops with egg (small), crab migao, duck casserole, pudding. The foreign-language menu says 4–5 people",
-     "note_ja": "焼きカラスミ（小）、三品盛合わせ（小）、タウナギ炒め（小）、ホタテと卵の炒め物（小）、蟹おこわ、ダック入り土鍋、プリン。外国語メニューでは4〜5人"
+     "note_en": "Mullet roe (small), three kind platter (small), dry stir-fried eel (small), stir-fried scallops with egg (small), crab migao, duck casserole, pudding. The foreign-language menu says 4–5 people",
+     "note_ja": "焼きカラスミ（小）、三品盛合わせ（小）、タウナギの汁なし炒め（小）、ホタテと卵の炒め物（小）、蟹おこわ、ダック入り土鍋、プリン。外国語メニューでは4〜5人"
     },
     {
      "name_zh": "6,000 元合菜（6–8 人份，限店內）",
@@ -612,8 +617,8 @@
       "單價": 6000
      },
      "note": "烏魚子（小）、三色拼盤（小）、桂花干貝魚翅（小）、肉米蝦（小）、乾炒鱔魚（小）、紅蟳米糕、蔥油扁鱈、砂鍋鴨、布丁、八寶冰．外文菜單寫 5~7 人",
-     "note_en": "Mullet roe (small), three kind platter (small), stir-fried scallops with egg and shark's fin (small), shrimp thick soup (small), stir-fried eel (small), crab migao, steamed cod fish, duck casserole, pudding, eight-treasure shaved ice. The foreign-language menu says 5–7 people",
-     "note_ja": "焼きカラスミ（小）、三品盛合わせ（小）、フカヒレと卵の炒め物（小）、エビと肉入りとろみスープ（小）、タウナギ炒め（小）、蟹おこわ、ヒラメの蒸し物、ダック入り土鍋、プリン、バーバオビン。外国語メニューでは5〜7人"
+     "note_en": "Mullet roe (small), three kind platter (small), stir-fried scallops with egg and shark's fin (small), shrimp thick soup (small), dry stir-fried eel (small), crab migao, steamed cod fish, duck casserole, pudding, eight-treasure shaved ice. The foreign-language menu says 5–7 people",
+     "note_ja": "焼きカラスミ（小）、三品盛合わせ（小）、フカヒレと卵の炒め物（小）、エビと肉入りとろみスープ（小）、タウナギの汁なし炒め（小）、蟹おこわ、ヒラメの蒸し物、ダック入り土鍋、プリン、バーバオビン。外国語メニューでは5〜7人"
     },
     {
      "name_zh": "8,000 元全席（10 人份）",
@@ -623,8 +628,8 @@
       "單價": 8000
      },
      "note": "烏魚子、四碟拼盤、紅蟳米糕、桂花干貝、乾炒鱔魚、蔥油龍虎斑、燉八其貝肚、砂鍋鴨、布丁、八寶冰或冰淇淋",
-     "note_en": "Mullet roe, four kind platter, crab migao, stir-fried scallops with egg, stir-fried eel, steamed grouper, pork tripe and scallops soup, duck casserole, pudding, eight-treasure shaved ice or ice cream",
-     "note_ja": "焼きカラスミ、四品盛り合わせ、蟹おこわ、ホタテと卵の炒め物、タウナギ炒め、ハタの蒸し物、ホッキ貝と豚ガツのスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
+     "note_en": "Mullet roe, four kind platter, crab migao, stir-fried scallops with egg, dry stir-fried eel, steamed grouper, pork tripe and scallops soup, duck casserole, pudding, eight-treasure shaved ice or ice cream",
+     "note_ja": "焼きカラスミ、四品盛り合わせ、蟹おこわ、ホタテと卵の炒め物、タウナギの汁なし炒め、ハタの蒸し物、ホッキ貝と豚ガツのスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
     },
     {
      "name_zh": "10,000 元全席",
@@ -635,7 +640,7 @@
      },
      "note": "烏魚子、四碟拼盤、桂花干貝魚翅、雙合紅蟳米糕、白灼大蝦、蔥油龍虎斑、燉九孔鮑魚肚、砂鍋鴨、布丁、八寶冰或冰淇淋",
      "note_en": "Mullet roe, four kind platter, stir-fried scallops with egg and shark's fin, double crab migao, boiled prawns, steamed grouper, small abalone and pork tripe soup, duck casserole, pudding, eight-treasure shaved ice or ice cream",
-     "note_ja": "焼きカラスミ、四品盛り合わせ、フカヒレと卵の炒め物、蟹おこわ（蟹を2倍）、ゆでウシエビ、ハタの蒸し物、トコブシと豚ガツのスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
+     "note_ja": "焼きカラスミ、四品盛り合わせ、フカヒレと卵の炒め物、蟹おこわ（蟹2倍）、ゆでウシエビ、ハタの蒸し物、トコブシと豚ガツのスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
     },
     {
      "name_zh": "12,000 元全席",
@@ -646,7 +651,7 @@
      },
      "note": "烏魚子、五碟拼盤、紅燒排翅、雙合紅蟳米糕、蒜茸大蝦（10 隻）、蔥油龍虎斑、雞仔豬肚鱉、砂鍋鴨、布丁、八寶冰或冰淇淋",
      "note_en": "Mullet roe, five kind platter, braised whole shark's fin, double crab migao, garlic tiger shrimp (10), steamed grouper, chicken soup with pork stomach and softshell turtle, duck casserole, pudding, eight-treasure shaved ice or ice cream",
-     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿煮、蟹おこわ（蟹を2倍）、大エビのおろしニンニク炒め（10尾）、ハタの蒸し物、スッポンの蒸しスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
+     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿煮、蟹おこわ（蟹2倍）、大エビのおろしニンニク炒め（10尾）、ハタの蒸し物、スッポン・鶏肉・豚ガツ（胃）の蒸しスープ、ダック入り土鍋、プリン、バーバオビンまたはアイスクリーム"
     },
     {
      "name_zh": "15,000 元全席（限店內）",
@@ -657,7 +662,7 @@
      },
      "note": "烏魚子、五碟拼盤、清燉排翅（10 盅）、雙合紅蟳米糕、蒜茸大蝦（10 隻）、清蒸紅鰷、白燒帶子、砂鍋鴨、布丁、八寶冰",
      "note_en": "Mullet roe, five kind platter, whole shark's fin in clear soup (10 bowls), double crab migao, garlic tiger shrimp (10), steamed coral trout, braised scallops, duck casserole, pudding, eight-treasure shaved ice",
-     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿入り澄ましスープ（10椀）、蟹おこわ（蟹を2倍）、大エビのおろしニンニク炒め（10尾）、スジアラの蒸し物、ホタテの塩味煮、ダック入り土鍋、プリン、バーバオビン"
+     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿入り澄ましスープ（10椀）、蟹おこわ（蟹2倍）、大エビのおろしニンニク炒め（10尾）、スジアラの蒸し物、貝柱の塩味煮、ダック入り土鍋、プリン、バーバオビン"
     },
     {
      "name_zh": "18,800 元全席（限店內）",
@@ -668,7 +673,7 @@
      },
      "note": "烏魚子、五碟拼盤、清燉排翅（10 盅）、雙合紅蟳米糕、蒜茸大蝦（10 隻）、清蒸紅鰷、車輪鮑魚、香菇干貝燉雞、布丁、八寶冰",
      "note_en": "Mullet roe, five kind platter, whole shark's fin in clear soup (10 bowls), double crab migao, garlic tiger shrimp (10), steamed coral trout, abalone, chicken soup with shiitake and dried scallop, pudding, eight-treasure shaved ice",
-     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿入り澄ましスープ（10椀）、蟹おこわ（蟹を2倍）、大エビのおろしニンニク炒め（10尾）、スジアラの蒸し物、アワビ、鶏としいたけと干し貝柱のスープ、プリン、バーバオビン"
+     "note_ja": "焼きカラスミ、五品盛り合わせ、フカヒレの姿入り澄ましスープ（10椀）、蟹おこわ（蟹2倍）、大エビのおろしニンニク炒め（10尾）、スジアラの蒸し物、アワビ、鶏としいたけと干し貝柱のスープ、プリン、バーバオビン"
     }
    ],
    "service": true
@@ -681,7 +686,7 @@
     {
      "name_zh": "洋燒肉",
      "our_en": "Sweet and sour pork",
-     "our_ja": "豚肉の洋風焼き",
+     "our_ja": "揚げ豚肉の甘酢だれ",
      "prices": {
       "單價": 700
      }
@@ -745,7 +750,7 @@
     {
      "name_zh": "白燒帶子",
      "our_en": "Braised scallops",
-     "our_ja": "ホタテの塩味煮",
+     "our_ja": "貝柱の塩味煮",
      "prices": {
       "單價": 1200
      }

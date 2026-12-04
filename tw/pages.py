@@ -275,12 +275,13 @@ def alts(rec):
 
 
 def cell_lang(p, lang):
-    """{'大': 70, '小': 35} -> 'Large 70 / Small 35'; {'10個': 70, '1個': 7} -> '70 (10 pcs) / 7 (1 pc)'."""
+    """{'大': 70, '小': 35} -> 'Large 70 / Small 35'; {'10個': 70, '1個': 7} -> '70 (10 pcs) / 7 (1 pc)';
+    {'1人份': 150, '5人以上': 600} -> '150 (for 1) / 600 (for 5 or more)'."""
     if not p:
         return "—"
     out = []
     for k, v in p.items():
-        n = re.fullmatch(r"(\d+)個", k)
+        n, who = re.fullmatch(r"(\d+)個", k), re.fullmatch(r"(\d+)人(份|以上)", k)
         if k == "單價":
             out.append(f"{v}")
         elif k == "起":
@@ -291,6 +292,10 @@ def cell_lang(p, lang):
             count = {"en": f"{n.group(1)} pc" + ("" if n.group(1) == "1" else "s"), "ja": f"{n.group(1)}個",
                      "ko": f"{n.group(1)}개"}[lang]
             out.append(f"{v} ({count})")
+        elif who:
+            x, more = who.group(1), who.group(2) == "以上"
+            out.append({"en": f"{v} (for {x}" + (" or more)" if more else ")"), "ja": f"{v}（{x}人" + ("以上）" if more else "前）"),
+                        "ko": f"{v} ({x}인" + (" 이상)" if more else "분)")}[lang])
         else:
             raise ValueError(f"no {lang} label for the price {k!r} in {p}")
     return " / ".join(out)
