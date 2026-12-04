@@ -1,0 +1,884 @@
+{
+ "kind": "store_posted",
+ "slug": "mr-goose-hualien",
+ "name_zh": "鵝肉先生",
+ "name_en": "Mr. Goose",
+ "name_ja": "鵝肉先生（Mr. Goose）",
+ "address": "花蓮縣花蓮市林森路224號",
+ "city": "花蓮",
+ "phone": "03-833-1902、03-833-1906",
+ "hours": "11:00～21:00，週三公休（點菜單上寫的）",
+ "info_checked": "2026-12-04",
+ "say_zh": "建議份量：小份1～3人．中份3～5人．大份5人以上",
+ "say_en": "suggested portions: small for 1–3 people, medium for 3–5, large for 5 or more",
+ "say_ja": "おすすめの量：小は1〜3人、中は3〜5人、大は5人以上",
+ "provided": "店家自己 2026-01-05 貼在臉書粉專（鵝肉先生林森店）的點菜單，我們照著抄成文字；英文、日文菜名是店家自己圖片菜單上寫的（2024 年貼的，明顯錯字改過），店家沒寫或印錯的由我們補翻，外文頁上有標．2026-12-04 看粉專，1 月之後沒有調價公告．原本中山路那家 2025 年 10 月底收了，現在在林森路",
+ "first_seen": "2026-12-04",
+ "changed": "2026-12-04",
+ "checked": "2026-12-04",
+ "sections": [
+  {
+   "name": "鵝、雞",
+   "name_en": "Goose and chicken",
+   "name_ja": "ガチョウと鶏",
+   "items": [
+    {
+     "name_zh": "鵝肉前段（瘦一點）",
+     "name_en": "Goose Meat: Breast & Wing (served warm)",
+     "name_ja": "ゆでガチョウの胸肉＆手羽先",
+     "prices": {
+      "1人份": 150,
+      "2人份": 250,
+      "3人份": 350,
+      "4人份": 480,
+      "5人以上": 600
+     }
+    },
+    {
+     "name_zh": "鵝肉後段（有肥有瘦）",
+     "name_en": "Goose Meat: Thigh & Leg (served warm)",
+     "name_ja": "ゆでガチョウのもも肉",
+     "prices": {
+      "1人份": 150,
+      "2人份": 250,
+      "3人份": 350,
+      "4人份": 480,
+      "5人以上": 600
+     }
+    },
+    {
+     "name_zh": "冰脆蔥油雞",
+     "name_en": "Boneless Chicken (served iced cold)",
+     "name_ja": "ゆで鶏肉の葱油ソース（胸肉&もも肉の冷菜）",
+     "prices": {
+      "單價": 150
+     }
+    },
+    {
+     "name_zh": "冰脆蔥油雞翅",
+     "name_en": "Chicken Wing (served iced cold)",
+     "name_ja": "ゆで鶏肉の葱油ソース（手羽先の冷菜）",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "鵝腸",
+     "name_en": "Goose Intestines",
+     "name_ja": "ゆでガチョウの大腸",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "鵝胗",
+     "name_en": "Goose Stomach (gizzard)",
+     "name_ja": "ゆでガチョウのスナギモ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "滷鵝胗",
+     "our_en": "Braised goose gizzard",
+     "our_ja": "ガチョウのスナギモの煮込み",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "鵝心",
+     "name_en": "Goose Heart",
+     "name_ja": "ゆでガチョウのハツ",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "鵝尺（胰）",
+     "name_en": "Goose Pancreas",
+     "name_ja": "ゆでガチョウの内臓類",
+     "prices": {
+      "單價": 60
+     },
+     "note_ja": "膵臓です"
+    },
+    {
+     "name_zh": "鵝肝",
+     "name_en": "Goose Liver",
+     "name_ja": "ゆでガチョウのキモ",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "糯米鵝血（米血糕）",
+     "name_en": "Blood Rice Cake w/home made sauce",
+     "name_ja": "ガチョウの血ともち米を混ぜて蒸した物（汁なし）",
+     "prices": {
+      "單價": 45
+     },
+     "note_en": "Goose blood and sticky rice, steamed"
+    },
+    {
+     "name_zh": "土雞血（乾）",
+     "name_en": "Blood Pudding w/home made sauce",
+     "name_ja": "地鶏の血の塊（汁なし）",
+     "prices": {
+      "單價": 45
+     },
+     "note_en": "Chicken blood, set firm like tofu"
+    },
+    {
+     "name_zh": "鵝掌（不切）",
+     "name_en": "Goose Feet (not cut)",
+     "name_ja": "ガチョウの足（切らない）",
+     "prices": {
+      "單價": 20
+     }
+    },
+    {
+     "name_zh": "鵝掌（切）",
+     "name_en": "Goose Feet (cut up)",
+     "name_ja": "ガチョウの足（切る）",
+     "prices": {
+      "單價": 25
+     }
+    },
+    {
+     "name_zh": "冰脆油雞爪（每支）",
+     "name_en": "Chicken Feet (each)",
+     "name_ja": "鶏足（1本）",
+     "prices": {
+      "單價": 25
+     }
+    }
+   ]
+  },
+  {
+   "name": "麵飯（麵、滷肉飯、鵝油飯加蛋 +15）",
+   "name_en": "Noodles and rice (add an egg to noodles, minced pork rice or goose-fat rice: +15)",
+   "name_ja": "麺とご飯（麺・豚肉かけ飯・ガチョウ油のご飯は卵追加 +15）",
+   "items": [
+    {
+     "name_zh": "湯油麵",
+     "name_en": "Noodle w/soup",
+     "name_ja": "スープ麺（黄色麺）",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "湯米粉",
+     "name_en": "Rice Noodle w/soup",
+     "name_ja": "スープビーフン",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "湯冬粉",
+     "name_en": "Glass Noodle w/soup",
+     "name_ja": "スープ春雨",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "湯陽春麵",
+     "name_en": "Yangchunmian Noodle w/soup",
+     "name_ja": "スープ麺（白麺）",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "乾油麵",
+     "name_en": "Noodle w/meat sauce",
+     "name_ja": "汁なし麺（黄色麺）",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "乾米粉",
+     "name_en": "Rice Noodle w/meat sauce",
+     "name_ja": "汁なしビーフン",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "乾冬粉",
+     "name_en": "Glass Noodle w/meat sauce",
+     "name_ja": "汁なし春雨",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "乾陽春麵",
+     "name_en": "Yangchunmian Noodle w/meat sauce",
+     "name_ja": "汁なし麺（白麺）",
+     "prices": {
+      "小": 60,
+      "大": 85
+     }
+    },
+    {
+     "name_zh": "滷肉飯",
+     "name_en": "Rice with Minced Pork",
+     "name_ja": "台湾風煮込み豚肉かけ飯",
+     "prices": {
+      "小": 35,
+      "大": 55
+     }
+    },
+    {
+     "name_zh": "鵝油飯",
+     "our_en": "Rice with goose fat",
+     "our_ja": "ガチョウ油のご飯",
+     "prices": {
+      "小": 25,
+      "大": 40
+     }
+    },
+    {
+     "name_zh": "白飯",
+     "name_en": "Steamed Rice",
+     "name_ja": "ご飯",
+     "prices": {
+      "單價": 15
+     }
+    },
+    {
+     "name_zh": "鵝肉飯",
+     "our_en": "Goose on rice",
+     "our_ja": "ガチョウ肉のせご飯",
+     "prices": {
+      "單價": 150
+     },
+     "note": "鵝肉、鵝油飯、半顆滷蛋、筍絲",
+     "note_en": "Goose, goose-fat rice, half a braised egg, bamboo shoot",
+     "note_ja": "ガチョウ肉、ガチョウ油のご飯、煮卵半分、メンマ"
+    },
+    {
+     "name_zh": "鵝肉套餐",
+     "our_en": "Goose set meal",
+     "our_ja": "ガチョウ肉セット",
+     "prices": {
+      "單價": 220
+     },
+     "note": "鵝肉、鵝油飯、半顆滷蛋、滷鵝胗、三種小菜",
+     "note_en": "Goose, goose-fat rice, half a braised egg, braised gizzard, three side dishes",
+     "note_ja": "ガチョウ肉、ガチョウ油のご飯、煮卵半分、スナギモの煮込み、小皿料理3種"
+    }
+   ]
+  },
+  {
+   "name": "小菜",
+   "name_en": "Side dishes",
+   "name_ja": "小皿料理",
+   "items": [
+    {
+     "name_zh": "燙A菜",
+     "name_en": "Tender Vegetable (Chinese Lettuce)",
+     "name_ja": "ゆで台湾レタス",
+     "prices": {
+      "小": 50,
+      "中": 80
+     }
+    },
+    {
+     "name_zh": "燙空心菜",
+     "name_en": "Tender Vegetable (Water Spinach)",
+     "name_ja": "ゆでクウシンサイ",
+     "prices": {
+      "小": 50,
+      "中": 80
+     }
+    },
+    {
+     "name_zh": "鵝油筍絲",
+     "name_en": "Sauced Bamboo Shoot (served warm)",
+     "name_ja": "メンマ",
+     "prices": {
+      "小": 50,
+      "中": 80
+     },
+     "note_en": "Cooked with goose fat",
+     "note_ja": "ガチョウの脂入り"
+    },
+    {
+     "name_zh": "鹹黃金蜆",
+     "name_en": "Sauced Baby Clams",
+     "name_ja": "しじみの醤油煮込み",
+     "prices": {
+      "單價": 60
+     },
+     "note_en": "Freshwater clams marinated in soy sauce; often close to raw, and may contain rice wine",
+     "note_ja": "シジミの醤油漬けです。半生に近いことが多く、お酒が入ることもあります"
+    },
+    {
+     "name_zh": "生魚片（7 片）",
+     "our_en": "Sashimi (7 slices)",
+     "our_ja": "刺身（7切れ）",
+     "prices": {
+      "單價": 170
+     }
+    },
+    {
+     "name_zh": "沙魚燻",
+     "name_en": "Smoked Shark",
+     "name_ja": "燻製サメ肉",
+     "prices": {
+      "單價": 60
+     }
+    },
+    {
+     "name_zh": "冷筍沙拉（夏季）",
+     "name_en": "Bamboo Shoot w/mayonnaise",
+     "name_ja": "たけのこのマヨネーズかけ（旬）",
+     "prices": {
+      "單價": 80
+     },
+     "note_en": "Summer only",
+     "note_ja": "夏だけ"
+    },
+    {
+     "name_zh": "涼拌苦瓜（千島沙拉）",
+     "name_en": "Bitter Squash w/home made thousand island dressing",
+     "name_ja": "ニガウリの和え物",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "涼拌小黃瓜",
+     "name_en": "Seasoned Cucumber",
+     "name_ja": "キュウリの和え物",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "涼拌韭菜",
+     "name_en": "Chives w/oyster sauce",
+     "name_ja": "ニラの和え物",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "涼拌過貓",
+     "name_en": "Seasoned Bracken Fern Bud",
+     "name_ja": "台湾わらびの和え物",
+     "prices": {
+      "單價": 50
+     },
+     "note_en": "Vegetable fern, not bracken"
+    },
+    {
+     "name_zh": "皮蛋豆腐",
+     "name_en": "Tofu 1000 Year-Old Egg",
+     "name_ja": "ピータン豆腐",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "滷蛋",
+     "our_en": "Braised egg",
+     "our_ja": "煮卵",
+     "prices": {
+      "單價": 15
+     }
+    }
+   ]
+  },
+  {
+   "name": "熱炒",
+   "name_en": "Stir-fries",
+   "name_ja": "炒め物",
+   "items": [
+    {
+     "name_zh": "炒鵝腸",
+     "our_en": "Stir-fried goose intestines",
+     "our_ja": "ガチョウの腸炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "炒綜合下水",
+     "our_en": "Stir-fried mixed goose giblets (organ meats)",
+     "our_ja": "ガチョウの内臓ミックス炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "貴妃排骨（紅燒）",
+     "name_en": "Ribs Cooked with Sweet Soy-Sauce",
+     "name_ja": "豚スペアリブの醤油煮",
+     "prices": {
+      "單價": 320
+     },
+     "note_en": "Pork ribs"
+    },
+    {
+     "name_zh": "麻油腰花",
+     "name_en": "Sesame Oil Kidney",
+     "name_ja": "ごま油と豚マメ炒め（お酒入り）",
+     "prices": {
+      "小": 250,
+      "中": 350
+     },
+     "note_en": "Pork kidney, cooked with rice wine",
+     "note_ja": "豚の腎臓です"
+    },
+    {
+     "name_zh": "鹹酥班甲",
+     "name_en": "Deep-Fried Bird w/spice seasoning",
+     "name_ja": "野生ハト肉揚げ",
+     "prices": {
+      "小": 280,
+      "中": 420
+     },
+     "note_en": "The bird is dove"
+    },
+    {
+     "name_zh": "炒螺肉",
+     "name_en": "Stir-Fried Snails",
+     "name_ja": "つぶ貝炒め（生姜、ネギ、バジル、ニンニク入り）",
+     "prices": {
+      "小": 250,
+      "中": 350
+     },
+     "note_en": "Probably land snail, which is what this dish usually is in Hualien",
+     "note_ja": "海のつぶ貝ではなく、カタツムリ（陸の巻き貝）の可能性が高いです"
+    },
+    {
+     "name_zh": "炒山豬肉",
+     "name_en": "Stir-Fried Hog Bacon w/vegi",
+     "name_ja": "イノシシ肉のサーチャージャン風味炒め（バジル、生姜、ネギ、ニンニク、セロリ入り）",
+     "prices": {
+      "小": 220,
+      "中": 290
+     },
+     "note_en": "Wild boar"
+    },
+    {
+     "name_zh": "炒牛肉",
+     "name_en": "Stir-Fried Beef w/vegi",
+     "name_ja": "牛肉のサーチャージャン風味炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "炒羊肉",
+     "name_en": "Stir-Fried Mutton w/vegi",
+     "name_ja": "羊肉のサーチャージャン風味炒め",
+     "prices": {
+      "小": 220,
+      "中": 290
+     }
+    },
+    {
+     "name_zh": "炒酸菜大腸",
+     "name_en": "Stir-Fried Pigs Intestines with Chinese Sour Cabbage",
+     "name_ja": "豚モツの高菜漬け炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "炸肥腸",
+     "name_en": "Deep Fry Pork Intestines",
+     "name_ja": "豚モツのフライ",
+     "prices": {
+      "小": 250,
+      "中": 350
+     }
+    },
+    {
+     "name_zh": "酸菜炒雞血",
+     "name_en": "Stir-Fried Blood Pudding",
+     "name_ja": "鶏血の塊の高菜漬け炒め",
+     "prices": {
+      "小": 150,
+      "中": 210
+     },
+     "note_en": "Chicken blood, set firm like tofu"
+    },
+    {
+     "name_zh": "涼拌脆皮",
+     "name_en": "Seasoned Hogs Skin (served iced cold)",
+     "name_ja": "イノシシ皮の和え物（コラーゲンたっぷり）",
+     "prices": {
+      "小": 170,
+      "中": 230
+     },
+     "note_en": "Wild boar skin"
+    }
+   ]
+  },
+  {
+   "name": "海鮮",
+   "name_en": "Seafood",
+   "name_ja": "海鮮",
+   "items": [
+    {
+     "name_zh": "澎湖冰卷",
+     "name_en": "Steamed Baby Squid w/wasabi dip (served iced cold)",
+     "name_ja": "澎湖産ヤリイカの刺身（冷製）",
+     "prices": {
+      "小": 250,
+      "中": 380
+     },
+     "note_ja": "英語メニューでは「蒸したイカの冷製」です。生ではないようです"
+    },
+    {
+     "name_zh": "炒中卷",
+     "name_en": "Stir-Fried Baby Squid w/vegi",
+     "name_ja": "ヤリイカ炒め",
+     "prices": {
+      "小": 250,
+      "中": 380
+     }
+    },
+    {
+     "name_zh": "魚卵沙拉",
+     "name_en": "Deep Fried Fish Eggs w/mayonnaise",
+     "name_ja": "魚卵フライのマヨネーズかけ",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "蒜泥蒸蝦",
+     "name_en": "Steamed Minced Garlic Shrimps",
+     "name_ja": "蒸しエビのニンニクソースかけ",
+     "prices": {
+      "小": 270,
+      "中": 400
+     }
+    },
+    {
+     "name_zh": "鹹酥蝦",
+     "name_en": "Spiced Shrimps",
+     "name_ja": "エビの香り炒め（ニンニク、ネギ入り）",
+     "prices": {
+      "小": 220,
+      "中": 290
+     }
+    },
+    {
+     "name_zh": "白灼蝦",
+     "name_en": "Blanched Shrimps",
+     "name_ja": "ゆで海老",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "紅燒虱目魚肚",
+     "name_en": "Sauteed Milkfish Fillet",
+     "name_ja": "豆チ入りサバヒーの醤油煮",
+     "prices": {
+      "小": 160,
+      "中": 300
+     }
+    },
+    {
+     "name_zh": "炒豆豉蚵仔",
+     "name_en": "Sauteed Baby Oysters",
+     "name_ja": "カキと豆チ炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "蚵仔酥",
+     "our_en": "Crispy fried oysters",
+     "our_ja": "カキの揚げ物",
+     "prices": {
+      "小": 220,
+      "中": 290
+     }
+    },
+    {
+     "name_zh": "炒蛤仔",
+     "name_en": "Stir-Fried Clams",
+     "name_ja": "アサリ炒め",
+     "prices": {
+      "小": 200,
+      "中": 270
+     }
+    },
+    {
+     "name_zh": "清蒸魚（鱸魚或大比目魚）",
+     "name_en": "Steamed Fish",
+     "name_ja": "蒸し海産魚",
+     "prices": {
+      "單價": 380
+     },
+     "note_en": "Choose sea bass or halibut",
+     "note_ja": "スズキかオヒョウ（大型のカレイ）から選べます"
+    },
+    {
+     "name_zh": "乾煎魚（午仔魚）",
+     "name_en": "Pan Fried Fish",
+     "name_ja": "中華風焼き海産魚",
+     "prices": {
+      "單價": 380
+     },
+     "note_en": "Threadfin",
+     "note_ja": "ミナミコノシロ（白身魚）"
+    }
+   ]
+  },
+  {
+   "name": "炒蔬菜",
+   "name_en": "Stir-fried vegetables",
+   "name_ja": "野菜炒め",
+   "items": [
+    {
+     "name_zh": "炒山蘇",
+     "name_en": "Stir-Fried Bird-Nest Fern Tips",
+     "name_ja": "オオタニワタリと煮干の炒め物",
+     "prices": {
+      "小": 170,
+      "中": 230
+     },
+     "note_en": "Cooked with small dried fish"
+    },
+    {
+     "name_zh": "炒劍筍",
+     "name_en": "Stir-Fried Arrowhead Bamboo Shoot",
+     "name_ja": "劍筍（台湾のたけのこ）炒め",
+     "prices": {
+      "小": 185,
+      "中": 250
+     }
+    },
+    {
+     "name_zh": "XO醬杏鮑菇",
+     "our_en": "Stir-fried king oyster mushrooms with XO sauce",
+     "name_ja": "エリンギのXO醤炒め",
+     "prices": {
+      "小": 185,
+      "中": 250
+     },
+     "note_en": "XO sauce usually contains dried scallop, dried shrimp and ham",
+     "note_ja": "XO醤にはふつう干し貝柱・干しエビ・ハムが入ります"
+    },
+    {
+     "name_zh": "炒龍鬚菜",
+     "our_en": "Stir-fried chayote shoots",
+     "name_ja": "ロンシューツァイ（山菜）炒め",
+     "prices": {
+      "小": 140,
+      "中": 200
+     }
+    },
+    {
+     "name_zh": "炒高麗菜",
+     "name_en": "Stir-Fried Cabbage",
+     "name_ja": "キャベツ炒め",
+     "prices": {
+      "小": 120,
+      "中": 170
+     }
+    },
+    {
+     "name_zh": "炒金針花苞（每年 5 月到 8 月）",
+     "our_en": "Stir-fried daylily buds (May to August)",
+     "our_ja": "金針菜（ワスレグサのつぼみ）炒め（5〜8月）",
+     "prices": {
+      "小": 170,
+      "中": 230
+     }
+    }
+   ]
+  },
+  {
+   "name": "湯品",
+   "name_en": "Soups",
+   "name_ja": "スープ",
+   "items": [
+    {
+     "name_zh": "剝皮辣椒雞湯",
+     "name_en": "Pickled Chili Chicken Soup",
+     "name_ja": "青唐辛子入りチキンスープ",
+     "prices": {
+      "小": 260,
+      "大": 480
+     }
+    },
+    {
+     "name_zh": "香菇雞湯",
+     "name_en": "Chicken Soup with Mushroom Base",
+     "name_ja": "シイタケ入りチキンスープ",
+     "prices": {
+      "小": 240,
+      "大": 450
+     }
+    },
+    {
+     "name_zh": "鮮魚湯",
+     "name_en": "Fish Soup (choice by seasons)",
+     "name_ja": "海魚スープ（細切り生姜入りのさっぱりスープ）",
+     "prices": {
+      "小": 150,
+      "中": 250,
+      "大": 350
+     }
+    },
+    {
+     "name_zh": "腰花湯",
+     "name_en": "Pig Kidney Soup",
+     "name_ja": "豚マメスープ（細切り生姜入りのさっぱりスープ）",
+     "prices": {
+      "小": 120,
+      "中": 200
+     },
+     "note_ja": "豚の腎臓です"
+    },
+    {
+     "name_zh": "蛤仔湯",
+     "name_en": "Clam Soup",
+     "name_ja": "ハマグリスープ（細切り生姜入りのさっぱりスープ）",
+     "prices": {
+      "小": 70,
+      "中": 120,
+      "大": 180
+     }
+    },
+    {
+     "name_zh": "蚵仔湯",
+     "name_en": "Baby Oyster Soup",
+     "name_ja": "カキスープ（細切り生姜入りのさっぱりスープ）",
+     "prices": {
+      "小": 70,
+      "中": 120,
+      "大": 180
+     }
+    },
+    {
+     "name_zh": "糯米鵝血湯",
+     "name_en": "Blood Rice Cake w/soup",
+     "name_ja": "ガチョウの血ともち米を混ぜて蒸した物（汁）",
+     "prices": {
+      "小": 50,
+      "中": 100
+     },
+     "note_en": "Goose blood and sticky rice, steamed"
+    },
+    {
+     "name_zh": "土雞血湯",
+     "name_en": "Blood Pudding w/soup",
+     "name_ja": "地鶏の血の塊（汁）",
+     "prices": {
+      "小": 50,
+      "中": 100
+     },
+     "note_en": "Chicken blood, set firm like tofu"
+    },
+    {
+     "name_zh": "鵝腸湯",
+     "name_en": "Goose Intestines Soup",
+     "name_ja": "ガチョウの大腸スープ（細切り生姜入り）",
+     "prices": {
+      "小": 70,
+      "中": 120
+     }
+    },
+    {
+     "name_zh": "下水湯（鵝胗）",
+     "name_en": "Goose Stomach Soup (gizzard)",
+     "name_ja": "スナギモのスープ（細切り生姜入り）",
+     "prices": {
+      "小": 70,
+      "中": 120
+     }
+    },
+    {
+     "name_zh": "綜合下水湯",
+     "our_en": "Mixed goose giblet soup (organ meats)",
+     "our_ja": "ガチョウの内臓ミックススープ",
+     "prices": {
+      "小": 100,
+      "中": 150
+     }
+    }
+   ]
+  },
+  {
+   "name": "套餐",
+   "name_en": "Set meals",
+   "name_ja": "セット",
+   "items": [
+    {
+     "name_zh": "人氣套餐（4 人）",
+     "our_en": "Popular set for 4",
+     "our_ja": "人気セット（4人）",
+     "prices": {
+      "單價": 1500
+     },
+     "note": "招牌鵝肉、滷鵝胗、魚卵沙拉、炒山蘇、澎湖冰卷、剝皮辣椒雞湯；白飯 4 碗、小菜 2 碟、米血 1 份",
+     "note_en": "Goose, braised gizzard, fried fish eggs with mayonnaise, bird's-nest fern, cold baby squid, pickled chili chicken soup; 4 bowls of rice, 2 side dishes, 1 portion of goose-blood rice cake",
+     "note_ja": "ガチョウ肉、スナギモの煮込み、魚卵フライ、オオタニワタリ炒め、ヤリイカの冷製、青唐辛子入りチキンスープ。ご飯4杯、小皿料理2品、ガチョウの血ともち米の蒸し物1皿"
+    },
+    {
+     "name_zh": "花蓮風味餐（6 人）",
+     "our_en": "Hualien flavours set for 6",
+     "our_ja": "花蓮の味セット（6人）",
+     "prices": {
+      "單價": 2500
+     },
+     "note": "招牌鵝肉、炒山豬肉、炒山蘇、涼拌脆皮、鹹酥班甲、魚卵沙拉、炒龍鬚菜、剝皮辣椒雞湯；白飯 6 碗、小菜 2 碟、米血 2 份",
+     "note_en": "Goose, stir-fried wild boar, bird's-nest fern, cold boar skin, deep-fried dove, fried fish eggs with mayonnaise, chayote shoots, pickled chili chicken soup; 6 bowls of rice, 2 side dishes, 2 portions of goose-blood rice cake",
+     "note_ja": "ガチョウ肉、イノシシ肉炒め、オオタニワタリ炒め、イノシシ皮の和え物、ハト肉揚げ、魚卵フライ、ハヤトウリの新芽炒め、青唐辛子入りチキンスープ。ご飯6杯、小皿料理2品、ガチョウの血ともち米の蒸し物2皿"
+    },
+    {
+     "name_zh": "員工私心推薦（8 人）",
+     "our_en": "Staff favourites for 8",
+     "our_ja": "スタッフのおすすめセット（8人）",
+     "prices": {
+      "單價": 3300
+     },
+     "note": "招牌鵝肉、炒中卷、炒鵝腸、蚵仔酥、酸菜炒雞血、魚卵沙拉、炒劍筍、炒山豬肉、炒時蔬、香菇雞湯或剝皮辣椒雞湯；白飯 8 碗、小菜 2 碟、米血 2 份",
+     "note_en": "Goose, stir-fried squid, goose intestines, crispy oysters, chicken blood curd stir-fried with pickled greens, fried fish eggs with mayonnaise, arrowhead bamboo shoot, wild boar, seasonal vegetable, chicken soup with mushrooms or with pickled chili; 8 bowls of rice, 2 side dishes, 2 portions of goose-blood rice cake",
+     "note_ja": "ガチョウ肉、ヤリイカ炒め、ガチョウの腸炒め、カキの揚げ物、鶏血の高菜漬け炒め、魚卵フライ、劍筍炒め、イノシシ肉炒め、季節の野菜炒め、シイタケ入りか青唐辛子入りのチキンスープ。ご飯8杯、小皿料理2品、ガチョウの血ともち米の蒸し物2皿"
+    },
+    {
+     "name_zh": "豪華海陸（10 人）",
+     "our_en": "Land and sea feast for 10",
+     "our_ja": "海と山の豪華セット（10人）",
+     "prices": {
+      "單價": 4300
+     },
+     "note": "招牌鵝肉、貴妃排骨、炸肥腸、魚卵沙拉、澎湖冰卷、蒜泥蒸蝦、清蒸鮮魚、麻油腰花、XO醬鮮菇、炒山蘇、剝皮辣椒雞湯；白飯 10 碗、小菜 3 碟、米血 2 份",
+     "note_en": "Goose, pork ribs in sweet soy sauce, deep-fried pork intestines, fried fish eggs with mayonnaise, cold baby squid, steamed garlic shrimps, steamed fish, pork kidney in sesame oil and rice wine, mushrooms with XO sauce, bird's-nest fern, pickled chili chicken soup; 10 bowls of rice, 3 side dishes, 2 portions of goose-blood rice cake",
+     "note_ja": "ガチョウ肉、豚スペアリブの醤油煮、豚モツのフライ、魚卵フライ、ヤリイカの冷製、蒸しエビのニンニクソース、魚の蒸し物、豚の腎臓のごま油炒め（お酒入り）、きのこのXO醤炒め、オオタニワタリ炒め、青唐辛子入りチキンスープ。ご飯10杯、小皿料理3品、ガチョウの血ともち米の蒸し物2皿"
+    }
+   ]
+  }
+ ]
+}
