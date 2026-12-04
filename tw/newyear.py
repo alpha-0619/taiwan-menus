@@ -14,6 +14,9 @@ URL = f"{SITE_URL}/{DIR}/"
 EVE = "2027 年 2 月 5 日（五）"
 CITIES = ("台北", "新北", "基隆", "桃園", "新竹", "苗栗", "台中", "彰化", "南投", "雲林", "嘉義", "台南", "高雄", "屏東", "宜蘭",
           "花蓮", "台東", "澎湖", "金門", "馬祖")
+AT = {"台北": "taipei", "新北": "new-taipei", "基隆": "keelung", "桃園": "taoyuan", "新竹": "hsinchu", "苗栗": "miaoli", "台中": "taichung",
+      "彰化": "changhua", "南投": "nantou", "雲林": "yunlin", "嘉義": "chiayi", "台南": "tainan", "高雄": "kaohsiung", "屏東": "pingtung",
+      "宜蘭": "yilan", "花蓮": "hualien", "台東": "taitung", "澎湖": "penghu", "金門": "kinmen", "馬祖": "matsu"}  # anchors on the comparison page
 CSS = "h2{font-size:1.15rem;margin:1.5em 0 .4em} td:not(:first-child){text-align:right} th:not(:first-child){text-align:right}"
 
 
@@ -56,6 +59,10 @@ def price(s):
 
 def takeaway(s):
     return "外帶" in s["how"] or "宅配" in s["how"]
+
+
+def vegetarian(s):
+    return "素食" in s["name"]
 
 
 def sold_out(s):
@@ -181,7 +188,9 @@ def hub(recs):
     left = [s for _, s in sized if not sold_out(s)]
     lo, hi = min(each(s)[0] for s in left), max(each(s)[1] for s in left)
     assert sized and bare and sit and wall and all(r["city"] in CITIES for r in recs)
-    cities = "、".join(c for c in CITIES if any(r["city"] == c for r in recs))
+    here = [(c, [r for r in recs if r["city"] == c]) for c in CITIES if any(r["city"] == c for r in recs)]
+    cities = "、".join(c for c, _ in here)
+    green = sorted(((r, s) for r, s in every if vegetarian(s)), key=lambda x: (sold_out(x[1]), each(x[1]) or (10**9,), x[1]["price"], x[0]["slug"]))
     out = head(f"{YEAR} 年菜外帶價格比較：{len(recs)} 家餐廳公布的菜單，每人約 {lo:,}–{hi:,} 元 | Menu Check",
                f"{cities} {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單抄成文字，排在一起比：幾人份、多少錢、每人約多少、取餐日、最晚哪天訂，"
                f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=CSS)
@@ -192,6 +201,8 @@ def hub(recs):
             + f"，還能訂的每人約 {lo:,} 到 {hi:,} 元；沒寫幾人份的有 {len(bare)} 組，"
             f"{bare[0][1]['price']:,} 到 {bare[-1][1]['price']:,} 元。佛跳牆單點 {wall[0][1]['price']:,} 到 {wall[-1][1]['price']:,} 元。"
             "點店名看那一組有哪些菜、怎麼訂。</p>\n")
+    out += ("<p><b>照地區看：</b>" + " · ".join(f'<a href="#{AT[c]}">{c}年菜（{len(rs)} 家）</a>' for c, rs in here)
+            + f' · <a href="#vegetarian">素食年菜（{len({r["slug"] for r, _ in green})} 家）</a></p>\n')
     row = lambda r, s: f"{link[r['slug']]}<br>{esc(s['name'])}<br>{when(s)}"  # noqa: E731
     out += "<h2>外帶整組：有寫幾人份，照每人多少錢排</h2>\n" + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in sized])
     out += "<h2>外帶整組：店家沒寫幾人份，照價錢排</h2>\n" + table(("餐廳、組合", "價錢", "分開點"), [
@@ -203,9 +214,11 @@ def hub(recs):
     out += "<h2>最晚哪天訂</h2>\n<ul>" + "".join(
         f'<li>{esc(text)}：<a href="{slug}/">{esc(next(r["name_zh"] for r in recs if r["slug"] == slug))}</a></li>' for _, slug, text in late) + "</ul>\n"
     out += f"<p>其他 {len(recs) - len(late)} 家的貼文沒寫截止日，要打電話問。</p>\n"
-    out += "<h2>每一家的菜單</h2>\n<ul>" + "".join(
-        f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，店家 {r["posts"][0]["date"]} 公布）</small></li>'
-        for r in sorted(recs, key=lambda r: (CITIES.index(r["city"]), r["slug"]))) + "</ul>\n"
+    out += '<h2 id="vegetarian">素食年菜，照每人多少錢排</h2>\n' + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in green])
+    for c, rs in here:
+        out += f'<h2 id="{AT[c]}">{c}年菜：{len(rs)} 家餐廳的菜單</h2>\n<ul>' + "".join(
+            f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，店家 {r["posts"][0]["date"]} 公布）</small></li>'
+            for r in sorted(rs, key=lambda r: r["slug"])) + "</ul>\n"
     out += ("<p><small>「每人約」是價錢除以店家寫的人數，四捨五入到元；「分開點」是同樣的菜用店家的單點價加起來，店家有寫每道單價才算得出來。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
             "Menu Check 不是這些店家的官方網站，跟店家沒有合作關係。</small></p>\n")
     return out + foot_links() + f"</main>{GOAT}</body></html>\n"
