@@ -1,0 +1,399 @@
+{
+ "kind": "store_provided",
+ "slug": "huang-long-zhuang",
+ "name_zh": "黃龍莊",
+ "name_en": "Huang Long Zhuang",
+ "name_ja": "黄龍荘（ホアンロンジュアン）",
+ "name_ko": "황룽좡(黃龍莊)",
+ "address": "台北市中正區牯嶺街43號（寧波西街交叉口）",
+ "city": "台北",
+ "phone": "02-2322-4295",
+ "hours": "每週一、週二公休，其他天全天營業（點菜單上印的，沒寫幾點）",
+ "info_checked": "2026-12-05",
+ "provided": "店家 2026-12-04 用 Messenger 傳來的點菜單照片（我們 12/2 問最新的菜單），我們照著抄成文字．照片上的圖片菜單有 9 道菜的英文，是店家寫的；其他外文由我們翻，外文頁上有標．照片幾時拍的看不出來，我們拿 2026 年 10 月的食記比過 4 樣：小籠湯包、蝦仁燒賣、蝦仁蛋炒飯一樣，小菜不一樣（這張是 50），照店家傳來的這張．點菜單上沒寫服務費",
+ "first_seen": "2026-12-05",
+ "changed": "2026-12-05",
+ "checked": "2026-12-05",
+ "sections": [
+  {
+   "name": "點心類",
+   "name_en": "Dim sum",
+   "name_ja": "点心",
+   "name_ko": "딤섬",
+   "items": [
+    {
+     "name_zh": "小籠湯包",
+     "our_en": "Xiaolongbao (soup dumplings)",
+     "our_ja": "小籠包（ショーロンポー）",
+     "our_ko": "샤오롱바오",
+     "prices": {
+      "單價": 180
+     },
+     "note_en": "Usually filled with pork",
+     "note_ja": "通常、豚肉の餡です",
+     "note_ko": "보통 돼지고기 소가 들어갑니다"
+    },
+    {
+     "name_zh": "小籠蒸餃",
+     "our_en": "Steamed dumplings",
+     "our_ja": "蒸し餃子",
+     "our_ko": "찐만두",
+     "prices": {
+      "單價": 180
+     },
+     "note_en": "Usually filled with pork",
+     "note_ja": "通常、豚肉の餡です",
+     "note_ko": "보통 돼지고기 소가 들어갑니다"
+    },
+    {
+     "name_zh": "菜肉餃",
+     "name_en": "Pork & vegetables dumpling",
+     "our_ja": "豚肉と野菜の蒸し餃子",
+     "our_ko": "돼지고기 채소 만두",
+     "prices": {
+      "單價": 230
+     }
+    },
+    {
+     "name_zh": "素菜餃",
+     "our_en": "Vegetable dumplings",
+     "our_ja": "野菜の蒸し餃子",
+     "our_ko": "채소 만두",
+     "prices": {
+      "單價": 230
+     },
+     "note_en": "素 in the name means meatless; ask staff about egg, garlic or onion",
+     "note_ja": "名前の「素」は肉なしの意味です。卵やネギ類はお店で確認を",
+     "note_ko": "이름의 '素'는 고기가 없다는 뜻입니다. 계란·마늘·파 여부는 직원에게 확인하세요"
+    },
+    {
+     "name_zh": "蝦仁絲瓜湯包",
+     "name_en": "Shrimp and loofah Xiao long bao",
+     "our_ja": "海老とヘチマの小籠包",
+     "our_ko": "새우 수세미 샤오롱바오",
+     "prices": {
+      "單價": 260
+     },
+     "note_en": "Usually also contains pork",
+     "note_ja": "通常、豚肉も入っています",
+     "note_ko": "‘수세미’는 애호박과 비슷한 채소(수세미오이)입니다. 보통 돼지고기도 들어갑니다"
+    },
+    {
+     "name_zh": "小籠蝦餃",
+     "name_en": "Small steamed shrimp dumpling",
+     "our_ja": "海老の蒸し餃子",
+     "our_ko": "새우 찐만두",
+     "prices": {
+      "單價": 260
+     },
+     "note_en": "Usually also contains pork",
+     "note_ja": "通常、豚肉も入っています",
+     "note_ko": "보통 돼지고기도 들어갑니다"
+    },
+    {
+     "name_zh": "蝦仁燒賣",
+     "name_en": "Shrimp dim-sum pockets",
+     "our_ja": "海老焼売（シュウマイ）",
+     "our_ko": "새우 샤오마이(슈마이)",
+     "prices": {
+      "單價": 330
+     },
+     "note_en": "Usually also contains pork",
+     "note_ja": "通常、豚肉も入っています",
+     "note_ko": "보통 돼지고기도 들어갑니다"
+    },
+    {
+     "name_zh": "蘇式小湯包",
+     "name_en": "Mini Xiao long bao with soup",
+     "our_ja": "蘇州風ミニ小籠包（スープ付き）",
+     "our_ko": "쑤저우식 미니 샤오롱바오(국 포함)",
+     "prices": {
+      "單價": 330
+     },
+     "note_en": "Usually filled with pork",
+     "note_ja": "通常、豚肉の餡です",
+     "note_ko": "보통 돼지고기 소가 들어갑니다"
+    },
+    {
+     "name_zh": "蟹粉小包",
+     "name_en": "Small steamed crabmeat buns",
+     "our_ja": "カニ入りミニ小籠包",
+     "our_ko": "게살 미니 샤오롱바오",
+     "prices": {
+      "單價": 330
+     },
+     "note_en": "Usually also contains pork",
+     "note_ja": "通常、豚肉も入っています",
+     "note_ko": "보통 돼지고기도 들어갑니다"
+    },
+    {
+     "name_zh": "豆沙小包",
+     "our_en": "Small sweet red bean buns",
+     "our_ja": "ミニあんまん（こしあん）",
+     "our_ko": "미니 단팥 찐빵",
+     "prices": {
+      "單價": 200
+     }
+    },
+    {
+     "name_zh": "棗泥小包",
+     "our_en": "Small red date (jujube) paste buns",
+     "our_ja": "ミニなつめ餡まん",
+     "our_ko": "미니 대추소 찐빵",
+     "prices": {
+      "單價": 240
+     }
+    }
+   ]
+  },
+  {
+   "name": "麵·飯·湯類",
+   "name_en": "Noodles, rice and soups",
+   "name_ja": "麺・ご飯・スープ",
+   "name_ko": "면·밥·탕",
+   "items": [
+    {
+     "name_zh": "元盅雞湯",
+     "name_en": "Chicken soup in pot",
+     "our_ja": "鶏肉の壺蒸しスープ",
+     "our_ko": "닭고기탕",
+     "prices": {
+      "單價": 180
+     }
+    },
+    {
+     "name_zh": "清燉牛肉湯",
+     "name_en": "Beef soup in pot",
+     "our_ja": "牛肉の澄ましスープ",
+     "our_ko": "맑은 소고기탕",
+     "prices": {
+      "單價": 180
+     }
+    },
+    {
+     "name_zh": "元盅雞麵",
+     "our_en": "Chicken noodle soup (pot-steamed chicken soup)",
+     "our_ja": "鶏肉の壺蒸しスープ麺",
+     "our_ko": "닭고기 국수",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "清燉牛肉麵",
+     "our_en": "Clear broth beef noodle soup",
+     "our_ja": "牛肉麺（澄ましスープ）",
+     "our_ko": "맑은 국물 우육면",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "川味牛肉湯",
+     "our_en": "Sichuan-style beef soup",
+     "our_ja": "四川風牛肉スープ",
+     "our_ko": "사천식 소고기탕",
+     "prices": {
+      "單價": 180
+     },
+     "note_en": "Sichuan-style (川味) dishes are usually a little spicy",
+     "note_ja": "四川風（川味）は通常少し辛めです",
+     "note_ko": "사천식(川味)은 보통 약간 맵습니다"
+    },
+    {
+     "name_zh": "川味牛肉麵",
+     "our_en": "Sichuan-style beef noodle soup",
+     "our_ja": "四川風牛肉麺",
+     "our_ko": "사천식 우육면",
+     "prices": {
+      "單價": 180
+     },
+     "note_en": "Sichuan-style (川味) dishes are usually a little spicy",
+     "note_ja": "四川風（川味）は通常少し辛めです",
+     "note_ko": "사천식(川味)은 보통 약간 맵습니다"
+    },
+    {
+     "name_zh": "川味牛肉細粉",
+     "our_en": "Sichuan-style beef soup with glass noodles",
+     "our_ja": "四川風牛肉春雨スープ",
+     "our_ko": "사천식 소고기 당면탕",
+     "prices": {
+      "單價": 180
+     },
+     "note_en": "Sichuan-style (川味) dishes are usually a little spicy",
+     "note_ja": "四川風（川味）は通常少し辛めです",
+     "note_ko": "사천식(川味)은 보통 약간 맵습니다"
+    },
+    {
+     "name_zh": "元盅雞細粉",
+     "our_en": "Chicken soup with glass noodles",
+     "our_ja": "鶏肉の壺蒸し春雨スープ",
+     "our_ko": "닭고기 당면탕",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "清燉牛肉細粉",
+     "our_en": "Clear broth beef soup with glass noodles",
+     "our_ja": "牛肉の澄まし春雨スープ",
+     "our_ko": "맑은 소고기 당면탕",
+     "prices": {
+      "單價": 190
+     }
+    },
+    {
+     "name_zh": "油豆腐細粉湯",
+     "our_en": "Fried tofu and glass noodle soup",
+     "our_ja": "揚げ豆腐と春雨のスープ",
+     "our_ko": "유부 당면탕",
+     "prices": {
+      "單價": 110
+     },
+     "note_en": "The broth may be made with meat",
+     "note_ja": "スープに肉のだしを使っている可能性があります",
+     "note_ko": "국물에 고기 육수를 쓸 수 있습니다"
+    },
+    {
+     "name_zh": "鮮肉餛飩湯",
+     "our_en": "Pork wonton soup",
+     "our_ja": "豚肉ワンタンスープ",
+     "our_ko": "돼지고기 완탕",
+     "prices": {
+      "單價": 110
+     }
+    },
+    {
+     "name_zh": "鮮肉餛飩麵",
+     "our_en": "Pork wonton noodle soup",
+     "our_ja": "豚肉ワンタン麺",
+     "our_ko": "돼지고기 완탕면",
+     "prices": {
+      "單價": 130
+     }
+    },
+    {
+     "name_zh": "菜肉餛飩湯",
+     "our_en": "Pork and vegetable wonton soup",
+     "our_ja": "豚肉と野菜のワンタンスープ",
+     "our_ko": "돼지고기 채소 완탕",
+     "prices": {
+      "單價": 110
+     }
+    },
+    {
+     "name_zh": "菜肉餛飩麵",
+     "our_en": "Pork and vegetable wonton noodle soup",
+     "our_ja": "豚肉と野菜のワンタン麺",
+     "our_ko": "돼지고기 채소 완탕면",
+     "prices": {
+      "單價": 130
+     }
+    },
+    {
+     "name_zh": "麻醬麵",
+     "our_en": "Sesame paste noodles",
+     "our_ja": "ごまだれ和え麺",
+     "our_ko": "참깨소스 비빔면",
+     "prices": {
+      "單價": 90
+     }
+    },
+    {
+     "name_zh": "素光蛋炒飯",
+     "our_en": "Plain egg fried rice",
+     "our_ja": "シンプルな卵チャーハン",
+     "our_ko": "계란볶음밥",
+     "prices": {
+      "單價": 130
+     }
+    },
+    {
+     "name_zh": "肉絲蛋炒飯",
+     "our_en": "Egg fried rice with shredded pork",
+     "our_ja": "豚肉細切り入り卵チャーハン",
+     "our_ko": "돼지고기채 계란볶음밥",
+     "prices": {
+      "單價": 130
+     }
+    },
+    {
+     "name_zh": "蝦仁蛋炒飯",
+     "name_en": "Shrimp fried rice",
+     "our_ja": "海老と卵のチャーハン",
+     "our_ko": "새우 계란볶음밥",
+     "prices": {
+      "單價": 150
+     }
+    },
+    {
+     "name_zh": "酸辣湯",
+     "our_en": "Hot and sour soup",
+     "our_ja": "酸辣湯（サンラータン）",
+     "our_ko": "산라탕(새콤하고 매운 국물 요리)",
+     "prices": {
+      "小": 90,
+      "中": 150,
+      "大": 250
+     }
+    },
+    {
+     "name_zh": "酸辣麵",
+     "our_en": "Hot and sour noodle soup",
+     "our_ja": "酸辣湯麺（サンラータンメン）",
+     "our_ko": "산라탕면",
+     "prices": {
+      "單價": 110
+     }
+    },
+    {
+     "name_zh": "青菜蛋花湯",
+     "our_en": "Greens and egg drop soup",
+     "our_ja": "青菜のかき玉スープ",
+     "our_ko": "채소 계란탕",
+     "prices": {
+      "小": 80,
+      "中": 120,
+      "大": 180
+     }
+    },
+    {
+     "name_zh": "炒青菜",
+     "our_en": "Stir-fried greens",
+     "our_ja": "青菜炒め",
+     "our_ko": "채소볶음",
+     "prices": {
+      "單價": 130
+     }
+    },
+    {
+     "name_zh": "小菜",
+     "our_en": "Side dish",
+     "our_ja": "小皿のおかず",
+     "our_ko": "반찬(유료)",
+     "prices": {
+      "單價": 50
+     }
+    },
+    {
+     "name_zh": "啤酒",
+     "our_en": "Beer",
+     "our_ja": "ビール",
+     "our_ko": "맥주",
+     "prices": {
+      "單價": 120
+     }
+    },
+    {
+     "name_zh": "可樂",
+     "our_en": "Cola",
+     "our_ja": "コーラ",
+     "our_ko": "콜라",
+     "prices": {
+      "單價": 40
+     }
+    }
+   ]
+  }
+ ]
+}
