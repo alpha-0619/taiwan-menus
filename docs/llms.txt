@@ -23,7 +23,7 @@
 - [鵝肉先生](https://alpha-0619.github.io/taiwan-menus/mr-goose-hualien/): 店家公布的菜單（2026-12-04 查證）
 - [勺勺客](https://alpha-0619.github.io/taiwan-menus/shao-shao-ke/): 店家公布的菜單（2026-12-04 查證）
 - [雙連圓仔湯](https://alpha-0619.github.io/taiwan-menus/shuang-lian-sweet-rice-ball/): 店家官網的菜單（2026-12-10 查證）：https://www.sweetriceball.tw/menu.html
-- [門前隱味牛肉麵](https://alpha-0619.github.io/taiwan-menus/wumamii-beef-noodles/): 店家官網的菜單（2026-12-10 查證）：https://www.wumamii.com.tw/menu.php
+- [門前隱味牛肉麵](https://alpha-0619.github.io/taiwan-menus/wumamii-beef-noodles/): 店家官網的菜單（2026-12-11 查證）：https://www.wumamii.com.tw/menu.php
 - [小峨嵋川菜館](https://alpha-0619.github.io/taiwan-menus/xiao-e-mei/): 店家公布的菜單（2026-12-01 查證）
 - [一甲子餐飲](https://alpha-0619.github.io/taiwan-menus/yi-jia-zi/): 店家提供的菜單（2026-10-25）
 - [永康牛肉麵館](https://alpha-0619.github.io/taiwan-menus/yong-kang-beef-noodles/): 店家提供的菜單（2026-10-23）
@@ -38,7 +38,7 @@
 - [Liang Xi Hao](https://alpha-0619.github.io/taiwan-menus/en/liang-xi-hao/): 兩喜號，店家自己的English菜單（2026-10-25）
 - [Mr. Goose](https://alpha-0619.github.io/taiwan-menus/en/mr-goose-hualien/): 鵝肉先生，English菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
 - [Shao Shao Ke](https://alpha-0619.github.io/taiwan-menus/en/shao-shao-ke/): 勺勺客，English菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
-- [Wumamii Beef Noodles](https://alpha-0619.github.io/taiwan-menus/en/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的English菜單（2026-12-10）
+- [Wumamii Beef Noodles](https://alpha-0619.github.io/taiwan-menus/en/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的English菜單（2026-12-11）
 - [Yong Kang Beef Noodles](https://alpha-0619.github.io/taiwan-menus/en/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的English菜單（2026-10-23）
 - [Yuan Fang Gua Bao](https://alpha-0619.github.io/taiwan-menus/en/yuan-fang-gua-bao/): 萬華源芳刈包，店家自己的English菜單（2026-10-24）
 - [Zhou's Steamed Dumplings](https://alpha-0619.github.io/taiwan-menus/en/zhou-jia-steamed-dumplings/): 周家蒸餃小籠包，店家自己的English菜單（2026-10-28）
@@ -49,14 +49,14 @@
 - [京鼎樓（ジンディンロウ）](https://alpha-0619.github.io/taiwan-menus/ja/jin-din-rou-taipei/): 京鼎樓，店家自己的日本語菜單（2026-12-04）
 - [両喜号](https://alpha-0619.github.io/taiwan-menus/ja/liang-xi-hao/): 兩喜號，店家自己的日本語菜單（2026-10-25）
 - [鵝肉先生（Mr. Goose）](https://alpha-0619.github.io/taiwan-menus/ja/mr-goose-hualien/): 鵝肉先生，日本語菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
-- [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ja/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的日本語菜單（2026-12-10）
+- [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ja/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的日本語菜單（2026-12-11）
 - [永康牛肉麺館](https://alpha-0619.github.io/taiwan-menus/ja/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的日本語菜單（2026-10-23）
 - [周家蒸餃小籠包](https://alpha-0619.github.io/taiwan-menus/ja/zhou-jia-steamed-dumplings/): 周家蒸餃小籠包，店家自己的日本語菜單（2026-10-28）
 - [황룽좡(黃龍莊)](https://alpha-0619.github.io/taiwan-menus/ko/huang-long-zhuang/): 黃龍莊，한국어菜單，菜名由 Menu Check 翻譯（2026-12-05）
 - [츠판스탕(喫飯食堂)](https://alpha-0619.github.io/taiwan-menus/ko/jiabon-taiwanese-table/): 喫飯食堂，한국어菜單，菜名由 Menu Check 翻譯（2026-12-04）
 - [징딩러우(京鼎樓)](https://alpha-0619.github.io/taiwan-menus/ko/jin-din-rou-taipei/): 京鼎樓，한국어菜單，菜名照店家寫的，店家沒寫的由 Menu Check 補翻（2026-12-04）
 - [Liang Xi Hao(兩喜號)](https://alpha-0619.github.io/taiwan-menus/ko/liang-xi-hao/): 兩喜號，店家自己的한국어菜單（2026-10-25）
-- [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ko/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的한국어菜單（2026-12-10）
+- [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ko/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的한국어菜單（2026-12-11）
 - [Yong Kang Beef Noodles(永康牛肉麵館)](https://alpha-0619.github.io/taiwan-menus/ko/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的한국어菜單（2026-10-23）
 - [2027 年菜價格比較](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/): 31 家餐廳自己公布的 2027 年菜菜單，幾人份、每人多少錢
 - [阿美飯店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/amei-restaurant-tainan/): 店家公布的年菜菜單（2026-12-04 查證）
