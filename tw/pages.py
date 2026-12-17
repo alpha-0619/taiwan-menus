@@ -57,10 +57,18 @@ def nutrition(lines):
     return None
 
 
-def head(title, desc, ld=None, lang="zh-Hant-TW", alts=(), css=""):
+def head(title, desc, ld=None, lang="zh-Hant-TW", alts=(), css="", og=None):
+    """og = (page url, picture url): the preview Facebook, Threads and LINE show when the link is shared (2026-12-17,
+    only the New Year comparison page passes it, so every other page is written exactly as before)."""
+    share = ("" if not og else
+             '<meta property="og:type" content="website">\n<meta property="og:locale" content="zh_TW">\n'
+             f'<meta property="og:title" content="{esc(title)}">\n<meta property="og:description" content="{esc(desc)}">\n'
+             f'<meta property="og:url" content="{esc(og[0])}">\n<meta property="og:image" content="{esc(og[1])}">\n'
+             '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+             '<meta name="twitter:card" content="summary_large_image">\n')
     return (f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8">\n'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>{esc(title)}</title>\n'
-            f'<meta name="description" content="{esc(desc)}">\n'
+            f'<meta name="description" content="{esc(desc)}">\n' + share
             + "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(u)}">\n' for h, u in alts)
             + (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else "")
             + f"<style>{STYLE}{css}</style></head><body><main>\n")

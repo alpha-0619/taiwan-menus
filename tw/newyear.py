@@ -195,7 +195,7 @@ def hub(recs):
     green = sorted(((r, s) for r, s in every if vegetarian(s)), key=lambda x: (sold_out(x[1]), each(x[1]) or (10**9,), x[1]["price"], x[0]["slug"]))
     out = head(f"{YEAR} 年菜外帶價格比較：{len(recs)} 家餐廳公布的菜單，每人約 {lo:,}–{hi:,} 元 | Menu Check",
                f"{cities} {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單抄成文字，排在一起比：幾人份、多少錢、每人約多少、取餐日、最晚哪天訂，"
-               f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=CSS)
+               f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=CSS, og=(URL, URL + "og.png"))
     out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{YEAR} 年菜價格比較：{len(recs)} 家餐廳公布的菜單</h1>\n'
             f'<p class="meta">{cities}．照每家餐廳自己在臉書公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
             f"<p>外帶整組裡，店家有寫幾人份的有 {len(sized)} 組"
