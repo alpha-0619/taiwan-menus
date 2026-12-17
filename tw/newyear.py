@@ -1,6 +1,6 @@
 """2027 New Year dishes (年菜): a comparison page and one page per restaurant, built from data/newyear2027/*.json.
 Each record is typed out by a person from what the restaurant posted itself on Facebook, with the date and a link to the
-post; no photo. What these pages add: the cost per person (the price, plus the service charge where the restaurant adds
+post (or, when its posts give no prices, from its own online shop, with the day we read it: 彭園); no photo. What these pages add: the cost per person (the price, plus the service charge where the restaurant adds
 one, divided by the number of people the restaurant gives), what the same dishes cost one by one, and the last day to
 order, side by side. Nothing here is re-read by the daily job."""
 import json
@@ -135,8 +135,20 @@ def summary(rec):
     return out
 
 
+SHOPS = ("https://pengyuan.waca.ec/",)  # a restaurant's own online shop, the source when its posts give no prices (彭園, 2026-12-17)
+
+
+def on_shop(rec):
+    return rec["posts"][0]["url"].startswith(SHOPS)
+
+
+def said(rec):
+    """'店家 2026-11-22 公布' for a Facebook post (the day it was posted); '店家網路商店 2026-12-17 讀' for a shop (the day we read it)"""
+    return f"店家網路商店 {rec['posts'][0]['date']} 讀" if on_shop(rec) else f"店家 {rec['posts'][0]['date']} 公布"
+
+
 def posts_text(rec):
-    return "、".join(f'<a href="{esc(p["url"])}" rel="nofollow">{p["date"]} 的貼文</a>' for p in rec["posts"])
+    return "、".join(f'<a href="{esc(p["url"])}" rel="nofollow">{p["date"]} {"讀的商品頁" if p["url"].startswith(SHOPS) else "的貼文"}</a>' for p in rec["posts"])
 
 
 def shop(rec, recs, menu_page):
@@ -163,10 +175,10 @@ def shop(rec, recs, menu_page):
     others = " · ".join(f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>' for r in recs if r["slug"] != rec["slug"])
     return (head(f"{name} {YEAR} 年菜菜單價格：{lead}（店家公布，{day} 查證）| Menu Check",
                  f"{rec['city']}{name} {YEAR} 年菜：{lead}，每一組有哪些菜、幾人份、每人約多少錢、什麼時候取餐、怎麼訂。"
-                 f"照店家自己在臉書公布的菜單抄成文字，{day} 查證。", ld, css=CSS)
+                 f"照店家自己{'網路商店上的價錢' if on_shop(rec) else '在臉書公布的菜單'}抄成文字，{day} 查證。", ld, css=CSS)
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../../">台灣菜單</a> › <a href="../">{YEAR} 年菜價格比較</a></p>\n'
             + f"<h1>{esc(name)} {YEAR} 年菜菜單與價格</h1>\n<p class=\"meta\">{info}</p>\n"
-            + f'<p class="meta">照店家自己在臉書 {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
+            + f'<p class="meta">照店家自己{"網路商店上" if on_shop(rec) else "在臉書"} {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
             + f"<p>{esc(summary(rec))}</p>\n<p><b>怎麼訂：</b>{esc(rec['order'])}</p>\n"
             + (f"<p><b>最晚訂購：</b>{esc(rec['deadline'])}</p>\n" if rec.get("deadline") else "")
             + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + body + also
@@ -197,7 +209,7 @@ def hub(recs):
                f"{cities} {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單抄成文字，排在一起比：幾人份、多少錢、每人約多少、取餐日、最晚哪天訂，"
                f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=CSS, og=(URL, URL + "og.png"))
     out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{YEAR} 年菜價格比較：{len(recs)} 家餐廳公布的菜單</h1>\n'
-            f'<p class="meta">{cities}．照每家餐廳自己在臉書公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
+            f'<p class="meta">{cities}．照每家餐廳自己在臉書{"或網路商店" if any(on_shop(r) for r in recs) else ""}公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
             f"<p>外帶整組裡，店家有寫幾人份的有 {len(sized)} 組"
             + (f"（{len(sized) - len(left)} 組店家說已完售）" if len(left) < len(sized) else "")
             + f"，還能訂的每人約 {lo:,} 到 {hi:,} 元；沒寫幾人份的有 {len(bare)} 組，"
@@ -215,13 +227,13 @@ def hub(recs):
     out += "<h2>佛跳牆單點多少錢</h2>\n" + table(("餐廳、品項", "價錢（新台幣）"), [(f"{link[r['slug']]}<br>{esc(it['name'])}", f"{it['price']:,}") for r, it in wall])
     out += "<h2>最晚哪天訂</h2>\n<ul>" + "".join(
         f'<li>{esc(text)}：<a href="{slug}/">{esc(next(r["name_zh"] for r in recs if r["slug"] == slug))}</a></li>' for _, slug, text in late) + "</ul>\n"
-    out += f"<p>其他 {len(recs) - len(late)} 家的貼文沒寫截止日，要打電話問。</p>\n"
+    out += f"<p>其他 {len(recs) - len(late)} 家公布的菜單沒寫截止日，要打電話問。</p>\n"
     out += '<h2 id="vegetarian">素食年菜，照每人多少錢排</h2>\n' + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in green])
     out += ('<h2 id="small-family">小家庭年菜：6 人份以下還能訂的外帶，照每人多少錢排</h2>\n'
             + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in few]))
     for c, rs in here:
         out += f'<h2 id="{AT[c]}">{c}年菜：{len(rs)} 家餐廳的菜單</h2>\n<ul>' + "".join(
-            f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，店家 {r["posts"][0]["date"]} 公布）</small></li>'
+            f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，{said(r)}）</small></li>'
             for r in sorted(rs, key=lambda r: r["slug"])) + "</ul>\n"
     out += ("<p><small>「每人約」是價錢除以店家寫的人數，四捨五入到元；「分開點」是同樣的菜用店家的單點價加起來，店家有寫每道單價才算得出來。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
             "Menu Check 不是這些店家的官方網站，跟店家沒有合作關係。</small></p>\n")
@@ -245,7 +257,7 @@ def shop_line(rec, recs):
     """The line on a restaurant's everyday page: its own New Year menu, or the note typed for it, or nothing."""
     mine = next((r for r in recs if r["slug"] == rec["slug"]), None)
     if mine:
-        return f'<p><a href="../{DIR}/{mine["slug"]}/">{esc(mine["name_zh"])} {YEAR} 年菜菜單與價格</a>（店家 {mine["posts"][0]["date"]} 公布，{from_price(mine)}）</p>\n'
+        return f'<p><a href="../{DIR}/{mine["slug"]}/">{esc(mine["name_zh"])} {YEAR} 年菜菜單與價格</a>（{said(mine)}，{from_price(mine)}）</p>\n'
     if rec.get("newyear_note") and recs:
         return f'<p>{esc(rec["newyear_note"])} <a href="../{DIR}/">{YEAR} 年菜價格比較（{len(recs)} 家）</a></p>\n'
     return ""
