@@ -98,6 +98,8 @@
 - [悅品中餐廳（Hotel dùa 林森館） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yue-pin-kaohsiung/): 店家公布的年菜菜單（2026-12-14 查證）
 - [台中讚鬥雞海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zan-dou-ji-taichung/): 店家公布的年菜菜單（2026-12-04 查證）
 - [壯圍海之味現撈海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhuang-wei-hai-zhi-wei/): 店家公布的年菜菜單（2026-12-03 查證）
-- [吃到飽價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/): 2 家店家自己公布的吃到飽價錢，含實付金額
+- [吃到飽價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/): 4 家店家自己公布的吃到飽價錢，含實付金額
+- [好好吃肉韓式烤肉吃到飽（台南民族店）價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/hao-hao-chi-rou-tainan/): 店家公布的吃到飽價錢（2026-12-19 查證）
+- [好好吃肉韓式烤肉吃到飽（高雄左營店）價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/hao-hao-chi-rou-zuoying/): 店家公布的吃到飽價錢（2026-12-19 查證）
 - [嗨蝦蝦百匯鍋物吃到飽（台北三創店）價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/hi-shrimp-sanchuang/): 店家公布的吃到飽價錢（2026-12-19 查證）
 - [温家堡燒肉吃到飽價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/wen-jia-bao-yakiniku/): 店家公布的吃到飽價錢（2026-12-19 查證）

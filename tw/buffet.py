@@ -80,8 +80,9 @@ def called(rec):
 def covers(rec):
     """what the page spells out, for its description: only what this restaurant's own prices have"""
     lines = [r["who"] for r in rows_of(rec)] + [x for g in rec["deals"] for x in g["items"]]
+    extras = rec.get("extras") or []
     parts = (["小孩"] if any("兒童" in x for x in lines) else []) + (["長者"] if any("長者" in x for x in lines) else []) \
-        + (["優惠"] if rec["deals"] else []) + (["實付金額"] if rec["fee"] else [])
+        + (["優惠"] if rec["deals"] else []) + (["加點價錢"] if extras else []) + (["實付金額"] if rec["fee"] else [])
     return f"{'、'.join(parts)}都寫清楚。" if parts else ""
 
 
@@ -101,7 +102,7 @@ def shop(rec, recs):
         body += (f"<h2>{esc(g['title'])}</h2>\n" + (f"<p>{esc(g['note'])}</p>\n" if g["note"] else "")
                  + table(("對象", "平日", "假日"), [(esc(r["who"]) + (f"<br><small>{esc(r['note'])}</small>" if r.get("note") else ""),
                                                    cell(r["weekday"], fee), cell(r["holiday"], fee)) for r in g["rows"]]))
-    for g in rec["deals"]:
+    for g in rec["deals"] + (rec.get("extras") or []):
         body += f"<h2>{esc(g['title'])}</h2>\n<ul>" + "".join(f"<li>{esc(x)}</li>" for x in g["items"]) + "</ul>\n"
     if rec.get("cny"):
         body += f"<h2>過年營業時間</h2>\n<p>{esc(rec['cny'])}</p>\n"
