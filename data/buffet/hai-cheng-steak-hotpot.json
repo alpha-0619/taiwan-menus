@@ -1,0 +1,64 @@
+{
+ "slug": "hai-cheng-steak-hotpot",
+ "name_zh": "海城牛排火鍋",
+ "city": "南投",
+ "kind": "牛排火鍋",
+ "address": "南投市樂利路97號",
+ "phone": "049-2202277",
+ "checked": "2026-12-19",
+ "limit": "?",
+ "cny": "除夕（2/5）公休；初一到初九（2/6–2/14）連續營業，11:30–14:00（13:30 最後供餐）、17:30–20:30（20:00 最後供餐）。過年價：大人初一到初三 800 元、初四到初九 700 元，加 10% 是 880 元、770 元；小孩跟平常一樣照身高收。",
+ "order": "打電話 049-2202277，或用 inline 線上訂位；店家不接受臉書私訊訂位",
+ "fee": 10,
+ "fee_name": "",
+ "first_seen": "2026-12-19",
+ "posts": [
+  {
+   "date": "2025-06-04",
+   "url": "https://www.facebook.com/HaiCheng888/posts/pfbid0kJQsg3RtUh2daM3XhX8JzJuLKcN3GmhNUG9x6ev45iCdzAexxHUWj4bVkwGbNR91l"
+  },
+  {
+   "date": "2026-09-27",
+   "url": "https://www.facebook.com/HaiCheng888/posts/pfbid02Nkq5b8VYV3G9WXFUah5PDqhoLaHeZxvNbaHj7gZSSVFxCWcawWD7uFQ5auSeFuSkl"
+  },
+  {
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/HaiCheng888/posts/pfbid027L54qSJvWfg9HVAxHem5cMKDnGedS23SR4DnkrqDBCM3SY8QQ5jtRFXPLma3w7WRl"
+  }
+ ],
+ "prices": [
+  {
+   "title": "平常的價錢",
+   "note": "平日大人 11/1 起從 550 元調成 600 元；假日大人和小孩，店家 9/27 寫「其餘價格均不變」，照 2025 年 6 月公告的價錢",
+   "rows": [
+    {
+     "who": "成人",
+     "weekday": 600,
+     "holiday": 700
+    },
+    {
+     "who": "兒童 120–140 公分",
+     "weekday": 350,
+     "holiday": 350
+    },
+    {
+     "who": "兒童 100–120 公分",
+     "weekday": 250,
+     "holiday": 250
+    },
+    {
+     "who": "兒童 80–100 公分",
+     "weekday": 100,
+     "holiday": 100
+    },
+    {
+     "who": "兒童 80 公分以下",
+     "weekday": 0,
+     "holiday": 0
+    }
+   ]
+  }
+ ],
+ "deals": [],
+ "extras": []
+}

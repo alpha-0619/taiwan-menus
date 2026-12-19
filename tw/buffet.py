@@ -51,7 +51,12 @@ def fee_text(rec):
     """fee None: the restaurant's posted menu does not say whether it adds a service charge"""
     if rec["fee"] is None:
         return "菜單沒寫服務費"
-    return f"另收 {rec['fee']}% {rec['fee_name']}" if rec["fee"] else "不另收服務費"
+    return f"另收 {rec['fee']}%" + (f" {rec['fee_name']}" if rec["fee_name"] else "") if rec["fee"] else "不另收服務費"
+
+
+def stay(rec):
+    """the time limit as the restaurant wrote it; @limit ? = it did not say"""
+    return "店家沒寫用餐時間" if rec["limit"] == "?" else f"用餐 {rec['limit']}"
 
 
 def cell(price, fee):
@@ -87,7 +92,7 @@ def covers(rec):
 
 
 def said(rec):
-    return f"店家 {max(p['date'] for p in rec['posts'])} 公布"
+    return f"店家最新公告 {max(p['date'] for p in rec['posts'])}"
 
 
 def shop(rec, recs):
@@ -108,14 +113,14 @@ def shop(rec, recs):
         body += f"<h2>過年營業時間</h2>\n<p>{esc(rec['cny'])}</p>\n"
     others = " · ".join(f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>' for r in recs if r["slug"] != rec["slug"])
     return (head(f"{called(rec)}：{lead(rec)}" + (f"（{fee_text(rec)}）" if fee is not None else "") + f"｜店家公布，{day} 查證 | Menu Check",
-                 f"{rec['city']}{called(rec)}：{lead(rec)}，{fee_text(rec)}，用餐 {rec['limit']}；{covers(rec)}"
+                 f"{rec['city']}{called(rec)}：{lead(rec)}，{fee_text(rec)}，{stay(rec)}；{covers(rec)}"
                  f"照店家自己在臉書公布的價錢抄成文字，{day} 查證。", ld, css=CSS)
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../../">台灣菜單</a> › <a href="../">吃到飽價格</a></p>\n'
             + f"<h1>{esc(called(rec))}</h1>\n<p class=\"meta\">{info}</p>\n"
             + f'<p class="meta">照店家自己在臉書 {posts_text(rec)}抄成文字，{day} 查證．價錢以店家為準</p>\n'
-            + f"<p>{esc(lead(rec))}，用餐 {esc(rec['limit'])}。"
+            + f"<p>{esc(lead(rec))}，{esc(stay(rec))}。"
             + ("店家公布的菜單沒寫要不要另收服務費，下表是菜單上的價錢。" if fee is None else
-               f"店家另收 {fee}% {esc(rec['fee_name'])}，下表的「實付」已經加進去。" if fee else "店家沒有另收服務費。")
+               f"店家{esc(fee_text(rec))}，下表的「實付」已經加進去。" if fee else "店家沒有另收服務費。")
             + (f"假日是指：{esc(rec['holiday'])}。" if rec.get("holiday") else "") + "</p>\n"
             + f"<p><b>怎麼訂位：</b>{esc(rec['order'])}</p>\n"
             + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + body
@@ -142,7 +147,7 @@ def hub(recs):
             "<p>網路上找得到的吃到飽價錢，有時是舊的，有時互相對不上。這裡只放店家自己公布的最新價錢，寫出處和查證日期，另收的服務費或清潔費也算進「實付」。點店名看小孩、長者、優惠和過年營業時間。</p>\n")
     out += "<h2>成人價錢，照平日價排</h2>\n" + table(("店家", "平日", "假日", "用餐時間"), [
         (f'<a href="{r["slug"]}/">{esc(r["name_zh"])}</a>（{r["city"]}，{esc(r["kind"])}）<br><small>{esc(fee_text(r))}</small>',
-         cell(low(r, "weekday"), r["fee"]), cell(low(r, "holiday"), r["fee"]), esc(r["limit"])) for r in order])
+         cell(low(r, "weekday"), r["fee"]), cell(low(r, "holiday"), r["fee"]), esc("店家沒寫" if r["limit"] == "?" else r["limit"])) for r in order])
     for c, rs in here:
         out += f'<h2 id="{AT[c]}">{c}吃到飽：{len(rs)} 家</h2>\n<ul>' + "".join(
             f'<li><a href="{r["slug"]}/">{esc(called(r))}</a> <small>（{esc(lead(r))}，{said(r)}）</small></li>'
