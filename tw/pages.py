@@ -640,10 +640,10 @@ def chain_page(rec, more="", line=""):
 
 
 def build(root):
-    from tw import newyear  # it uses this module's head, foot and styles
+    from tw import buffet, newyear  # they use this module's head, foot and styles
     root = Path(root)
     docs = root / "docs"
-    ny = newyear.load(root)
+    ny, bf = newyear.load(root), buffet.load(root)
     recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((root / "data").glob("*.json"))]
     by_lang = {l: [r for r in recs if l in page_langs(r)] for l in LANG}
     zh_list, with_list = [(r["slug"], r["name_zh"]) for r in recs], [l for l in LANG if by_lang[l]]
@@ -679,7 +679,7 @@ def build(root):
         + crumb + "<h1>台灣連鎖店菜單價格</h1>\n<p class=\"meta\">每一頁都照該品牌官網原文整理，寫出處和查證日期，每天自動重查。</p>\n")
     who = "店家" if shops else "品牌"
     (docs / "index.html").write_text(
-        top + lang_links + newyear.home_line(ny) + f"<ul>{items}</ul>\n<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
+        top + lang_links + newyear.home_line(ny) + buffet.home_line(bf) + f"<ul>{items}</ul>\n<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
         + foot_links() + f"</main>{GOAT}</body></html>\n", encoding="utf-8", newline="\n")
     urls = [(f"{SITE_URL}/", max(r["checked"] for r in recs))] + [(f"{SITE_URL}/{r['slug']}/", r["checked"]) for r in recs]
     for lang, lrecs in by_lang.items():
@@ -687,6 +687,7 @@ def build(root):
             urls += [(f"{SITE_URL}/{lang}/", max(r["checked"] for r in lrecs))]
             urls += [(f"{SITE_URL}/{lang}/{r['slug']}/", r["checked"]) for r in lrecs]
     urls += newyear.build(docs, ny, {r["slug"] for r in recs})
+    urls += buffet.build(docs, bf)
     (docs / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n",
@@ -700,6 +701,6 @@ def build(root):
                      (f"店家公布的菜單（{r['checked']} 查證）" if is_posted(r) else f"店家提供的菜單（{r['checked']}）")
                      if is_shop(r) else r["source_url"]) + "\n" for r in recs)
         + "".join(f"- [{r[f'name_{l}']}]({SITE_URL}/{l}/{r['slug']}/): {r['name_zh']}，{WHOSE_LLMS[whose(r, l)].format(l=LANG[l])}（{r['checked']}）\n"
-                  for l, lrecs in by_lang.items() for r in lrecs) + newyear.llms(ny),
+                  for l, lrecs in by_lang.items() for r in lrecs) + newyear.llms(ny) + buffet.llms(bf),
         encoding="utf-8", newline="\n")
     return [u for u, _ in urls]

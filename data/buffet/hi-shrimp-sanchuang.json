@@ -1,0 +1,67 @@
+{
+ "slug": "hi-shrimp-sanchuang",
+ "name_zh": "嗨蝦蝦百匯鍋物吃到飽（台北三創店）",
+ "city": "台北",
+ "kind": "火鍋",
+ "address": "台北市八德路一段35號",
+ "phone": "02-23222638",
+ "hours": "12:00–14:30、17:30–22:30（店家寫依當日狀況調整）",
+ "checked": "2026-12-19",
+ "limit": "2 小時",
+ "order": "線上訂位；1 個人也能吃，線上先訂 2 位再備註，單人不多收錢。只收現金",
+ "note": "食材浪費會酌收每桌 500 元。菜色依當天為主",
+ "fee": null,
+ "fee_name": "",
+ "first_seen": "2026-12-19",
+ "posts": [
+  {
+   "date": "2026-11-11",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid036zxYoyyJTC7HULKk3H5y3zYpQLdYyXcn1Kn1KnK5V9eowALaqpAHbHtab8FTnYJvl&id=61594503860969"
+  },
+  {
+   "date": "2026-11-13",
+   "url": "https://www.facebook.com/photo/?fbid=122124387363483462"
+  }
+ ],
+ "prices": [
+  {
+   "title": "兩種方案",
+   "note": "海陸日料鍋物饗宴平日午餐 699，晚餐和假日 799；澳洲 M9 和牛饗宴菜單只寫 998，沒分平日假日",
+   "rows": [
+    {
+     "who": "成人 海陸日料鍋物饗宴（午餐）",
+     "weekday": 699,
+     "holiday": 799
+    },
+    {
+     "who": "成人 海陸日料鍋物饗宴（晚餐）",
+     "weekday": 799,
+     "holiday": 799
+    },
+    {
+     "who": "成人 澳洲 M9 和牛饗宴",
+     "weekday": 998,
+     "holiday": 998
+    },
+    {
+     "who": "兒童 0–3 歲",
+     "weekday": 0,
+     "holiday": 0
+    },
+    {
+     "who": "兒童 4–6 歲",
+     "weekday": 100,
+     "holiday": 100
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "title": "小孩",
+   "items": [
+    "兒童 7–12 歲：半價"
+   ]
+  }
+ ]
+}
