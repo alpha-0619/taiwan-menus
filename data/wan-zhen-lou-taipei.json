@@ -1,0 +1,1677 @@
+{
+ "kind": "store_posted",
+ "slug": "wan-zhen-lou-taipei",
+ "name_zh": "萬珍樓",
+ "name_en": "Wan Zhen Lou",
+ "name_ja": "萬珍樓（台北）",
+ "address": "台北市松山區敦化北路120巷11號",
+ "city": "台北",
+ "phone": "02-2716-7477、02-2718-4086",
+ "info_checked": "2026-12-21",
+ "say_zh": "上列皆為小盤價，中盤為小盤價1.5倍，大盤為小盤價2倍，如有需要請於點時告知服務人員。另加收10%服務費",
+ "say_en": "All costs listed above are for small dishes. Medium and large dishes cost 1.5 times and 2 times that of small dishes, respectively. If you would like to order a medium or large dish, please let the waiter know upon ordering",
+ "say_ja": "上記のメニューはすべて小サイズです。中は小の1.5倍、大は小の2倍の価格となっておりますので、ご希望の方はご注文の際に係員までお申し付けください。",
+ "provided": "店家自己貼在臉書粉專的圖片菜單，我們照著抄成文字：單點菜單、精選套餐、經典雙享是 2026-10-05 貼的，雙人套餐是 2026-11-12 貼的；單點的英文、日文菜名是店家寫的（少印、印錯的字改過，整行印錯的由我們補翻，外文頁上有標）．小盤、中盤、大盤和服務費那句印在招牌菜那一頁；套餐和雙享的圖沒寫服務費，所以沒有另外算．店家圖上的全名是「萬珍樓美食餐廳」，Google 地圖上叫「北平萬珍樓美食餐廳」，是同一家．2026-12-21 看粉專，之後沒有調價公告",
+ "service": {
+  "pct": 10,
+  "where_zh": "",
+  "quote_zh": "另加收10%服務費"
+ },
+ "first_seen": "2026-12-21",
+ "changed": "2026-12-21",
+ "checked": "2026-12-21",
+ "sections": [
+  {
+   "name": "招牌菜",
+   "name_en": "Specialty",
+   "name_ja": "すいせん",
+   "items": [
+    {
+     "name_zh": "北平烤鴨三吃",
+     "name_en": "Peking Duck",
+     "name_ja": "北京ダック3種の味わい",
+     "prices": {
+      "單價": 1850
+     },
+     "note": "附蔥、醬、荷葉餅、炒高麗菜、酸菜鴨湯",
+     "note_en": "Comes with green onion, sweet bean sauce, thin pancakes, stir-fried cabbage, and a pickled cabbage and duck bone soup. The small, medium and large rule quoted above the list is printed on this page of the menu (Specialty)",
+     "note_ja": "青ネギ、甘味噌、小麦粉の包み皮、キャベツ炒め、白菜漬けとアヒルの骨のスープ付き。表の上にある小・中・大の説明は、メニューのこのページ（すいせん）に印刷されています"
+    },
+    {
+     "name_zh": "砂鍋魚頭",
+     "name_en": "Fish head casserole",
+     "name_ja": "魚頭の土鍋スープ",
+     "prices": {
+      "單價": 1500
+     },
+     "note": "要先預約（湯／鍋類那一頁寫的）",
+     "note_en": "Must be ordered in advance (printed on the soup page)",
+     "note_ja": "要予約（スープ・鍋物のページに記載）"
+    },
+    {
+     "name_zh": "酸菜白肉鍋",
+     "name_en": "Chinese sauerkraut and plain boiled pork casserole",
+     "name_ja": "白菜漬と豚肉の鍋",
+     "prices": {
+      "單價": 980
+     },
+     "note": "店家的照片裡還有蛤蜊和看起來像蝦的，不吃帶殼海鮮的先問",
+     "note_en": "The shop's photo also shows clams and what looks like a prawn; ask if you avoid shellfish",
+     "note_ja": "お店の写真には貝とエビのようなものも写っています。避けている方は注文前にお確かめください"
+    },
+    {
+     "name_zh": "中卷芋香米粉",
+     "name_en": "Rice Noodle with Calamari and Taro",
+     "name_ja": "芋といかのビーフン",
+     "prices": {
+      "單價": 880
+     }
+    },
+    {
+     "name_zh": "咖哩蟹軟法",
+     "name_en": "Curry Crab with Baguette",
+     "name_ja": "カレー蟹のバゲット添え",
+     "prices": {
+      "單價": 598
+     }
+    },
+    {
+     "name_zh": "泰式海鮮總匯",
+     "name_en": "Thai Seafood Platter",
+     "name_ja": "タイ風シーフードミックス",
+     "prices": {
+      "單價": 598
+     }
+    },
+    {
+     "name_zh": "生菜蝦鬆",
+     "name_en": "Lettuce with shrimp filling and fried bread stick",
+     "name_ja": "エビそぼろと揚げパンのレタス包み",
+     "prices": {
+      "單價": 498
+     }
+    },
+    {
+     "name_zh": "東坡肉",
+     "name_en": "Sweet and sour pork belly",
+     "name_ja": "豚の角煮",
+     "prices": {
+      "單價": 528
+     },
+     "note_en": "Dongpo pork is normally braised in soy sauce and wine, not sweet and sour; the shop's Japanese name also says braised pork"
+    },
+    {
+     "name_zh": "麻辣肥腸臭豆腐",
+     "name_en": "Spicy stinky tofu with intestines",
+     "name_ja": "臭豆腐と大腸のピリ辛炒め",
+     "prices": {
+      "單價": 398
+     }
+    },
+    {
+     "name_zh": "韭菜蚵仔蛋",
+     "name_en": "Fried oyster egg pancake with leek",
+     "name_ja": "カキとニラの卵焼き",
+     "prices": {
+      "單價": 398
+     },
+     "note": "蛋類那一頁印的是 428",
+     "note_en": "Printed at 428 on the egg page",
+     "note_ja": "「卵料理」のページでは428と印刷されています"
+    },
+    {
+     "name_zh": "豆沙鍋餅",
+     "name_en": "Sweet sesame pancake",
+     "name_ja": "ごまのお焼き(甘味)",
+     "prices": {
+      "單價": 398
+     },
+     "note_en": "The Chinese name says red bean paste: a thin wheat pancake folded around it",
+     "note_ja": "中国語名は「豆沙鍋餅」で、あんこを薄い小麦粉の皮で包んで焼いたものです（日本のお餅ではありません）"
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "麵食類",
+   "name_en": "Dumpling / Noodles / Rice",
+   "name_ja": "小麦粉料理",
+   "items": [
+    {
+     "name_zh": "荷葉餅（每份5片）",
+     "name_en": "Thin Chinese Pancake",
+     "name_ja": "小麦粉の包み皮",
+     "prices": {
+      "單價": 100
+     },
+     "note_en": "5 pieces per order",
+     "note_ja": "1人前5枚"
+    },
+    {
+     "name_zh": "小米粥",
+     "name_en": "Millet porridge",
+     "our_ja": "粟（あわ）のおかゆ",
+     "prices": {
+      "單價": 45
+     },
+     "note_ja": "お店のメニューの日本語は「お焼き」になっていますが、おかゆです"
+    },
+    {
+     "name_zh": "蔥油餅（每份2片）",
+     "name_en": "Green onion pancake",
+     "name_ja": "青ネギ油のお焼き",
+     "prices": {
+      "單價": 140
+     },
+     "note_en": "2 pieces per order",
+     "note_ja": "1人前2枚"
+    },
+    {
+     "name_zh": "豆沙鍋餅",
+     "name_en": "Sweet sesame pancake",
+     "name_ja": "ごまのお焼き(甘味)",
+     "prices": {
+      "單價": 398
+     },
+     "note_en": "The Chinese name says red bean paste: a thin wheat pancake folded around it",
+     "note_ja": "中国語名は「豆沙鍋餅」で、あんこを薄い小麦粉の皮で包んで焼いたものです（日本のお餅ではありません）"
+    },
+    {
+     "name_zh": "北方烙餅",
+     "name_en": "Northern Chinese thick pancake",
+     "name_ja": "北方風味パイ",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "鍋貼",
+     "name_en": "Fried dumpling",
+     "name_ja": "焼き餃子（8個/せいろ）",
+     "prices": {
+      "單價": 188
+     },
+     "note": "日文寫一份 8 個",
+     "note_en": "8 pieces, according to the shop's Japanese name. Usually filled with pork"
+    },
+    {
+     "name_zh": "豬肉蒸餃",
+     "name_en": "Steamed pork dumpling",
+     "name_ja": "豚肉の蒸し餃子",
+     "prices": {
+      "單價": 178
+     }
+    },
+    {
+     "name_zh": "花素蒸餃",
+     "name_en": "Steamed vegetable dumpling",
+     "name_ja": "チンゲン菜の蒸し餃子",
+     "prices": {
+      "單價": 178
+     },
+     "note_en": "Often contains egg; ask if you avoid it",
+     "note_ja": "卵が入ることがよくあります。避けている方はお確かめください"
+    },
+    {
+     "name_zh": "牛肉大餅",
+     "name_en": "Beef pancake with spring onions",
+     "name_ja": "お焼きの牛肉巻き",
+     "prices": {
+      "單價": 178
+     }
+    },
+    {
+     "name_zh": "小籠湯包（每籠8個）",
+     "name_en": "Soup dumplings or Xiaolongbao (8 dumplings/order)",
+     "name_ja": "小籠包（8個/せいろ）",
+     "prices": {
+      "單價": 178
+     },
+     "note_en": "Normally filled with pork",
+     "note_ja": "ふつう豚肉が入っています"
+    },
+    {
+     "name_zh": "木須炒餅",
+     "name_en": "Stir-fried sliced pancake with shredded pork",
+     "name_ja": "キクラゲとお焼きの炒め",
+     "prices": {
+      "單價": 268
+     },
+     "note_en": "Mu shu (木須) dishes normally include scrambled egg",
+     "note_ja": "豚肉入り（お店の英語名より）。「木須」の料理にはふつう炒り卵も入ります"
+    },
+    {
+     "name_zh": "萬珍炒飯",
+     "name_en": "Shrimp and pork fried rice",
+     "name_ja": "萬珍風炒飯（エビ、チャーシュー入り）",
+     "prices": {
+      "單價": 168
+     }
+    },
+    {
+     "name_zh": "牛肉炒麵",
+     "name_en": "Beef stir fried noodle",
+     "name_ja": "牛肉焼きそば",
+     "prices": {
+      "單價": 188
+     }
+    },
+    {
+     "name_zh": "海鮮炒麵",
+     "name_en": "Seafood stir-fried noodle",
+     "name_ja": "海鮮焼きそば",
+     "prices": {
+      "單價": 198
+     }
+    },
+    {
+     "name_zh": "木須肉炒麵",
+     "name_en": "Stir-fried noodles with shredded pork",
+     "name_ja": "キクラゲと豚肉の焼きそば",
+     "prices": {
+      "單價": 168
+     },
+     "note_en": "Mu shu (木須) dishes normally include scrambled egg",
+     "note_ja": "「木須」の料理にはふつう炒り卵も入ります"
+    },
+    {
+     "name_zh": "海鮮湯麵",
+     "name_en": "Seafood noodle soup",
+     "name_ja": "海鮮タンメン",
+     "prices": {
+      "單價": 198
+     }
+    },
+    {
+     "name_zh": "炸醬麵",
+     "name_en": "Sweet bean sauce noodles",
+     "name_ja": "ジャージャー麺",
+     "prices": {
+      "單價": 168
+     },
+     "note_en": "Usually made with minced pork",
+     "note_ja": "ふつう豚ひき肉が入っています"
+    },
+    {
+     "name_zh": "大滷麵",
+     "name_en": "Thick soup noodles with sliced meat, egg and bamboo shoot",
+     "name_ja": "北京風あんかけ麺（肉、卵、たけのこ入り）",
+     "prices": {
+      "單價": 168
+     },
+     "note_en": "The meat is usually pork",
+     "note_ja": "肉はふつう豚肉です"
+    },
+    {
+     "name_zh": "奶香螺絲捲（6顆）",
+     "name_en": "Milky Spiral Buns",
+     "name_ja": "ミルキースパイラルパン",
+     "prices": {
+      "單價": 198
+     },
+     "note_en": "6 pieces per order",
+     "note_ja": "1人前6個"
+    },
+    {
+     "name_zh": "金沙芋泥球（6粒）",
+     "name_en": "Salted Egg Yolk Taro Paste Balls",
+     "name_ja": "塩卵黄入りタロイモボール",
+     "prices": {
+      "單價": 198
+     },
+     "note_en": "6 pieces per order",
+     "note_ja": "1人前6個"
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "海鮮類",
+   "name_en": "SeaFood",
+   "name_ja": "海鮮料理",
+   "items": [
+    {
+     "name_zh": "清蒸石斑",
+     "name_en": "Steamed Grouper fish",
+     "name_ja": "ハタの姿蒸し",
+     "prices": {
+      "單價": 1280
+     }
+    },
+    {
+     "name_zh": "糖醋魚片",
+     "name_en": "Sweet and sour fish",
+     "name_ja": "魚切り身の甘酢あんかけ",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "糟溜魚片",
+     "name_en": "Sauteed sliced fish in rice wine sauce",
+     "name_ja": "魚のから揚げ酒粕あんかけ",
+     "prices": {
+      "單價": 368
+     },
+     "note": "菜單上印的是「槽溜魚片」",
+     "note_en": "Printed as 槽溜魚片 on the menu",
+     "note_ja": "メニューの表記は「槽溜魚片」です"
+    },
+    {
+     "name_zh": "XO蒜苗魚片",
+     "name_en": "Stir-fried fish with garlic",
+     "name_ja": "魚とにんにく芽の炒め",
+     "prices": {
+      "單價": 398
+     },
+     "note_en": "Cooked with XO sauce (see the Chinese name). XO sauce usually contains dried scallop, dried shrimp and ham",
+     "note_ja": "中国語名に「XO」とあります。XO醤にはふつう干し貝柱・干しエビ・ハムが入ります"
+    },
+    {
+     "name_zh": "韭菜蚵仔蛋",
+     "name_en": "Fried oyster egg pancake with leek",
+     "name_ja": "カキとニラの卵焼き",
+     "prices": {
+      "單價": 398
+     },
+     "note": "蛋類那一頁印的是 428",
+     "note_en": "Printed at 428 on the egg page",
+     "note_ja": "「卵料理」のページでは428と印刷されています"
+    },
+    {
+     "name_zh": "避風塘/金沙/三杯中卷",
+     "name_en": "Typhoon Shelter / Salted Egg Yolk / Three Cup Squid",
+     "name_ja": "避風塘風/金沙/三杯イカ",
+     "prices": {
+      "單價": 468
+     },
+     "note": "三種口味都是這個價錢",
+     "note_en": "Same price for each of the three: typhoon shelter is fried garlic and chili; three cup is soy sauce, sesame oil and rice wine with basil",
+     "note_ja": "どの味も同じ料金です。避風塘は揚げにんにくと唐辛子、金沙は塩漬け卵の黄身、三杯は醤油・ごま油・酒とバジルの味付け"
+    },
+    {
+     "name_zh": "四季軟殼蟹",
+     "name_en": "Salt and pepper softshell crab",
+     "name_ja": "ソフトシェルクラブのスパイシー揚げ",
+     "prices": {
+      "單價": 498
+     }
+    },
+    {
+     "name_zh": "宮保透抽",
+     "name_en": "Kung Pao squid",
+     "name_ja": "イカとピーナッツの炒め",
+     "prices": {
+      "單價": 468
+     },
+     "note_en": "Contains peanuts, according to the shop's Japanese name"
+    },
+    {
+     "name_zh": "鍋巴蝦仁",
+     "name_en": "Rice crust with shrimp",
+     "name_ja": "おこげのエビあんかけ",
+     "prices": {
+      "單價": 498
+     }
+    },
+    {
+     "name_zh": "生菜蝦鬆",
+     "name_en": "Lettuce with shrimp filling and fried bread stick",
+     "name_ja": "エビそぼろと揚げパンのレタス包み",
+     "prices": {
+      "單價": 498
+     }
+    },
+    {
+     "name_zh": "XO蝦鑲油條",
+     "name_en": "Shrimp-Stuffed Youtiao",
+     "name_ja": "XOソース海老詰め油条",
+     "prices": {
+      "單價": 498
+     },
+     "note_en": "Youtiao is a fried bread stick. The Chinese name says XO sauce. XO sauce usually contains dried scallop, dried shrimp and ham",
+     "note_ja": "油条は中華風の揚げパンです。XO醤にはふつう干し貝柱・干しエビ・ハムが入ります"
+    },
+    {
+     "name_zh": "大蝦粉絲煲",
+     "name_en": "Prawns and green bean noodles in casserole",
+     "name_ja": "大エビと春雨の土鍋仕立て",
+     "prices": {
+      "單價": 598
+     }
+    },
+    {
+     "name_zh": "泰式海鮮總匯",
+     "name_en": "Thai Seafood Platter",
+     "name_ja": "タイ風シーフードミックス",
+     "prices": {
+      "單價": 598
+     }
+    },
+    {
+     "name_zh": "咖哩蟹軟法",
+     "name_en": "Curry Crab with Baguette",
+     "name_ja": "カレー蟹のバゲット添え",
+     "prices": {
+      "單價": 598
+     }
+    },
+    {
+     "name_zh": "炸蚵仔酥",
+     "name_en": "Fried oyster",
+     "name_ja": "カキフライ",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "蒜泥鮮蚵",
+     "name_en": "Oyster with garlic sauce",
+     "name_ja": "カキの湯引きにんにくソース",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "油條鮮蚵",
+     "name_en": "Oyster with Chinese fried bread stick",
+     "name_ja": "揚げパンのカキあんかけ",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "避風堂大蝦",
+     "name_en": "Fried salt and pepper prawns",
+     "name_ja": "大エビのスパイシー揚げ",
+     "prices": {
+      "單價": 588
+     }
+    },
+    {
+     "name_zh": "蒜蓉大蝦",
+     "name_en": "Steamed garlic shrimp",
+     "name_ja": "蒸しエビのにんにく風味",
+     "prices": {
+      "單價": 588
+     }
+    },
+    {
+     "name_zh": "鳳梨蝦球",
+     "name_en": "Fried shrimp balls with pineapple",
+     "name_ja": "エビとパイナップルのマヨネーズ和え",
+     "prices": {
+      "單價": 428
+     },
+     "note_en": "With mayonnaise, according to the shop's Japanese name"
+    },
+    {
+     "name_zh": "宮保蝦仁",
+     "name_en": "Kung Pao shrimp",
+     "name_ja": "エビとピーナツのピリ辛炒め",
+     "prices": {
+      "單價": 428
+     },
+     "note_en": "Contains peanuts, according to the shop's Japanese name"
+    },
+    {
+     "name_zh": "金沙蝦球",
+     "name_en": "Golden Salted Egg Yolk Shrimp Balls",
+     "name_ja": "エビの黄金ソース（塩漬け卵）",
+     "prices": {
+      "單價": 488
+     }
+    },
+    {
+     "name_zh": "乾燒蝦仁",
+     "name_en": "Roasted spicy shrimp",
+     "name_ja": "エビのチリソース炒め",
+     "prices": {
+      "單價": 488
+     }
+    },
+    {
+     "name_zh": "腰果蝦仁",
+     "name_en": "Stir-fried shrimp with cashews",
+     "name_ja": "エビとカシューナッツの炒め",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "時蔬蝦仁",
+     "name_en": "Stir-fried shrimp with seasonal vegetables",
+     "name_ja": "エビと季節の野菜の炒め",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "韭黃蝦仁",
+     "name_en": "Stir-fried shrimp with leek sprouts",
+     "name_ja": "エビと黄ニラの炒め",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "豆酥鱈魚",
+     "name_en": "Codfish with fried soybean",
+     "name_ja": "タラの豆そぼろ蒸し",
+     "prices": {
+      "單價": 588
+     }
+    },
+    {
+     "name_zh": "四季海鰻",
+     "name_en": "String Beans with Conger Eel",
+     "name_ja": "四季豆と海ウナギ",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "豆酥海鮮總匯",
+     "name_en": "Crispy Soy-Crumbed Seafood Platter",
+     "name_ja": "豆のクランブルを使った海鮮盛り合わせ",
+     "prices": {
+      "單價": 598
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "豬肉類",
+   "name_en": "Pork",
+   "name_ja": "豚肉料理",
+   "items": [
+    {
+     "name_zh": "青椒肉絲",
+     "name_en": "Shredded pork with green pepper",
+     "name_ja": "チンジャオロースー",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "糖醋里肌",
+     "name_en": "Stir-fried pork with sugar and vinegar",
+     "name_ja": "酢豚",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "椒鹽里肌",
+     "name_en": "Salt and pepper pork",
+     "name_ja": "豚ヒレのスパイシー揚げ",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "回鍋肉",
+     "name_en": "Twice cooked pork with dried bean curd, cabbage and sweet bean sauce",
+     "name_ja": "ホイコーロー",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "合菜戴帽",
+     "name_en": "Vermicelli, vegetable and shredded meat topped with fried egg",
+     "name_ja": "肉野菜炒めの目玉焼き乗せ",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "京醬肉絲",
+     "name_en": "Shredded pork with sweet bean sauce",
+     "name_ja": "細切り肉と青ネギの甘味噌炒め",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "紅椒豆干肉絲",
+     "name_en": "Shredded pork with dried bean curd and chili",
+     "name_ja": "細切り肉と赤唐辛子、押豆腐の炒め",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "韭黃肉絲",
+     "name_en": "Shredded pork with leek sprouts",
+     "name_ja": "細切り肉と黄にらの炒め",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "京都排骨",
+     "name_en": "Sweet and sour pork",
+     "name_ja": "北京風スペアリブフライの甘酢ソースからめ",
+     "prices": {
+      "單價": 428
+     },
+     "note_en": "Pork ribs (the shop's Japanese name says spare ribs)"
+    },
+    {
+     "name_zh": "梅果蜜子排骨",
+     "name_en": "Pork Ribs Stir-fried with Shiso Plum Sauce",
+     "name_ja": "シソ梅ソース炒めポークリブ",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "酸白菜肉絲",
+     "name_en": "Shredded Pork with Pickled Cabbage",
+     "name_ja": "酸白菜と豚肉の細切り炒め",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "五更腸旺",
+     "name_en": "Pork intestines fire pot (Pork intestines with salted mustard greens, soft tofu in chili and garlic sauce)",
+     "name_ja": "ピリ辛モツ煮",
+     "prices": {
+      "單價": 368
+     },
+     "note_en": "The 旺 in the name is blood curd, usually duck; ask if you do not eat it",
+     "note_ja": "名前の「旺」は血を固めたもの（ふつうは鴨の血）です。苦手な方は注文前にお確かめください"
+    },
+    {
+     "name_zh": "客家小炒",
+     "name_en": "Stir-fried Hakka dish (shredded meat, squid, Chinese celery and dried bean curd)",
+     "name_ja": "客家風炒め（細切りバラ肉、イカ、セロリ、押豆腐）",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "茄腸煲",
+     "name_en": "Stir-fried eggplant and intestines in clay pot",
+     "name_ja": "大腸とナスの土鍋仕立て",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "東坡肉",
+     "name_en": "Sweet and sour pork belly",
+     "name_ja": "豚の角煮",
+     "prices": {
+      "單價": 528
+     },
+     "note_en": "Dongpo pork is normally braised in soy sauce and wine, not sweet and sour; the shop's Japanese name also says braised pork"
+    },
+    {
+     "name_zh": "干煸四季豆肥腸",
+     "name_en": "Stir-fried string beans and intestines",
+     "name_ja": "大腸とインゲン豆の炒め",
+     "prices": {
+      "單價": 368
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "牛肉類",
+   "name_en": "Beef",
+   "name_ja": "牛肉料理",
+   "items": [
+    {
+     "name_zh": "蠔油牛肉",
+     "name_en": "Oyster sauce beef",
+     "name_ja": "牛肉のオイスターソース炒め",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "芥藍牛肉",
+     "name_en": "Fried beef with Chinese broccoli",
+     "name_ja": "牛肉と芥藍（カイラン）の炒め",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "牛肉粉絲煲",
+     "name_en": "Braised beef and green bean noodles in casserole",
+     "name_ja": "牛肉と春雨の土鍋仕立て",
+     "prices": {
+      "單價": 428
+     }
+    },
+    {
+     "name_zh": "白灼牛肉",
+     "name_en": "Hot beef",
+     "name_ja": "牛肉の湯引き特製ソース",
+     "prices": {
+      "單價": 428
+     },
+     "note_en": "Blanched beef with the shop's sauce; the name does not say spicy"
+    },
+    {
+     "name_zh": "蔥爆牛肉",
+     "name_en": "Fried beef With spring onions",
+     "name_ja": "牛肉とネギの炒め",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "韭黃牛肉",
+     "name_en": "Shredded beef with leek sprouts",
+     "name_ja": "牛肉と黄ニラの炒め",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "紅燒牛腩",
+     "name_en": "Braised beef tenderloin chunks with soy sauce",
+     "name_ja": "牛バラの醤油煮",
+     "prices": {
+      "單價": 488
+     },
+     "note_en": "牛腩 is brisket, not tenderloin"
+    },
+    {
+     "name_zh": "滑蛋牛肉",
+     "name_en": "Stir-fried Beef with Scrambled Eggs",
+     "name_ja": "牛肉の卵とじ炒め",
+     "prices": {
+      "單價": 388
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "雞肉類",
+   "name_en": "Chicken",
+   "name_ja": "鶏肉料理",
+   "items": [
+    {
+     "name_zh": "宮保雞丁",
+     "name_en": "Kung Pao chicken",
+     "name_ja": "鶏肉のピーナッツピリ辛炒め",
+     "prices": {
+      "單價": 388
+     },
+     "note_en": "Contains peanuts, according to the shop's Japanese name"
+    },
+    {
+     "name_zh": "左宗棠雞",
+     "name_en": "spicy chicken with soy sauce",
+     "name_ja": "鶏肉の甘辛酢炒め",
+     "prices": {
+      "單價": 388
+     },
+     "note_en": "General Tso's chicken"
+    },
+    {
+     "name_zh": "腰果雞丁",
+     "name_en": "Diced chicken and cashew",
+     "name_ja": "鶏肉のカシューナッツ炒め",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "香蔥油淋雞",
+     "name_en": "Chicken with Scallion Oil Dressing",
+     "name_ja": "葱油がけチキン",
+     "prices": {
+      "單價": 488
+     }
+    },
+    {
+     "name_zh": "怪味口水雞",
+     "name_en": "Sichuan Spicy Chicken with Mixed Flavors",
+     "name_ja": "怪味ソースのよだれ鶏（四川風スパイシーチキン）",
+     "prices": {
+      "單價": 488
+     },
+     "note_en": "This kind of sauce often has peanuts or sesame",
+     "note_ja": "このソースにはピーナッツやごまが入ることがよくあります"
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "蛋類",
+   "name_en": "Egg",
+   "name_ja": "卵料理",
+   "items": [
+    {
+     "name_zh": "菜脯蛋",
+     "name_en": "Fried egg with dried radish",
+     "name_ja": "切干大根の卵焼き",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "番茄炒蛋",
+     "name_en": "Scrambled egg with tomato",
+     "name_ja": "トマトと卵の炒め",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "魚香烘蛋",
+     "name_en": "Spicy fried egg with vegetables",
+     "name_ja": "卵焼きの野菜ピリ辛あんかけ",
+     "prices": {
+      "單價": 268
+     },
+     "note_en": "“Fish-fragrant” (魚香) is a garlic and chili sauce, often with minced pork",
+     "note_ja": "「魚香」はにんにくと唐辛子の味付けで、豚ひき肉が入ることもよくあります"
+    },
+    {
+     "name_zh": "九層塔煎蛋",
+     "name_en": "Fried egg with Chinese basil",
+     "name_ja": "台湾バジルの卵焼き",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "蝦仁煎蛋",
+     "name_en": "Fried egg with shrimp",
+     "name_ja": "エビの卵焼き",
+     "prices": {
+      "單價": 388
+     }
+    },
+    {
+     "name_zh": "皮蛋臭豆腐",
+     "name_en": "Stir-fried Stinky Tofu with Century Egg",
+     "name_ja": "ピータンと臭豆腐の炒め物",
+     "prices": {
+      "單價": 288
+     }
+    },
+    {
+     "name_zh": "辣炒皮蛋",
+     "name_en": "Spicy Stir-fried Century Egg",
+     "name_ja": "辛炒めピータン",
+     "prices": {
+      "單價": 288
+     }
+    },
+    {
+     "name_zh": "韭菜蚵仔蛋",
+     "name_en": "Fried oyster egg pancake with leek",
+     "name_ja": "カキとニラの卵焼き",
+     "prices": {
+      "單價": 428
+     },
+     "note": "招牌菜和海鮮類那兩頁印的是 398",
+     "note_en": "Printed at 398 on the specialty and seafood pages",
+     "note_ja": "「すいせん」と「海鮮料理」のページでは398と印刷されています"
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "豆腐類",
+   "name_en": "Tofu",
+   "name_ja": "豆腐料理",
+   "items": [
+    {
+     "name_zh": "紅燒豆腐",
+     "name_en": "Soy sauce braised tofu",
+     "name_ja": "豆腐の醤油炒め煮",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "家常豆腐",
+     "name_en": "Spicy tofu with meat and bamboo shoots",
+     "name_ja": "豆腐と肉のピリ辛炒め",
+     "prices": {
+      "單價": 288
+     },
+     "note_en": "The meat is usually pork",
+     "note_ja": "肉はふつう豚肉です"
+    },
+    {
+     "name_zh": "麻婆豆腐",
+     "name_en": "Spicy mapo tofu",
+     "name_ja": "マーボー豆腐",
+     "prices": {
+      "單價": 288
+     },
+     "note": "素食類也有麻婆豆腐，吃素的點的時候要講",
+     "note_en": "Normally made with minced pork. The vegetarian page lists one too: for that, show the staff 請做素的，不要肉",
+     "note_ja": "ふつう豚ひき肉が入ります。精進料理のページにもあるので、肉なしがよい方は店員に「請做素的，不要肉」を見せてください"
+    },
+    {
+     "name_zh": "冬菇燒豆腐",
+     "name_en": "Braised tofu with mushroom",
+     "name_ja": "豆腐とどんこしいたけの炒め煮",
+     "prices": {
+      "單價": 298
+     }
+    },
+    {
+     "name_zh": "蟹黃豆腐煲",
+     "name_en": "Crab meat tofu pot",
+     "name_ja": "かにみそ豆腐",
+     "prices": {
+      "單價": 388
+     },
+     "note_en": "The Chinese name says crab roe; some kitchens use salted egg yolk instead",
+     "note_ja": "中国語名は「蟹黃」（カニの卵やみそ）。塩漬け卵の黄身で作る店もあります"
+    },
+    {
+     "name_zh": "茄子豆腐煲",
+     "name_en": "Eggplant and Tofu pot",
+     "name_ja": "茄子と豆腐のとろみ煮",
+     "prices": {
+      "單價": 298
+     }
+    },
+    {
+     "name_zh": "XO醬豆腐",
+     "name_en": "Tofu with XO sauce",
+     "name_ja": "豆腐のXO醤炒め",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "XO sauce usually contains dried scallop, dried shrimp and ham",
+     "note_ja": "XO醤にはふつう干し貝柱・干しエビ・ハムが入ります"
+    },
+    {
+     "name_zh": "海鮮豆腐煲",
+     "name_en": "Seafood tofu pot",
+     "name_ja": "豆腐と海鮮の土鍋仕立て",
+     "prices": {
+      "單價": 398
+     }
+    },
+    {
+     "name_zh": "清蒸臭豆腐",
+     "name_en": "Steamed stinky tofu pot",
+     "name_ja": "臭豆腐の酒蒸し",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "Steamed with rice wine, according to the shop's Japanese name"
+    },
+    {
+     "name_zh": "麻辣肥腸臭豆腐",
+     "name_en": "Spicy stinky tofu with intestines",
+     "name_ja": "臭豆腐と大腸のピリ辛炒め",
+     "prices": {
+      "單價": 398
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "涼菜類",
+   "name_en": "Chilled dishes",
+   "name_ja": "前菜",
+   "items": [
+    {
+     "name_zh": "拌白菜心",
+     "name_en": "Chinese cabbage salad with peanuts",
+     "name_ja": "白菜芯の和え物",
+     "prices": {
+      "單價": 298
+     },
+     "note_ja": "ピーナッツ入り（お店の英語名より）"
+    },
+    {
+     "name_zh": "蒜泥白肉",
+     "name_en": "Plain boiled pork with garlic and soy sauce dressing",
+     "name_ja": "切り豚肉のにんにくソースがけ",
+     "prices": {
+      "單價": 368
+     }
+    },
+    {
+     "name_zh": "香蔥油淋雞",
+     "name_en": "Chicken with Scallion Oil Dressing",
+     "name_ja": "葱油がけチキン",
+     "prices": {
+      "單價": 488
+     }
+    },
+    {
+     "name_zh": "怪味口水雞",
+     "name_en": "Sichuan Spicy Chicken with Mixed Flavors",
+     "name_ja": "怪味ソースのよだれ鶏（四川風スパイシーチキン）",
+     "prices": {
+      "單價": 488
+     },
+     "note_en": "This kind of sauce often has peanuts or sesame",
+     "note_ja": "このソースにはピーナッツやごまが入ることがよくあります"
+    },
+    {
+     "name_zh": "泰式海鮮總匯",
+     "name_en": "Thai Seafood Platter",
+     "name_ja": "タイ風シーフードミックス",
+     "prices": {
+      "單價": 598
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "蔬菜類",
+   "name_en": "Vegetable",
+   "name_ja": "野菜料理",
+   "items": [
+    {
+     "name_zh": "炒青菜",
+     "name_en": "Stir-fried vegetable",
+     "name_ja": "チンゲン菜の炒め",
+     "prices": {
+      "起": 200
+     },
+     "note": "菜單寫 200／220",
+     "note_en": "The menu says 200 / 220",
+     "note_ja": "メニューには200／220とあります"
+    },
+    {
+     "name_zh": "清炒絲瓜",
+     "name_en": "Stir-fried luffa",
+     "name_ja": "ヘチマの塩炒め",
+     "prices": {
+      "單價": 228
+     }
+    },
+    {
+     "name_zh": "九層塔茄子",
+     "name_en": "Eggplant with Chinese basil",
+     "name_ja": "台湾バジルとナスの炒め",
+     "prices": {
+      "單價": 228
+     }
+    },
+    {
+     "name_zh": "魚香茄子",
+     "name_en": "Eggplant with vegetable and shredded pork",
+     "name_ja": "ナスと豚細切り肉のピリ辛炒め",
+     "prices": {
+      "單價": 288
+     }
+    },
+    {
+     "name_zh": "干煸四季豆",
+     "name_en": "Stir-fried string beans with minced meat",
+     "name_ja": "インゲン豆と豚ひき肉のにんにく炒め",
+     "prices": {
+      "單價": 328
+     },
+     "note_en": "The shop's Japanese name says minced pork"
+    },
+    {
+     "name_zh": "鹹蛋苦瓜",
+     "name_en": "Stir-fried bitter melon with salted duck egg",
+     "name_ja": "塩漬け卵とゴーヤの炒め",
+     "prices": {
+      "單價": 328
+     }
+    },
+    {
+     "name_zh": "絲瓜蛤蜊",
+     "name_en": "Stir-fried luffa with clam",
+     "name_ja": "ヘチマとアサリの炒め",
+     "prices": {
+      "單價": 288
+     }
+    },
+    {
+     "name_zh": "蒼蠅頭",
+     "name_en": "Minced Pork with Pickled Vegetables",
+     "name_ja": "ピクルスと豚ひき肉炒め",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "The name means “fly heads”, after the black beans; the usual dish is minced pork with garlic chive stems",
+     "note_ja": "名前は「ハエの頭」という意味で、黒い豆豉の見た目からきています。ふつうは豚ひき肉と花ニラの炒め物です"
+    },
+    {
+     "name_zh": "炒豆苗",
+     "name_en": "Stir-fried bean sprout",
+     "name_ja": "豆苗の炒め",
+     "prices": {},
+     "ask": true,
+     "note_en": "These are pea shoots, not bean sprouts"
+    },
+    {
+     "name_zh": "蝦醬空心菜/高麗菜",
+     "name_en": "Stir-fried Water Spinach / Cabbage with Shrimp Paste",
+     "name_ja": "エビ炒め 空心菜/キャベツ",
+     "prices": {
+      "單價": 298
+     },
+     "note": "空心菜或高麗菜都是這個價錢",
+     "note_en": "Same price for water spinach or cabbage",
+     "note_ja": "空心菜でもキャベツでも同じ料金。エビの発酵ペースト（蝦醤）で炒めます"
+    },
+    {
+     "name_zh": "XO高麗菜",
+     "name_en": "Stir-fried Cabbage with XO Sauce",
+     "name_ja": "XOソース炒めキャベツ",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "XO sauce usually contains dried scallop, dried shrimp and ham",
+     "note_ja": "XO醤にはふつう干し貝柱・干しエビ・ハムが入ります"
+    },
+    {
+     "name_zh": "櫻花蝦絲瓜",
+     "name_en": "Stir-fried luffa with Sakura Shrimp",
+     "name_ja": "桜エビとヘチマの炒め物",
+     "prices": {
+      "單價": 298
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "湯/鍋類",
+   "name_en": "Soup / Casserole",
+   "name_ja": "スープ/鍋物",
+   "items": [
+    {
+     "name_zh": "砂鍋魚頭",
+     "name_en": "Fish head casserole",
+     "name_ja": "魚頭の土鍋スープ",
+     "prices": {
+      "單價": 1500
+     },
+     "note": "要先預約",
+     "note_en": "Must be ordered in advance",
+     "note_ja": "要予約"
+    },
+    {
+     "name_zh": "鳳梨苦瓜雞鍋",
+     "name_en": "Pineapple, bitter melon and chicken casserole",
+     "name_ja": "パイナップルとゴーヤ入り鶏鍋",
+     "prices": {
+      "單價": 1080
+     },
+     "note": "要先預約",
+     "note_en": "Must be ordered in advance",
+     "note_ja": "要予約"
+    },
+    {
+     "name_zh": "麻油雞鍋",
+     "name_en": "Sesame oil chicken casserole",
+     "name_ja": "鶏鍋の黒ゴマ油風味",
+     "prices": {
+      "單價": 1080
+     },
+     "note": "要先預約",
+     "note_en": "Must be ordered in advance. Usually cooked with rice wine",
+     "note_ja": "要予約。ふつう米酒（お酒）を使います"
+    },
+    {
+     "name_zh": "紅燒牛腩砂鍋",
+     "name_en": "Braised beef casserole",
+     "name_ja": "牛バラ肉の煮込み土鍋",
+     "prices": {
+      "單價": 1080
+     }
+    },
+    {
+     "name_zh": "海鮮砂鍋",
+     "name_en": "Seafood casserole (including shrimp, squid and clam)",
+     "name_ja": "海鮮土鍋（エビ、イカ、アサリ入り）",
+     "prices": {
+      "單價": 1080
+     }
+    },
+    {
+     "name_zh": "酸菜白肉鍋",
+     "name_en": "Chinese sauerkraut and plain boiled pork casserole",
+     "name_ja": "白菜漬と豚肉の鍋",
+     "prices": {
+      "單價": 980
+     },
+     "note": "店家的照片裡還有蛤蜊和看起來像蝦的，不吃帶殼海鮮的先問",
+     "note_en": "The shop's photo also shows clams and what looks like a prawn; ask if you avoid shellfish",
+     "note_ja": "お店の写真には貝とエビのようなものも写っています。避けている方は注文前にお確かめください"
+    },
+    {
+     "name_zh": "芙蓉蟹肉羹",
+     "name_en": "Egg and crab meat thick soup",
+     "name_ja": "カニのかき玉とろみスープ",
+     "prices": {
+      "單價": 300
+     }
+    },
+    {
+     "name_zh": "酸辣湯",
+     "name_en": "Hot and sour soup",
+     "name_ja": "酸辣湯（サンラータン）",
+     "prices": {
+      "單價": 198
+     },
+     "note": "素食類也有酸辣湯，吃素的點的時候要講",
+     "note_en": "Usually has shredded pork and egg, and in Taiwan often blood curd. The vegetarian page lists one too: for that, show the staff 請做素的，不要肉",
+     "note_ja": "ふつう豚肉の細切りと卵が入り、台湾では血を固めたものが入ることもよくあります。精進料理のページにもあるので、肉なしがよい方は店員に「請做素的，不要肉」を見せてください"
+    },
+    {
+     "name_zh": "福菜肉片湯",
+     "name_en": "Vegetable and meat soup",
+     "name_ja": "客家風高菜と豚バラのスープ",
+     "prices": {
+      "單價": 208
+     },
+     "note_en": "Pork with Hakka pickled mustard greens (from the shop's Japanese name)"
+    },
+    {
+     "name_zh": "薑絲蛤蜊湯",
+     "name_en": "Ginger and clam soup",
+     "name_ja": "ハマグリと生姜のスープ",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "薑絲蚵仔湯",
+     "name_en": "Oyster Soup with Shredded Ginger",
+     "name_ja": "生姜と牡蠣のスープ",
+     "prices": {
+      "單價": 298
+     }
+    },
+    {
+     "name_zh": "青菜豆腐蛋花湯",
+     "name_en": "Vegetable, tofu and egg soup",
+     "name_ja": "チンゲン菜と豆腐のかき玉スープ",
+     "prices": {
+      "單價": 168
+     }
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "素食類",
+   "name_en": "Vegetarian",
+   "name_ja": "精進料理",
+   "items": [
+    {
+     "name_zh": "拌白菜心（素食類）",
+     "name_en": "Chinese cabbage salad with peanuts",
+     "name_ja": "細切り白菜とピーナッツの和えもの",
+     "prices": {
+      "單價": 298
+     }
+    },
+    {
+     "name_zh": "木耳薑絲炒酸菜",
+     "name_en": "Stir-fried Chinese sauerkraut with black fungus and ginger",
+     "name_ja": "キクラゲと高菜漬の生姜炒め",
+     "prices": {
+      "單價": 198
+     }
+    },
+    {
+     "name_zh": "冬菇豆腐",
+     "name_en": "Tofu with mushroom",
+     "name_ja": "豆腐とどんこしいたけの炒め",
+     "prices": {
+      "單價": 298
+     }
+    },
+    {
+     "name_zh": "干煸四季豆（素食類）",
+     "name_en": "Stir-fried string beans with minced meat",
+     "name_ja": "インゲン豆と豚ひき肉のにんにく炒め",
+     "prices": {
+      "單價": 328
+     },
+     "note": "印在素食類，可是英文寫絞肉、日文寫豬絞肉，吃素的點之前要問",
+     "note_en": "Listed as vegetarian, but the shop's English name says minced meat and its Japanese name says minced pork; ask before ordering",
+     "note_ja": "精進料理のページにありますが、英語名には「minced meat」、日本語名には「豚ひき肉」とあります。注文前にお確かめください"
+    },
+    {
+     "name_zh": "苦瓜鹹蛋",
+     "name_en": "Bitter melon and salted duck egg",
+     "name_ja": "塩漬け卵とゴーヤの炒め",
+     "prices": {
+      "單價": 328
+     }
+    },
+    {
+     "name_zh": "炒豆苗（素食類）",
+     "name_en": "Stir-fried pea sprouts",
+     "name_ja": "豆苗の炒め",
+     "prices": {},
+     "ask": true
+    },
+    {
+     "name_zh": "九層塔茄子（素食類）",
+     "name_en": "Eggplant",
+     "name_ja": "台湾バジルとナスの炒め",
+     "prices": {
+      "單價": 228
+     }
+    },
+    {
+     "name_zh": "茄子豆腐煲（素食類）",
+     "name_en": "Tofu with soy sauce",
+     "name_ja": "茄子と豆腐のとろみ煮",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "Eggplant and tofu in a clay pot, from the Chinese name"
+    },
+    {
+     "name_zh": "麻婆豆腐（素食類）",
+     "name_en": "Mapo tofu",
+     "name_ja": "マーボー豆腐",
+     "prices": {
+      "單價": 288
+     },
+     "note": "跟豆腐類的麻婆豆腐同名，吃素的點的時候要講",
+     "note_en": "Same name as the pork version on the Tofu page. Show the staff: 請做素的，不要肉",
+     "note_ja": "豆腐料理のページの肉入りと同じ名前です。店員に「請做素的，不要肉」を見せてください"
+    },
+    {
+     "name_zh": "皮蛋臭豆腐（素食類）",
+     "name_en": "Stir-fried Stinky Tofu with Century Egg",
+     "name_ja": "ピータンと臭豆腐の炒め物",
+     "prices": {
+      "單價": 288
+     },
+     "note_en": "The brine for stinky tofu is sometimes made with shrimp; strict vegetarians should ask",
+     "note_ja": "臭豆腐の漬け汁にはエビを使うことがあります。厳格なベジタリアンの方はお確かめください"
+    },
+    {
+     "name_zh": "清蒸臭豆腐（素食類）",
+     "name_en": "Steamed stinky tofu pot",
+     "name_ja": "臭豆腐の酒蒸し",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "Steamed with rice wine, according to the shop's Japanese name. The brine for stinky tofu is sometimes made with shrimp; strict vegetarians should ask",
+     "note_ja": "臭豆腐の漬け汁にはエビを使うことがあります。厳格なベジタリアンの方はお確かめください"
+    },
+    {
+     "name_zh": "芹菜炒豆干",
+     "name_en": "Stir-fried dried bean curd with Chinese celery",
+     "name_ja": "セロリと押豆腐の炒め",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "三杯杏鮑菇",
+     "name_en": "King oyster mushroom with soy sauce",
+     "name_ja": "台湾風エリンギの醤油ごま油炒め",
+     "prices": {
+      "單價": 298
+     },
+     "note_en": "Three-cup dishes are normally cooked with rice wine",
+     "note_ja": "三杯の味付けにはふつう米酒（お酒）を使います"
+    },
+    {
+     "name_zh": "花素蒸餃（素食類）",
+     "name_en": "Steamed vegetable dumpling",
+     "name_ja": "チンゲン菜の蒸し餃子",
+     "prices": {
+      "單價": 178
+     },
+     "note_en": "Often contains egg; ask if you avoid it",
+     "note_ja": "卵が入ることがよくあります。避けている方はお確かめください"
+    },
+    {
+     "name_zh": "北方烙餅（素食類）",
+     "name_en": "Northern Chinese thick pancake",
+     "name_ja": "北方風味パイ",
+     "prices": {
+      "單價": 100
+     }
+    },
+    {
+     "name_zh": "菜脯蛋（素食類）",
+     "name_en": "Fried egg with dried radish",
+     "name_ja": "切干大根の卵焼き",
+     "prices": {
+      "單價": 268
+     }
+    },
+    {
+     "name_zh": "奶香螺絲捲",
+     "name_en": "Milky Spiral Buns",
+     "name_ja": "ミルキースパイラルパン",
+     "prices": {
+      "單價": 198
+     }
+    },
+    {
+     "name_zh": "酸辣湯（素食類）",
+     "name_en": "Hot and sour soup",
+     "name_ja": "酸辣湯（サンラータン）",
+     "prices": {
+      "單價": 198
+     },
+     "note": "跟湯類的酸辣湯同名，吃素的點的時候要講",
+     "note_en": "Same name as the one on the Soup page, which usually has pork. Show the staff: 請做素的，不要肉",
+     "note_ja": "スープのページの酸辣湯（ふつう豚肉入り）と同じ名前です。店員に「請做素的，不要肉」を見せてください"
+    },
+    {
+     "name_zh": "東北酸白菜什錦鍋",
+     "name_en": "Chinese sauerkraut and vegetables hot pot",
+     "our_ja": "白菜漬けといろいろ野菜の鍋（中国東北風）",
+     "prices": {
+      "單價": 880
+     },
+     "note_ja": "お店のメニューの日本語は別の料理（白菜とピーナッツの和えもの）の名前になっています"
+    }
+   ],
+   "service": true
+  },
+  {
+   "name": "精選套餐（合菜）",
+   "name_en": "Set menus for sharing",
+   "name_ja": "コース料理（大皿）",
+   "items": [
+    {
+     "name_zh": "經濟合菜",
+     "our_en": "Economy set",
+     "our_ja": "お手頃コース",
+     "prices": {
+      "小": 3280,
+      "大": 6280
+     },
+     "note": "四季海鰻、客家小炒、鳳梨蝦球、蒼蠅頭、海南香蔥雞、韭香蚵仔蛋、酸菜白肉火鍋。圖上沒寫小、大是幾人份，也沒寫服務費",
+     "note_en": "String beans with conger eel, Hakka stir-fry (pork, squid, dried tofu), pineapple shrimp balls with mayonnaise, minced pork stir-fry (“fly heads”), Hainan-style chicken with scallion, oyster omelette with chives, pickled cabbage and pork hot pot. The menu does not say how many people small and large are for, nor whether the 10% service charge applies to the set menus",
+     "note_ja": "いんげんと海ウナギ、客家風炒め（豚バラ、イカ、押豆腐）、エビのパイナップルマヨネーズ和え、豚ひき肉の炒め物（蒼蠅頭）、海南風ねぎ油鶏、カキとニラの卵焼き、白菜漬けと豚肉の鍋。小・大が何人前か、サービス料がかかるかは書いてありません"
+    },
+    {
+     "name_zh": "闆娘精選（6人份）",
+     "our_en": "Owner's choice (for 6)",
+     "our_ja": "女将のおすすめ（6人前）",
+     "prices": {
+      "單價": 3880
+     },
+     "note": "烤鴨半隻、蘿蔓蝦鬆、咖哩蟹軟法、韭菜蚵仔蛋、避風塘中卷、香蔥油淋雞、干扁四季豆、酸白菜鴨架鍋、小籠湯包",
+     "note_en": "Half a roast duck, minced shrimp in romaine lettuce, curry crab with baguette, oyster omelette with chives, typhoon shelter squid, chicken with scallion oil, dry-fried string beans (minced pork on the regular menu), pickled cabbage and duck bone hot pot, soup dumplings (usually pork)",
+     "note_ja": "ローストダック半羽、エビそぼろのロメインレタス包み、カレー蟹のバゲット添え、カキとニラの卵焼き、避風塘風イカ、葱油がけチキン、いんげんの炒め（単品では豚ひき肉入り）、白菜漬けと鴨の骨の鍋、小籠包（ふつう豚肉入り）"
+    },
+    {
+     "name_zh": "半鴨A餐（4-5人份）",
+     "our_en": "Half duck set A (for 4 to 5)",
+     "our_ja": "ダック半羽コースA（4〜5人前）",
+     "prices": {
+      "單價": 3480
+     },
+     "note": "烤鴨半隻、醬爆鴨架、香蔥油淋雞、四季軟殼蟹、肥腸臭豆腐、季節青菜、酸菜白肉火鍋、牛肉捲餅",
+     "note_en": "Half a roast duck, duck bones stir-fried in bean sauce, chicken with scallion oil, salt and pepper softshell crab, stinky tofu with pork intestines, seasonal greens, pickled cabbage and pork hot pot, beef pancake roll",
+     "note_ja": "ローストダック半羽、鴨の骨付き肉の味噌炒め、葱油がけチキン、ソフトシェルクラブのスパイシー揚げ、臭豆腐と豚の大腸、季節の青菜、白菜漬けと豚肉の鍋、お焼きの牛肉巻き"
+    },
+    {
+     "name_zh": "半鴨B餐（4-5人份）",
+     "our_en": "Half duck set B (for 4 to 5)",
+     "our_ja": "ダック半羽コースB（4〜5人前）",
+     "prices": {
+      "單價": 3280
+     },
+     "note": "烤鴨半隻、醬爆鴨架、XO蝦鑲油條、四季鮮海鰻、韭香蚵仔蛋、枸杞水連、中卷芋香米粉、小籠湯包",
+     "note_en": "Half a roast duck, duck bones stir-fried in bean sauce, shrimp-stuffed youtiao with XO sauce, string beans with conger eel, oyster omelette with chives, water lily stems with goji berries, rice noodles with squid and taro, soup dumplings (usually pork)",
+     "note_ja": "ローストダック半羽、鴨の骨付き肉の味噌炒め、XOソース海老詰め油条、いんげんと海ウナギ、カキとニラの卵焼き、水蓮（水草の茎）とクコの実、芋といかのビーフン、小籠包（ふつう豚肉入り）"
+    },
+    {
+     "name_zh": "龍鳳呈祥（10人）",
+     "our_en": "Dragon and Phoenix banquet (for 10)",
+     "our_ja": "「龍鳳呈祥」コース（10人前）",
+     "prices": {
+      "單價": 11880
+     },
+     "note": "北京脆皮烤鴨、陶盤九孔大蝦、避風塘中卷、芋香鳳腿珍珠飯、日式照燒戰斧、咖哩蟹軟法、椒麻酸菜石斑、櫻花蝦翡翠、鳳梨苦瓜雞湯、小籠鮮湯包、豆沙鍋餅",
+     "note_en": "Crispy Peking duck, small abalone and prawns on a clay plate, typhoon shelter squid, rice with taro and “phoenix leg” (either a chicken leg, or a fried roll of pork and fish paste shaped like one), teriyaki tomahawk chop (the menu does not say which meat), curry crab with baguette, grouper with pickled greens and Sichuan pepper, “jade” (probably green vegetables) with sakura shrimp, pineapple and bitter melon chicken soup, soup dumplings (usually pork), red bean pancake",
+     "note_ja": "北京ダック、トコブシと大エビの陶板焼き、避風塘風イカ、タロイモと「鳳腿」（鶏もも、または豚肉と魚のすり身を鶏もも形に揚げたもの）の米料理、骨付き肉（トマホーク）の照り焼き（肉の種類は書いてありません）、カレー蟹のバゲット添え、ハタと酸菜の花椒風味、桜エビと「翡翠」（おそらく青菜）、パイナップルとゴーヤの鶏スープ、小籠包（ふつう豚肉入り）、あんこ入りの中華風パンケーキ（小麦粉）"
+    },
+    {
+     "name_zh": "碧海珍饌（10人）",
+     "our_en": "Treasures of the Sea banquet (for 10)",
+     "our_ja": "「碧海珍饌」コース（10人前）",
+     "prices": {
+      "單價": 9880
+     },
+     "note": "北京脆皮烤鴨、蘿蔓鮮蝦鬆、咖哩蟹軟法、香蔥油淋雞、芙蓉海鮮總匯、蜜排芋泥球、蒜燒鮮鱸魚、櫻花蝦時蔬、中卷芋香米粉、小籠鮮湯包、豆沙鍋餅",
+     "note_en": "Crispy Peking duck, minced shrimp in romaine lettuce, curry crab with baguette, chicken with scallion oil, assorted seafood with egg white, honey-glazed ribs (usually pork) with taro balls, sea bass braised with garlic, seasonal vegetables with sakura shrimp, rice noodles with squid and taro, soup dumplings (usually pork), red bean pancake",
+     "note_ja": "北京ダック、エビそぼろのロメインレタス包み、カレー蟹のバゲット添え、葱油がけチキン、海鮮の卵白仕立て、スペアリブの蜜だれがけ（ふつう豚）とタロイモボール、スズキのにんにく煮、桜エビと季節の野菜、芋といかのビーフン、小籠包（ふつう豚肉入り）、あんこ入りの中華風パンケーキ（小麦粉）"
+    },
+    {
+     "name_zh": "全鴨A餐",
+     "our_en": "Whole duck set A",
+     "our_ja": "ダック1羽コースA",
+     "prices": {
+      "8人份": 5880,
+      "10人份": 7880,
+      "12人份": 9280
+     },
+     "note": "北京烤鴨、XO蝦鑲油條、香蔥油淋雞、四季軟殼蟹、中卷芋香米粉、泰式海鮮總匯、櫻花蝦絲瓜、鴨絲高麗菜、酸菜白肉火鍋、小籠湯包",
+     "note_en": "Peking duck, shrimp-stuffed youtiao with XO sauce, chicken with scallion oil, salt and pepper softshell crab, rice noodles with squid and taro, Thai seafood platter, luffa with sakura shrimp, cabbage with shredded duck, pickled cabbage and pork hot pot, soup dumplings (usually pork)",
+     "note_ja": "北京ダック、XOソース海老詰め油条、葱油がけチキン、ソフトシェルクラブのスパイシー揚げ、芋といかのビーフン、タイ風シーフードミックス、桜エビとヘチマの炒め物、鴨肉の細切りとキャベツ、白菜漬けと豚肉の鍋、小籠包（ふつう豚肉入り）"
+    },
+    {
+     "name_zh": "全鴨B餐",
+     "our_en": "Whole duck set B",
+     "our_ja": "ダック1羽コースB",
+     "prices": {
+      "8人份": 4280,
+      "10人份": 5480
+     },
+     "note": "北京烤鴨、蒼蠅頭、肥腸臭豆腐、四季鮮海鰻、梅果蜜子排、韭香蚵仔蛋、香芹中卷、鴨絲高麗菜、鴨骨燉湯、蔥油餅",
+     "note_en": "Peking duck, minced pork stir-fry (“fly heads”), stinky tofu with pork intestines, string beans with conger eel, pork ribs with plum sauce, oyster omelette with chives, squid with celery, cabbage with shredded duck, duck bone soup, green onion pancake",
+     "note_ja": "北京ダック、豚ひき肉の炒め物（蒼蠅頭）、臭豆腐と豚の大腸、いんげんと海ウナギ、ポークリブの梅ソース、カキとニラの卵焼き、イカとセロリ、鴨肉の細切りとキャベツ、鴨の骨のスープ、ネギ油のお焼き"
+    }
+   ]
+  },
+  {
+   "name": "雙人套餐和雙享",
+   "name_en": "Sets for two, and two-dish offers",
+   "name_ja": "2人向けセットと2品セット",
+   "items": [
+    {
+     "name_zh": "雙人套餐 A 脆皮烤鴨餐",
+     "our_en": "Set A for two: crispy roast duck",
+     "our_ja": "2人セットA：ローストダック",
+     "prices": {
+      "單價": 1480
+     },
+     "note": "半鴨二吃、XO蝦鑲油條、韭香蚵仔蛋、季節時蔬。圖上沒寫服務費",
+     "note_en": "Half a duck served two ways, shrimp-stuffed youtiao with XO sauce, oyster omelette with chives, seasonal vegetables. The menu does not say whether the 10% service charge applies",
+     "note_ja": "ダック半羽の2種仕立て、XOソース海老詰め油条、カキとニラの卵焼き、季節の野菜。サービス料がかかるかは書いてありません"
+    },
+    {
+     "name_zh": "雙人套餐 B 中卷米粉餐",
+     "our_en": "Set B for two: squid rice noodles",
+     "our_ja": "2人セットB：いかビーフン",
+     "prices": {
+      "單價": 1480
+     },
+     "note": "中卷芋香米粉、生菜蝦鬆、梅果蜜子排、季節時蔬",
+     "note_en": "Rice noodles with squid and taro, lettuce with shrimp filling, pork ribs with plum sauce, seasonal vegetables",
+     "note_ja": "芋といかのビーフン、エビそぼろのレタス包み、ポークリブの梅ソース、季節の野菜"
+    },
+    {
+     "name_zh": "雙人套餐 C 酸白菜鍋餐",
+     "our_en": "Set C for two: pickled cabbage hot pot",
+     "our_ja": "2人セットC：白菜漬けの鍋",
+     "prices": {
+      "單價": 1480
+     },
+     "note": "酸菜白肉火鍋、咖哩蟹軟法、香蔥油淋雞、季節時蔬",
+     "note_en": "Pickled cabbage and pork hot pot, curry crab with baguette, chicken with scallion oil, seasonal vegetables",
+     "note_ja": "白菜漬けと豚肉の鍋、カレー蟹のバゲット添え、葱油がけチキン、季節の野菜"
+    },
+    {
+     "name_zh": "經典雙享 壹享：酸白菜鍋＋北京烤鴨（半隻）",
+     "our_en": "Classic pair 1: pickled cabbage hot pot + half a Peking duck",
+     "our_ja": "定番2品セット1：白菜漬けの鍋＋北京ダック半羽",
+     "prices": {
+      "單價": 1780
+     },
+     "note": "圖上印的是特價，沒寫服務費",
+     "note_en": "Printed as a special price. The pot is probably the pork one. The menu does not say whether the 10% service charge applies",
+     "note_ja": "「特価」と印刷されています。鍋はおそらく豚肉入りです。サービス料がかかるかは書いてありません"
+    },
+    {
+     "name_zh": "經典雙享 貳享：中卷米粉＋北京烤鴨（半隻）",
+     "our_en": "Classic pair 2: squid rice noodles + half a Peking duck",
+     "our_ja": "定番2品セット2：いかビーフン＋北京ダック半羽",
+     "prices": {
+      "單價": 1680
+     },
+     "note": "圖上印的是特價，沒寫服務費",
+     "note_en": "Printed as a special price. The menu does not say whether the 10% service charge applies",
+     "note_ja": "「特価」と印刷されています。サービス料がかかるかは書いてありません"
+    }
+   ]
+  },
+  {
+   "name": "冰塊和水",
+   "name_en": "Ice and water",
+   "name_ja": "氷と水",
+   "items": [
+    {
+     "name_zh": "冰塊（一桶）",
+     "our_en": "Ice (1 bucket)",
+     "our_ja": "氷（バケツ1杯）",
+     "prices": {
+      "單價": 100
+     },
+     "note": "自己帶烈酒（威士忌、紅酒、白酒、高粱等）不收開瓶費；冰塊、礦泉水、飲料、啤酒要用店裡的，自己帶的看量收 50 到 500 元。不能帶外食，室內禁菸（含電子煙）",
+     "note_en": "No corkage for your own spirits or wine. Ice, water, soft drinks and beer should be the shop's; if you bring your own, it charges NT$50 to 500 depending on the amount. No outside food. No smoking indoors, e-cigarettes included",
+     "note_ja": "ウイスキー、ワイン、高粱酒などの持ち込みは無料です。氷、水、ソフトドリンク、ビールはお店のものをご利用ください（持ち込みは量に応じて50〜500元）。食べ物の持ち込みは禁止、店内は電子たばこも含めて禁煙です"
+    },
+    {
+     "name_zh": "礦泉水（1500cc）",
+     "our_en": "Mineral water (1,500 ml)",
+     "our_ja": "ミネラルウォーター（1500ml）",
+     "prices": {
+      "單價": 50
+     }
+    }
+   ]
+  }
+ ]
+}
