@@ -57,6 +57,14 @@ def nutrition(lines):
     return None
 
 
+# The AdSense code snippet (support.google.com/adsense/answer/7584263), its own line in every page's head. 2026-12-21:
+# he said put it up now while the AdSense review runs; Google writes that long waits usually mean the code is not on
+# pages people visit. Every page of this site comes through head(), and none is a search or error screen (Google does
+# not allow ads on those, support.google.com/publisherpolicies/answer/11112688). site/check_adsense.py checks it.
+AD_TAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3454011844535656"'
+          ' crossorigin="anonymous"></script>\n')
+
+
 def head(title, desc, ld=None, lang="zh-Hant-TW", alts=(), css="", og=None):
     """og = (page url, picture url): the preview Facebook, Threads and LINE show when the link is shared (2026-12-17,
     only the New Year comparison page passes it, so every other page is written exactly as before)."""
@@ -67,7 +75,7 @@ def head(title, desc, ld=None, lang="zh-Hant-TW", alts=(), css="", og=None):
              '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
              '<meta name="twitter:card" content="summary_large_image">\n')
     return (f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8">\n'
-            f'<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>{esc(title)}</title>\n'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1">\n{AD_TAG}<title>{esc(title)}</title>\n'
             f'<meta name="description" content="{esc(desc)}">\n' + share
             + "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(u)}">\n' for h, u in alts)
             + (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else "")
