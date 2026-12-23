@@ -136,6 +136,49 @@ def summary(rec):
     return out
 
 
+def standing(rec, recs):
+    """The section 跟其他 N 家比 (added 2026-12-23): how this restaurant stands against the others on this site, worked out
+    from the same figures as the comparison page. Its cheapest set per person among the sets the restaurants have not said
+    are sold out, takeaway and dine-in apart (ranked by cost per person, then price, then the page's address); the other
+    restaurants in its city; its 佛跳牆 against everyone's; its last day to order against the others'. check_newyear.py
+    works every figure out again from the transcriptions."""
+    n, out = len(recs), []
+
+    def fewer(k, unit, word):
+        return f"比它{word}的有 {k} {unit}" if k else f"沒有比它{word}的"
+    for pick, what in ((takeaway, "外帶整組"), (lambda s: not takeaway(s), "內用桌菜和套餐")):
+        pool = sorted(((r, s) for r in recs for s in r["sets"] if pick(s) and s["people"] and not sold_out(s)),
+                      key=lambda x: (each(x[1]), x[1]["price"], x[0]["slug"]))
+        at = next((i for i, (r, _) in enumerate(pool) if r["slug"] == rec["slug"]), None)
+        if at is not None:
+            s = pool[at][1]
+            out.append(f"{n} 家的{what}裡，有寫幾人份、店家沒說已完售的共 {len(pool)} 組，每人約 {min(each(x)[0] for _, x in pool):,} 到 "
+                       f"{max(each(x)[1] for _, x in pool):,} 元。這家最便宜的是{esc(s['name'])}，每人約 {span(*each(s))} 元，照每人多少錢由低到高排第 {at + 1}。")
+        elif any(pick(s) and s["people"] for s in rec["sets"]):
+            out.append(f"這家有寫幾人份的{what}，店家說都已完售。")
+        elif any(pick(s) for s in rec["sets"]):
+            out.append(f"這家的{what}店家沒寫幾人份，算不出每人多少錢，所以沒有排。")
+    same = sorted((r for r in recs if r["city"] == rec["city"] and r["slug"] != rec["slug"]), key=lambda r: r["slug"])
+    town = "連鎖店" if rec["city"] == "連鎖" else rec["city"]
+    out.append(f"{town}的 {YEAR} 年菜，我們還收了 {len(same)} 家：" + "、".join(
+        f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>（{esc(from_price(r))}）' for r in same) + "。" if same
+        else f"{town}的 {YEAR} 年菜，我們目前只收了這一家。")
+    wall = [it["price"] for r in recs for it in singles_of(r) if "佛跳牆" in it["name"]]
+    mine = [it for it in singles_of(rec) if "佛跳牆" in it["name"]]
+    if mine:
+        out.append(f"{n} 家的單點裡有 {len(wall)} 道佛跳牆，{min(wall):,} 到 {max(wall):,} 元，份量各家不同。" + "".join(
+            f"這家的{esc(it['name'])} {it['price']:,} 元，{fewer(sum(p < it['price'] for p in wall), '道', '便宜')}、"
+            f"{fewer(sum(p > it['price'] for p in wall), '道', '貴')}。" for it in mine))
+    if rec.get("deadline"):
+        day = re.search(r"\d{4}-\d\d-\d\d", rec["deadline"])[0]
+        days = [re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline")]
+        out.append(f"{n} 家裡有寫最晚訂購日的 {len(days)} 家，這家是 {day}，"
+                   f"{fewer(sum(d < day for d in days), '家', '早截止')}、{fewer(sum(d > day for d in days), '家', '晚')}。")
+    return (f'<h2 id="compare">跟其他 {n - 1} 家比</h2>\n' + "".join(f"<p>{x}</p>\n" for x in out)
+            + f"<p><small>這一段是 Menu Check 用收錄的 {n} 家店家自己公布的價錢算的，有加服務費的已經加進去；"
+            "收的店變多或店家改價、說已完售，名次就會跟著變。</small></p>\n")
+
+
 SHOPS = ("https://pengyuan.waca.ec/",)  # a restaurant's own online shop, the source when its posts give no prices (彭園, 2026-12-17)
 SITES = ("https://www.peach-restaurant.com.tw/",)  # a restaurant's own website: notices whose menus are pictures, not on its Facebook pages (桃花源, 2026-12-20)
 
@@ -190,7 +233,7 @@ def shop(rec, recs, menu_page):
             + f'<p class="meta">照店家自己{ {"shop": "網路商店上", "site": "官網上", "post": "在臉書"}[source(rec)] } {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
             + f"<p>{esc(summary(rec))}</p>\n<p><b>怎麼訂：</b>{esc(rec['order'])}</p>\n"
             + (f"<p><b>最晚訂購：</b>{esc(rec['deadline'])}</p>\n" if rec.get("deadline") else "")
-            + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + body + also
+            + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + standing(rec, recs) + body + also
             + f'<h2>其他店家的 {YEAR} 年菜</h2>\n<p><a href="../">{YEAR} 年菜價格比較（{len(recs)} 家）</a></p>\n<p>{others}</p>\n'
             + "<p><small>本頁只放文字，不放店家照片。「每人約」是價錢除以店家寫的人數，四捨五入到元。"
             + f"Menu Check 不是{esc(name)}的官方網站，跟店家沒有合作關係。</small></p>\n"
