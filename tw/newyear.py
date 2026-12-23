@@ -71,11 +71,13 @@ def sold_out(s):
 
 
 def one_by_one(rec, s):
-    """What the dishes of a set cost when each is ordered alone, if the restaurant gives a price for every one of them
-    (a dish marked （贈） is a present)."""
-    alone = {it["name"]: it["price"] for g in rec["singles"] for it in g["items"]}
+    """What the dishes of a set cost when each is ordered alone, if the restaurant gives a price for every one of them and
+    sells every one of them alone (a dish marked （贈） is a present; one noted 不單賣 cannot be ordered alone, 2026-12-23)."""
+    alone = {it["name"]: it for g in rec["singles"] for it in g["items"]}
     dishes = [d for d in s["dishes"] if not d.endswith("（贈）")]
-    return sum(alone[d] for d in dishes) if dishes and all(d in alone for d in dishes) else None
+    if not dishes or not all(d in alone for d in dishes) or any("不單賣" in alone[d].get("note", "") for d in dishes):
+        return None
+    return sum(alone[d]["price"] for d in dishes)
 
 
 def singles_of(rec):
@@ -103,18 +105,24 @@ def person(s):
 
 
 def from_price(rec):
-    """The figure for the title: the cheapest set to take away that is not sold out, else the cheapest set, else the
-    cheapest dish."""
-    sets, one = [s for s in rec["sets"] if takeaway(s) and not sold_out(s)], singles_of(rec)
+    """The figure for the title: 店家說已額滿 when the restaurant has said it takes no more orders at all (@closed,
+    2026-12-23); else the cheapest set to take away that is not sold out; else the cheapest dish and the cheapest set to eat
+    in that is not sold out; else that set; else the cheapest dish, saying every set is sold out; else just that."""
+    if rec.get("closed"):
+        return "店家說已額滿"
+    left, one = [s for s in rec["sets"] if not sold_out(s)], singles_of(rec)
+    sets = [s for s in left if takeaway(s)]
     if sets:
         s = min(sets, key=lambda x: (x["price"], "外帶" not in x["how"]))
         return f"{'外帶' if '外帶' in s['how'] else '宅配'}整組 {s['price']:,} 元起"
-    if rec["sets"] and one:
-        return f"外帶單點 {min(it['price'] for it in one):,} 元起、桌菜 {min(s['price'] for s in rec['sets']):,} 元起"
-    if rec["sets"]:
-        s = min(rec["sets"], key=lambda x: x["price"])
+    if left and one:
+        return f"外帶單點 {min(it['price'] for it in one):,} 元起、桌菜 {min(s['price'] for s in left):,} 元起"
+    if left:
+        s = min(left, key=lambda x: x["price"])
         return f"{'每位' if s['people'] == 'each' else '桌菜'} {s['price']:,} 元起"
-    return f"單點 {min(it['price'] for it in one):,} 元起"
+    if one:
+        return f"單點 {min(it['price'] for it in one):,} 元起" + ("，整組都已完售" if rec["sets"] else "")
+    return "整組都已完售"
 
 
 def summary(rec):
@@ -137,46 +145,33 @@ def summary(rec):
 
 
 def standing(rec, recs):
-    """The section 跟其他 N 家比 (added 2026-12-23): how this restaurant stands against the others on this site, worked out
-    from the same figures as the comparison page. Its cheapest set per person among the sets the restaurants have not said
-    are sold out, takeaway and dine-in apart (ranked by cost per person, then price, then the page's address); the other
-    restaurants in its city; its 佛跳牆 against everyone's; its last day to order against the others'. check_newyear.py
-    works every figure out again from the transcriptions."""
+    """The section 跟其他 N 家比 (2026-12-23): this restaurant's cheapest set per person, takeaway and dine-in apart, against
+    every set of the same kind with a number of people that no restaurant has said is sold out (compared by the middle of
+    the range, as on the analysis page); the other restaurants in its city; its last day to order against the others'.
+    check_newyear.py works every figure out again from the transcriptions."""
     n, out = len(recs), []
 
     def fewer(k, unit, word):
         return f"比它{word}的有 {k} {unit}" if k else f"沒有比它{word}的"
     for pick, what in ((takeaway, "外帶整組"), (lambda s: not takeaway(s), "內用桌菜和套餐")):
-        pool = sorted(((r, s) for r in recs for s in r["sets"] if pick(s) and s["people"] and not sold_out(s)),
-                      key=lambda x: (each(x[1]), x[1]["price"], x[0]["slug"]))
-        at = next((i for i, (r, _) in enumerate(pool) if r["slug"] == rec["slug"]), None)
-        if at is not None:
-            s = pool[at][1]
-            out.append(f"{n} 家的{what}裡，有寫幾人份、店家沒說已完售的共 {len(pool)} 組，每人約 {min(each(x)[0] for _, x in pool):,} 到 "
-                       f"{max(each(x)[1] for _, x in pool):,} 元。這家最便宜的是{esc(s['name'])}，每人約 {span(*each(s))} 元，照每人多少錢由低到高排第 {at + 1}。")
-        elif any(pick(s) and s["people"] for s in rec["sets"]):
-            out.append(f"這家有寫幾人份的{what}，店家說都已完售。")
-        elif any(pick(s) for s in rec["sets"]):
-            out.append(f"這家的{what}店家沒寫幾人份，算不出每人多少錢，所以沒有排。")
+        pool = [s for r in recs for s in r["sets"] if pick(s) and s["people"] and not sold_out(s)]
+        mine = sorted((s for s in rec["sets"] if pick(s) and s["people"] and not sold_out(s)), key=lambda s: (mid(s), s["price"]))
+        if mine:
+            s, m = mine[0], mid(mine[0])
+            out.append(f"這家還能訂、有寫幾人份的{what}裡，最便宜的是{esc(s['name'])}，每人約 {span(*each(s))} 元。{n} 家同樣的 {len(pool)} 組裡，"
+                       f"每人{fewer(sum(mid(x) < m for x in pool), '組', '便宜')}、{fewer(sum(mid(x) > m for x in pool), '組', '貴')}。")
     same = sorted((r for r in recs if r["city"] == rec["city"] and r["slug"] != rec["slug"]), key=lambda r: r["slug"])
     town = "連鎖店" if rec["city"] == "連鎖" else rec["city"]
     out.append(f"{town}的 {YEAR} 年菜，我們還收了 {len(same)} 家：" + "、".join(
         f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>（{esc(from_price(r))}）' for r in same) + "。" if same
         else f"{town}的 {YEAR} 年菜，我們目前只收了這一家。")
-    wall = [it["price"] for r in recs for it in singles_of(r) if "佛跳牆" in it["name"]]
-    mine = [it for it in singles_of(rec) if "佛跳牆" in it["name"]]
-    if mine:
-        out.append(f"{n} 家的單點裡有 {len(wall)} 道佛跳牆，{min(wall):,} 到 {max(wall):,} 元，份量各家不同。" + "".join(
-            f"這家的{esc(it['name'])} {it['price']:,} 元，{fewer(sum(p < it['price'] for p in wall), '道', '便宜')}、"
-            f"{fewer(sum(p > it['price'] for p in wall), '道', '貴')}。" for it in mine))
     if rec.get("deadline"):
         day = re.search(r"\d{4}-\d\d-\d\d", rec["deadline"])[0]
         days = [re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline")]
         out.append(f"{n} 家裡有寫最晚訂購日的 {len(days)} 家，這家是 {day}，"
                    f"{fewer(sum(d < day for d in days), '家', '早截止')}、{fewer(sum(d > day for d in days), '家', '晚')}。")
     return (f'<h2 id="compare">跟其他 {n - 1} 家比</h2>\n' + "".join(f"<p>{x}</p>\n" for x in out)
-            + f"<p><small>這一段是 Menu Check 用收錄的 {n} 家店家自己公布的價錢算的，有加服務費的已經加進去；"
-            "收的店變多或店家改價、說已完售，名次就會跟著變。</small></p>\n")
+            + f"<p><small>這一段用收錄的 {n} 家店家自己公布的價錢算：每人約是價錢（有服務費的加進去）除以店家寫的人數，寫一個範圍的用中間算。</small></p>\n")
 
 
 SHOPS = ("https://pengyuan.waca.ec/",)  # a restaurant's own online shop, the source when its posts give no prices (彭園, 2026-12-17)
@@ -209,7 +204,8 @@ def shop(rec, recs, menu_page):
     offers = [{"@type": "MenuItem", "name": s["name"] + ("" if s["people"] is None else f"（{people(s)}）"), "description": "、".join(s["dishes"]),
                "offers": {"@type": "Offer", "price": s["price"], "priceCurrency": "TWD",
                           **({"availability": "https://schema.org/SoldOut"} if sold_out(s) else {})}} for s in rec["sets"]]
-    offers += [{"@type": "MenuItem", "name": it["name"], "offers": {"@type": "Offer", "price": it["price"], "priceCurrency": "TWD"}}
+    offers += [{"@type": "MenuItem", "name": it["name"], "offers": {"@type": "Offer", "price": it["price"], "priceCurrency": "TWD",
+                                                                **({"availability": "https://schema.org/SoldOut"} if rec.get("closed") else {})}}
                for it in singles_of(rec)]
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": f"{name} {YEAR} 年菜", "inLanguage": "zh-TW",
           "url": f"{URL}{rec['slug']}/", "hasMenuItem": offers}
@@ -269,6 +265,7 @@ def hub(recs):
             + f"，還能訂的每人約 {lo:,} 到 {hi:,} 元；沒寫幾人份的有 {len(bare)} 組，"
             f"{bare[0][1]['price']:,} 到 {bare[-1][1]['price']:,} 元。佛跳牆單點 {wall[0][1]['price']:,} 到 {wall[-1][1]['price']:,} 元。"
             "點店名看那一組有哪些菜、怎麼訂。</p>\n")
+    out += (f'<p><a href="{ANALYSIS}/">{YEAR} 年菜價格分析</a>：外帶和內用每人大概多少錢、幾人份最多、整組比分開點省多少、哪些已經賣完。</p>\n')
     out += ("<p><b>照地區看：</b>" + " · ".join(f'<a href="#{AT[c]}">{c}年菜（{len(rs)} 家）</a>' for c, rs in here)
             + f' · <a href="#vegetarian">素食年菜（{len({r["slug"] for r, _ in green})} 家）</a> · <a href="#small-family">小家庭年菜（{len(few)} 組）</a></p>\n')
     row = lambda r, s: f"{link[r['slug']]}<br>{esc(s['name'])}<br>{when(s)}"  # noqa: E731
@@ -294,6 +291,102 @@ def hub(recs):
     return out + foot_links() + f"</main>{GOAT}</body></html>\n"
 
 
+ANALYSIS = "price-analysis"  # the page 2027 年菜價格分析, under the comparison page (2026-12-23)
+
+
+def mid(s):
+    """cost per person of a set, the middle of the range where the restaurant gives one (6 到 8 人份), half up"""
+    lo, hi = each(s)
+    return (lo + hi + 1) // 2
+
+
+def middle(v):
+    """the median, half up"""
+    v, n = sorted(v), len(v)
+    return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2] + 1) // 2
+
+
+def checked_days(recs):
+    days = sorted({r["checked"] for r in recs})
+    return days[0] if len(days) == 1 else f"{days[0]} 到 {days[-1]}"
+
+
+def where_from(recs):
+    places = ["臉書"] + [w for w, k in (("網路商店", "shop"), ("官網", "site")) if any(source(r) == k for r in recs)]
+    return places[0] if len(places) == 1 else "、".join(places[:-1]) + "或" + places[-1]
+
+
+def analysis(recs):
+    """2027 年菜價格分析 (added 2026-12-23): what the figures of all the restaurants add up to. Dine-in and takeaway are
+    compared only inside the same restaurant (their dishes differ). Every number is worked out again from the
+    transcriptions by check_newyear.py."""
+    n, day = len(recs), checked_days(recs)
+    by = sorted(recs, key=lambda r: r["slug"])
+    every = [(r, s) for r in by for s in r["sets"]]
+    ok = lambda s: s["people"] and not sold_out(s)  # noqa: E731
+    ta = [s for _, s in every if takeaway(s) and ok(s)]
+    di = [s for _, s in every if not takeaway(s) and ok(s)]
+    tm, dm = middle([mid(s) for s in ta]), middle([mid(s) for s in di])
+    both = []
+    for r in by:
+        a, c = [mid(s) for s in r["sets"] if takeaway(s) and ok(s)], [mid(s) for s in r["sets"] if not takeaway(s) and ok(s)]
+        if a and c:
+            both.append((20 * min(c) + min(a)) // (2 * min(a)))  # tenths, half up
+    tenth = lambda x: f"{x // 10}.{x % 10}"  # noqa: E731
+    bands = (("800 元以內", 0, 800), ("801 到 1,200 元", 801, 1200), ("1,201 到 1,600 元", 1201, 1600), ("1,601 元以上", 1601, 10 ** 9))
+    inside = [s for _, s in every if not takeaway(s)]
+    sizes = {}
+    for _, s in every:
+        sizes[people(s)] = sizes.get(people(s), 0) + 1
+    unknown = sizes.pop("店家沒寫", 0)
+    top = sorted(sizes.items(), key=lambda x: (-x[1], x[0]))[:2]
+    few = [s for s in ta if s["people"] != "each" and s["people"][1] <= 6]
+    deals = [(r, s, one_by_one(r, s)) for r, s in every if one_by_one(r, s)]
+    cut = [100 * (a - s["price"]) // a for _, s, a in deals]  # percent saved, rounded down
+    wall = [(r, it) for r in by for it in singles_of(r) if "佛跳牆" in it["name"]]
+    late = sorted(re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline"))
+    gone = [(r, s) for r, s in every if sold_out(s)]
+    shut = [r for r in by if r.get("closed")]
+    link = lambda r: f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>'  # noqa: E731
+    out = head(f"{YEAR} 年菜價格分析：{n} 家餐廳的外帶每人中間約 {tm:,} 元 | Menu Check",
+               f"照 {n} 家餐廳自己公布的 {YEAR} 年菜菜單算：外帶每人中間約 {tm:,} 元、內用約 {dm:,} 元，整組比分開點少多少、"
+               f"幾人份最多、哪些已完售、最晚哪天訂。{day} 查證。", css=CSS)
+    out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../../">台灣菜單</a> › <a href="../">{YEAR} 年菜價格比較</a></p>\n'
+            f"<h1>{YEAR} 年菜價格分析：{n} 家餐廳公布的菜單，我們算出來的事</h1>\n"
+            f'<p class="meta">照 {n} 家餐廳自己在{where_from(recs)}公布的 {YEAR} 年菜菜單算，{day} 查證．除夕是 {EVE}</p>\n'
+            f'<p>這頁不是新的菜單，是把<a href="../">比價頁</a>上 {n} 家的數字放在一起看：外帶和內用每人大概多少錢、幾人份最多、'
+            "整組比分開點省多少、佛跳牆多少錢、最晚哪天訂、哪些已經賣完。每家的菜和怎麼訂，點店名看。</p>\n")
+    out += (f"<h2>外帶每人大概多少錢</h2>\n<p>有寫幾人份、店家沒說已完售的外帶整組有 {len(ta)} 組。照每人多少錢排一排，"
+            f"排在正中間的約 {tm:,} 元；每人從約 {min(each(s)[0] for s in ta):,} 元到約 {max(each(s)[1] for s in ta):,} 元都有。</p>\n"
+            + table(("每人約", "幾組"), [(w, f"{sum(lo <= mid(s) <= hi for s in ta)} 組") for w, lo, hi in bands])
+            + "<p><small>店家寫一個範圍的（像「6 到 8 人份」），排中間和分組時，每人用範圍的中間算。</small></p>\n")
+    out += (f"<h2>內用桌菜每人多少錢</h2>\n<p>內用桌菜和套餐裡，有寫幾人份、店家沒說已完售的有 {len(di)} 組，排在正中間的每人約 {dm:,} 元。"
+            f"內用多半另加服務費（全部 {len(inside)} 組內用裡有 {sum(s['service'] > 0 for s in inside)} 組），每人約已經加進去。</p>\n")
+    if both:
+        out += (f"<p>內用的菜和份量跟外帶不一樣，兩邊不能直接相比。同一家同時有這兩種的 {len(both)} 家，內用最便宜那組每人是外帶最便宜那組的 "
+                + (f"{tenth(min(both))} 到 {tenth(max(both))} 倍" if min(both) != max(both) else f"{tenth(both[0])} 倍") + "。</p>\n")
+    out += (f"<h2>幾人份最多</h2>\n<p>全部 {len(every)} 組裡，寫「{top[0][0]}」的最多，有 {top[0][1]} 組；其次是「{top[1][0]}」，{top[1][1]} 組；"
+            f'沒寫幾人份的有 {unknown} 組，要問店家。家裡人少的，6 人份以下、還能訂的外帶有 {len(few)} 組，在比價頁的<a href="../#small-family">小家庭年菜</a>。</p>\n')
+    out += (f"<h2>整組比分開點省多少</h2>\n<p>店家每道菜都有寫單點價、也都能單點的整組有 {len(deals)} 組。整組比一道一道點，最多少 {max(cut)}%；"
+            f"有 {sum(c < 10 for c in cut)} 組少不到 10%。</p>\n" + table(("餐廳、組合", "分開點", "整組"), [
+                (f"{link(r)}<br>{esc(s['name'])}", f"{a:,} 元", f"{s['price']:,} 元<br><small>少 {a - s['price']:,} 元（{f'{c}%' if c else '不到 1%'}）</small>")
+                for (r, s, a), c in zip(deals, cut)]))
+    out += (f"<h2>佛跳牆單點多少錢</h2>\n<p>{len({r['slug'] for r, _ in wall})} 家的菜單上有佛跳牆單點，共 {len(wall)} 道，"
+            f"{min(it['price'] for _, it in wall):,} 到 {max(it['price'] for _, it in wall):,} 元，排在正中間的約 {middle([it['price'] for _, it in wall]):,} 元。"
+            '份量各家不同，買之前看清楚幾人份。每一道的價錢在<a href="../">比價頁</a>。</p>\n')
+    out += (f"<h2>最晚哪天訂</h2>\n<p>{n} 家裡有寫最晚訂購日的有 {len(late)} 家，最早 {late[0]}、最晚 {late[-1]}；"
+            f'其他 {n - len(late)} 家公布的菜單沒寫截止日，要打電話問。每家的截止日在<a href="../">比價頁</a>。</p>\n')
+    out += "<h2>已經賣完的</h2>\n" + (f"<p>照各家最後查證那天（{day}）的資料，店家說已完售的有 {len(gone)} 組：</p>\n<ul>" + "".join(
+        f"<li>{link(r)}：{esc(s['name'])}</li>" for r, s in gone) + "</ul>\n" if gone else f"<p>照各家最後查證那天（{day}）的資料，還沒有店家說哪一組已完售。</p>\n")
+    if shut:
+        out += "<p>整家都訂不到的：" + "；".join(f"{link(r)}（{esc(r['closed'])}）" for r in shut) + "。</p>\n"
+    out += ("<h2>怎麼算的</h2>\n<p>數字都是 Menu Check 用這些餐廳自己公布的菜單算的：每人約是價錢（內用加服務費）除以店家寫的人數，"
+            "四捨五入到元。每家最後查證的日期寫在各自的頁上；我們回頭重看時，店家改價、說賣完，這頁跟著改。"
+            f"這 {n} 家是我們收的，不代表全台灣的年菜。</p>\n"
+            f"<p><small>Menu Check 不是這些店家的官方網站，跟店家沒有合作關係；價錢、數量、還能不能訂，以店家為準。</small></p>\n")
+    return out + foot_links() + f"</main>{GOAT}</body></html>\n"
+
+
 def build(docs, recs, menu_slugs):
     """Write the pages; returns [(url, date)] for the sitemap, the comparison first."""
     if not recs:
@@ -301,10 +394,13 @@ def build(docs, recs, menu_slugs):
     out = Path(docs) / DIR
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(hub(recs), encoding="utf-8", newline="\n")
+    (out / ANALYSIS).mkdir(exist_ok=True)
+    (out / ANALYSIS / "index.html").write_text(analysis(recs), encoding="utf-8", newline="\n")
     for r in recs:
         (out / r["slug"]).mkdir(exist_ok=True)
         (out / r["slug"] / "index.html").write_text(shop(r, recs, r["slug"] in menu_slugs), encoding="utf-8", newline="\n")
-    return [(URL, max(r["checked"] for r in recs))] + [(f"{URL}{r['slug']}/", r["checked"]) for r in recs]
+    return ([(URL, max(r["checked"] for r in recs)), (f"{URL}{ANALYSIS}/", max(r["checked"] for r in recs))]
+            + [(f"{URL}{r['slug']}/", r["checked"]) for r in recs])
 
 
 def shop_line(rec, recs):
@@ -322,5 +418,6 @@ def home_line(recs):
 
 
 def llms(recs):
-    return "".join([f"- [{YEAR} 年菜價格比較]({URL}): {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單，幾人份、每人多少錢\n"] +
+    return "".join([f"- [{YEAR} 年菜價格比較]({URL}): {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單，幾人份、每人多少錢\n",
+                    f"- [{YEAR} 年菜價格分析]({URL}{ANALYSIS}/): {len(recs)} 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售\n"] +
                    [f"- [{r['name_zh']} {YEAR} 年菜]({URL}{r['slug']}/): 店家公布的年菜菜單（{r['checked']} 查證）\n" for r in recs]) if recs else ""
