@@ -4,14 +4,18 @@
  "city": "宜蘭",
  "address": "宜蘭縣壯圍鄉吉祥村中央路二段288之3號",
  "phone": "03-938-8616",
- "checked": "2026-12-03",
+ "checked": "2026-12-28",
  "order": "打電話訂；取餐時間打電話問",
- "note": "店家在留言回覆：除夕晚上只有外帶，初一中午開始可以內用。內用每桌另加 300 元服務費，小菜和酒水另計；生魚片、咖哩軟殼蟹可以另外加點",
+ "note": "除夕中午可以內用，只供應年菜，要先預約；除夕晚上只有外帶；初一中午開始可以內用。內用每桌另加 300 元服務費，小菜和酒水另計；生魚片、咖哩軟殼蟹、海鮮粥可以另外加點",
  "first_seen": "2026-12-03",
  "posts": [
   {
    "date": "2026-11-02",
    "url": "https://www.facebook.com/100063917291056/posts/pfbid02Zsba6WNj78AAEnu2ni9yBvEFWwt66di9f5aCqSxGkjn79BSLCimGbW9eFadjY5Zvl"
+  },
+  {
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/photo/?fbid=1624298869710674"
   }
  ],
  "sets": [
@@ -20,7 +24,7 @@
    "people": null,
    "price": 5680,
    "how": "外帶或內用",
-   "when": "除夕晚上只有外帶，初一中午起可內用",
+   "when": "除夕中午可內用（要先預約）、晚上只有外帶；初一中午起可內用",
    "status": "",
    "service": 0,
    "dishes": [
