@@ -103,6 +103,13 @@ def singles_of(rec, only=None):
     return [it for g in rec["singles"] if only is None or only == ("標價" not in g["title"]) for it in g["items"]]
 
 
+def sold_as(g):
+    """The word in front of 單點 for a group of dishes, from its title: 內用 when it says so (萬珍樓, 2026-12-28); 宅配 when
+    it says that and neither 外帶 nor 自取 (白玉樓, 2026-12-28); else 外帶."""
+    t = g["title"]
+    return "內用" if "內用" in t else "宅配" if "宅配" in t and "外帶" not in t and "自取" not in t else "外帶"
+
+
 def table(headings, rows):
     return ('<div class="wrap"><table style="min-width:0">\n<thead><tr>' + "".join(f"<th>{h}</th>" for h in headings)
             + "</tr></thead>\n<tbody>" + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
@@ -137,8 +144,10 @@ def from_price(rec):
     ask = [s["price"] for s in left if unsaid(s)]
     if ask:
         return f"整組 {min(ask):,} 元起"
-    if left and one:
-        return f"外帶單點 {min(it['price'] for it in one):,} 元起、桌菜 {min(s['price'] for s in left):,} 元起"
+    go = [(it["price"], sold_as(g) == "宅配") for g in rec["singles"] if "標價" not in g["title"] and sold_as(g) != "內用" for it in g["items"]]
+    if left and go:
+        low, ship = min(go)
+        return f"{'宅配' if ship else '外帶'}單點 {low:,} 元起、桌菜 {min(s['price'] for s in left):,} 元起"
     if left:
         s = min(left, key=lambda x: x["price"])
         return f"{'每位' if s['people'] == 'each' else '桌菜'} {s['price']:,} 元起"
@@ -153,7 +162,9 @@ def summary(rec):
         out += f"這家的 2027 年菜有 {len(rec['sets'])} 種組合：" + "；".join(
             f"{s['name']}，{people(s) if s['people'] else '店家沒寫幾人份'}，{price(s)}"
             + (f"（每人約 {span(*each(s))} 元）" if isinstance(s["people"], list) else "") for s in rec["sets"]) + "。"
-    for one, words in ((singles_of(rec, True), "單點 {} 樣，{} 元。"), (singles_of(rec, False), "菜單上標了 {} 道菜的價錢，{} 元，能不能單點要問店家。")):
+    eat = [it for g in rec["singles"] if "標價" not in g["title"] and sold_as(g) == "內用" for it in g["items"]]
+    for one, words in (([it for it in singles_of(rec, True) if not any(it is x for x in eat)], "單點 {} 樣，{} 元。"), (eat, "內用單點 {} 樣，{} 元。"),
+                       (singles_of(rec, False), "菜單上標了 {} 道菜的價錢，{} 元，能不能單點要問店家。")):
         if one:
             out += words.format(len(one), span(min(it["price"] for it in one), max(it["price"] for it in one)))
     for s in rec["sets"]:
