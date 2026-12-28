@@ -32,6 +32,10 @@ def load(root):
     assert own <= {r["slug"] for r in recs} and not {r["slug"] for r in recs} & {*AT.values(), ANALYSIS}
     for r in recs:
         r["own"] = r["slug"] in own
+        if r["own"]:
+            r["guide"] = (data / "newyear2027_guide" / f"{r['slug']}.txt").read_text(encoding="utf-8")
+            menu = data / f"{r['slug']}.json"  # its ordinary menu, when the site has that too
+            r["menu"] = json.loads(menu.read_text(encoding="utf-8")) if menu.exists() else None
     return recs
 
 
