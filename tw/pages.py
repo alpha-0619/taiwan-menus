@@ -46,14 +46,18 @@ def price_range(price_dicts):
     return (min(vals), max(vals)) if vals else None
 
 
-def nutrition(lines):
-    """('大杯', sugar, kcal) as printed; the 中杯 line when only a medium is sold."""
-    for size in ("大杯", "中杯"):
+def nutrition(lines, sizes=("大杯", "中杯")):
+    """('大杯', sugar, kcal) as printed; the 中杯 line when there is none for a large."""
+    for size in sizes:
         for i, line in enumerate(lines):
             if line.startswith(f"【{size}】") and i + 1 < len(lines):
                 m = re.search(r"糖量：\s*([\d.]+)\s*g\s*；\s*熱量：\s*([\d.]+)\s*[Kk]cal", lines[i + 1])
                 if m:
                     return size, m.group(1), m.group(2)
+        for line in lines:  # the newer drinks are printed as '大：總糖量 45.0 g - 熱量 180.0 Kcal'
+            m = re.match(rf"{size[0]}杯?：總糖量\s*([\d.]+)\s*g\s*-\s*熱量\s*([\d.]+)\s*[Kk]cal", line)
+            if m:
+                return size, m.group(1), m.group(2)
     return None
 
 
@@ -104,6 +108,13 @@ def more_links(lang, lst, slug, langs=()):
     if langs:
         out += "<p>外語版：" + " · ".join(f'<a href="{SITE_URL}/{l}/">{LANG[l]}</a>' for l in langs) + "</p>\n"
     return out
+
+
+def all_menus(n, langs):
+    """At the foot of a Chinese page: the way to every other menu, without printing all their names on every page."""
+    return (f'<p><a href="../">全部 {n} 家菜單，看兩個人各要花多少</a></p>\n'
+            + (f'<p class="meta">外語版：{" · ".join(f"""<a href="../{l}/" hreflang="{l}" lang="{l}">{LANG[l]}</a>""" for l in langs)}</p>\n'
+               if langs else ""))
 
 
 def is_shop(rec):
@@ -444,7 +455,7 @@ LANG_INDEX = {
 }
 
 
-def shop_page(rec, more="", line=""):
+def shop_page(rec, more="", line="", lead="", top="", below="", cost=""):
     """The menu typed from what the restaurant sent, with the names it prints in other languages; no photo."""
     name, day = rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
@@ -485,7 +496,7 @@ def shop_page(rec, more="", line=""):
     rng = price_range(it.get("prices") for it in items)
     span = f"，{rng[0]:,}–{rng[1]:,} 元" if rng else ""
     with_svc = f"，內用價另列含 {svc['pct']}% 服務費的金額" if has_service(rec) else ""
-    desc = f"{city}{name}最新菜單價格（{len(items)} 品項{span}）：{desc_src}{with_svc}{also}。"
+    desc = f"{city}{name}最新菜單價格（{len(items)} 品項{span}）{f'，{cost}' if cost else ''}：{desc_src}{with_svc}{also}。"
     where = f"{esc(rec['address'])}．" if rec.get("address") else ""
     # Hours and phone as the shop's own Facebook page (or, for official_site, its website) shows them, left out when
     # it shows none we trust.
@@ -508,12 +519,12 @@ def shop_page(rec, more="", line=""):
     source = (f'照<a href="{esc(rec["source_url"])}" rel="nofollow">店家官網的菜單頁</a>抄成文字，{day} 查證．'
               if is_official(rec) else "")
     return (head(f"{city}美食》{name}最新菜單價格 {day[:4]}（{title_src}）| Menu Check", desc, ld, alts=alts(rec))
-            + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 最新菜單價格</h1>\n'
+            + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 最新菜單價格</h1>\n' + lead
             + f'<p class="meta">{where}{source}{esc(rec["provided"])}．價格以店內為準</p>\n' + say_line(rec, "zh") + info + other + line
-            + f"<p>{esc(summary)}</p>\n"
+            + top + ('<h2 id="menu">整份菜單和價錢</h2>\n' if top else "") + f"<p>{esc(summary)}</p>\n"
             + '<div class="wrap"><table style="min-width:0">\n<thead><tr><th>品項'
             + (f"（店家寫的{'、'.join(langs)}文）" if langs else "") + "</th><th>價格（新台幣）</th></tr></thead>\n<tbody>"
-            + "".join(rows) + "</tbody></table></div>\n"
+            + "".join(rows) + "</tbody></table></div>\n" + below
             + f"<p><small>{foot}</small></p>\n"
             + (f"<p><small>{esc(AUTO[rec['auto']]['zh'])}</small></p>\n" if rec.get("auto") else "")
             + f"<p><small>Menu Check 不是{esc(name)}的官方網站，跟店家沒有合作關係。</small></p>\n"
@@ -597,9 +608,9 @@ def lang_index(lang, recs):
             + f"<p><small>{esc(t['foot'])}</small></p>\n" + foot_links(lang) + f"</main>{GOAT}</body></html>\n")
 
 
-def chain_page(rec, more="", line=""):
+def chain_page(rec, more="", line="", lead="", top="", below="", cost=""):
     if is_shop(rec):
-        return shop_page(rec, more, line)
+        return shop_page(rec, more, line, lead, top, below, cost)
     lists, name, day = rec["price_lists"], rec["name_zh"], rec["checked"]
     items = [it for s in rec["sections"] for it in s["items"]]
     has_nut = any(it.get("nutrition") for it in items)
@@ -631,16 +642,16 @@ def chain_page(rec, more="", line=""):
     rng = price_range(it["prices_by_list"].get(l) for it in items for l in lists)
     summary = f"官網列出 {len(items)} 個品項" + (f"，價錢從 {rng[0]:,} 元到 {rng[1]:,} 元" if rng else "") + "。"
     desc = (f"{name}全品項價格：{'、'.join(lists)}分開列" if len(lists) > 1 else f"{name}全品項價格（{len(items)} 品項）") \
-        + ("，附官網標示的熱量與糖量" if has_nut else "") + f"。照官網菜單頁原文整理，{day} 查證。"
+        + ("，附官網標示的熱量與糖量" if has_nut else "") + (f"，{cost}" if cost else "") + f"。照官網菜單頁原文整理，{day} 查證。"
     return (head(f"{name}菜單價格 {day[:4]}（官網原文，{day} 查證）| Menu Check", desc, ld)
-            + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 菜單價格</h1>\n'
+            + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{esc(name)} 菜單價格</h1>\n' + lead
             + f'<p class="meta">照<a href="{esc(rec["source_url"])}" rel="nofollow">官網菜單頁</a>原文整理．{day} 查證{changed}．價格以門市為準</p>\n'
-            + f"<p>{esc(summary)}</p>\n"
+            + top + ('<h2 id="menu">整份菜單和價錢</h2>\n' if top else "") + f"<p>{esc(summary)}</p>\n"
             + (f"<p>{esc(name)}有{len(lists)}種價目，看你在哪裡買：</p>\n<ul>{areas}</ul>\n" if len(lists) > 1 else "")
             + '<div class="wrap"><table>\n<thead><tr><th>品項</th>'
             + "".join(f"<th>{esc(l)}</th>" for l in lists)
             + ("<th>熱量／糖量（官網標示，大杯）</th>" if has_nut else "") + ("<th>官網標示</th>" if has_note else "")
-            + "</tr></thead>\n<tbody>" + "".join(rows) + "</tbody></table></div>\n"
+            + "</tr></thead>\n<tbody>" + "".join(rows) + "</tbody></table></div>\n" + below
             + f"<h2>官網上的其他說明</h2><ul>{notes}</ul>\n<p><small>{esc(rec.get('notes_zh', ''))}</small></p>\n"
             + "<p><small>本頁每天自動對官網重查一次；只轉成文字，不放店家照片。發現價格跟門市不同，歡迎告訴我們。</small></p>\n"
             + f"<p><small>Menu Check 不是{esc(name)}的官方網站，跟品牌沒有合作關係。</small></p>\n"
@@ -648,17 +659,20 @@ def chain_page(rec, more="", line=""):
 
 
 def build(root):
-    from tw import buffet, newyear  # they use this module's head, foot and styles
+    from tw import buffet, guide, newyear  # they use this module's head, foot and styles
     root = Path(root)
     docs = root / "docs"
     ny, bf = newyear.load(root), buffet.load(root)
     recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((root / "data").glob("*.json"))]
+    guides, same = guide.load(root, recs)
     by_lang = {l: [r for r in recs if l in page_langs(r)] for l in LANG}
     zh_list, with_list = [(r["slug"], r["name_zh"]) for r in recs], [l for l in LANG if by_lang[l]]
     for rec in recs:
         out = docs / rec["slug"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(chain_page(rec, more_links("zh", zh_list, rec["slug"], with_list), newyear.shop_line(rec, ny)), encoding="utf-8", newline="\n")
+        g = guides.get(rec["slug"])
+        out.write_text(chain_page(rec, all_menus(len(recs), with_list), newyear.shop_line(rec, ny), guide.lead(rec, g), guide.top(rec, g),
+                                  guide.below(rec, guides, same, recs), guide.short(rec, g)), encoding="utf-8", newline="\n")
     for lang, lrecs in by_lang.items():
         l_list = [(r["slug"], r[f"name_{lang}"]) for r in lrecs]
         for rec in lrecs:
@@ -671,23 +685,23 @@ def build(root):
     lang_links = (f'<p class="meta">外文菜單：{lang_links}</p>\n'
                   "<p>有些店另外有英文、日文或韓文頁：菜名照店家自己寫的，店家沒寫的由我們翻，頁上會寫清楚。外國旅客在外文頁上按價錢點菜，"
                   "畫面會變成大字的中文點餐單和總價，可以直接拿給店員看。</p>\n") if lang_links else ""
-    items = "".join(f'<li><a href="{esc(r["slug"])}/">{esc(r["name_zh"])} 菜單價格</a> '
-                    f'<small>（{sum(len(s["items"]) for s in r["sections"])} 品項，'
-                    + (esc(shop_dated(r)) if is_shop(r) else f'{esc(r["checked"])} 查證') + "）</small></li>"
-                    for r in recs)
+    items = guide.home(recs, guides, lambda r: f'{sum(len(s["items"]) for s in r["sections"])} 品項，'
+                       + (esc(shop_dated(r)) if is_shop(r) else f'官網，{esc(r["checked"])} 查證'))
     shops = any(is_shop(r) for r in recs)  # the wording only changes once a page from a restaurant's own menu exists
     own = "店家傳來或自己公布的菜單" if any(is_posted(r) for r in recs) else "店家自己傳來的菜單"
     crumb = f'<p class="meta"><a href="{HOME}">Menu Check</a> › 台灣</p>\n'
     top = (head("台灣餐廳與連鎖店菜單價格（官網原文、店家提供）| Menu Check",
-                f"台灣餐廳與連鎖店的菜單價格：連鎖店照官網原文每天自動重查，其他店用{own}抄成文字，每頁寫出處和日期。")
-           + crumb + "<h1>台灣餐廳與連鎖店菜單價格</h1>\n<p class=\"meta\">連鎖店照官網原文整理、每天自動重查；"
+                f"台灣 {len(recs)} 家餐廳與連鎖店的菜單價格，兩個人去吃要花多少先算好，服務費也加進去。連鎖店照官網原文每天自動重查，"
+                f"其他店用{own}抄成文字，每頁寫出處和日期。")
+           + crumb + "<h1>台灣餐廳與連鎖店菜單價格</h1>\n<p>每家店兩個人去吃要花多少，我們照店家自己的菜單配好、算好，服務費也加進去。"
+           "點進去是整份菜單，還有點之前要知道的事、同一道菜別家賣多少。</p>\n<p class=\"meta\">連鎖店照官網原文整理、每天自動重查；"
            + f"其他店用{own}抄成文字。每一頁都寫出處和日期。</p>\n") if shops else (
         head("台灣連鎖店菜單價格（官網原文，每天查證）| Menu Check",
              "台灣連鎖飲料店與餐廳的官方菜單價格，照官網原文整理、分地區價目、每天自動重查。")
         + crumb + "<h1>台灣連鎖店菜單價格</h1>\n<p class=\"meta\">每一頁都照該品牌官網原文整理，寫出處和查證日期，每天自動重查。</p>\n")
     who = "店家" if shops else "品牌"
     (docs / "index.html").write_text(
-        top + lang_links + newyear.home_line(ny) + buffet.home_line(bf) + f"<ul>{items}</ul>\n<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
+        top + lang_links + newyear.home_line(ny) + buffet.home_line(bf) + f"{items}<p><small>Menu Check 不是這些{who}的官方網站，跟{who}沒有合作關係。</small></p>\n"
         + foot_links() + f"</main>{GOAT}</body></html>\n", encoding="utf-8", newline="\n")
     urls = [(f"{SITE_URL}/", max(r["checked"] for r in recs))] + [(f"{SITE_URL}/{r['slug']}/", r["checked"]) for r in recs]
     for lang, lrecs in by_lang.items():

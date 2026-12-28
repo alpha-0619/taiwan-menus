@@ -1,0 +1,187 @@
+# The same dish at different restaurants. slug | dish, dish:size or section»dish:size | words shown beside the price | pieces
+@kind 牛肉麵
+yong-kang-beef-noodles | 紅燒牛肉麵:小 | 紅燒，小碗
+cai-jia-beef-noodles | 紅燒牛肉麵 | 紅燒
+jin-din-rou-taipei | 紅燒牛肉麵 | 紅燒
+huang-long-zhuang | 川味牛肉麵 | 川味
+gang-yuan-beef-noodles-zhonghua | 牛肉湯麵
+wumamii-beef-noodles | 牛肉麵單點（原味半筋半肉） | 半筋半肉
+@kind 花蓮的小籠包
+gong-zheng-bao-zi | 小籠包（每個） | | 1
+zhou-jia-steamed-dumplings | 小籠包:10個 | | 10
+@kind 小籠包、小籠湯包
+jin-din-rou-taipei | 小籠包:10個 | | 10
+wan-zhen-lou-taipei | 小籠湯包（每籠8個） | | 8
+huang-long-zhuang | 小籠湯包 | 一籠，沒寫幾個
+@kind 蒸餃
+gong-zheng-bao-zi | 蒸餃（每籠10個） | | 10
+zhou-jia-steamed-dumplings | 鮮肉蒸餃 | 鮮肉 | 10
+jin-din-rou-taipei | 菜肉蒸餃:10個 | 菜肉 | 10
+@kind 蝦仁蒸餃
+zhou-jia-steamed-dumplings | 蝦仁蒸餃 | | 10
+jin-din-rou-taipei | 蝦仁蒸餃:10個 | | 10
+@kind 滷肉飯
+jiabon-taiwanese-table | 滷肉飯
+mr-goose-hualien | 滷肉飯:小 | 小碗
+zhou-jia-steamed-dumplings | 魯肉飯:小 | 小碗
+hao-ji-dan-zai-noodles | 肉燥飯 | 肉燥飯
+liang-xi-hao | 滷肉飯
+yi-jia-zi | 滷肉飯
+@kind 刈包
+yi-jia-zi | 刈包
+yuan-fang-gua-bao | 刈包（五花肉／全瘦肉）
+@kind 酸辣湯
+gong-zheng-bao-zi | 酸辣湯
+zhou-jia-steamed-dumplings | 酸辣湯:小 | 小碗
+jin-din-rou-taipei | 酸辣湯:小 | 小碗
+huang-long-zhuang | 酸辣湯:小 | 小碗
+xiao-e-mei | 酸辣湯:小 | 小份
+wan-zhen-lou-taipei | 湯/鍋類»酸辣湯 | 沒寫幾人份
+@kind 蝦仁炒飯
+huang-long-zhuang | 蝦仁蛋炒飯
+jiabon-taiwanese-table | 蝦仁炒飯
+jin-din-rou-taipei | 蝦仁蛋炒飯
+@kind 肉絲炒飯
+huang-long-zhuang | 肉絲蛋炒飯
+jin-din-rou-taipei | 肉絲蛋炒飯
+jiabon-taiwanese-table | 肉絲炒飯
+@kind 餛飩麵
+huang-long-zhuang | 菜肉餛飩麵 | 菜肉
+jin-din-rou-taipei | 菜肉餛飩麵 | 菜肉
+@kind 蝦仁燒賣
+jin-din-rou-taipei | 蝦仁燒賣:10個 | 10 個
+huang-long-zhuang | 蝦仁燒賣 | 一籠，沒寫幾個
+@kind 蔥爆牛肉
+a-cun-beef-soup-baoan | 蔥爆牛肉:小 | 小盤
+jiabon-taiwanese-table | 蔥爆牛肉:小 | 小份
+jin-din-rou-taipei | 蔥爆牛肉
+xiao-e-mei | 蔥爆牛肉絲 | 牛肉絲
+wan-zhen-lou-taipei | 蔥爆牛肉
+@kind 炒羊肉
+hao-ji-dan-zai-noodles | 沙茶炒羊肉 | 沙茶
+mr-goose-hualien | 炒羊肉:小 | 小份
+shao-shao-ke | 爆炒羊柳 | 羊柳
+@kind 三杯雞
+jiabon-taiwanese-table | 三杯雞:小 | 小份
+hao-ji-dan-zai-noodles | 三杯雞
+xiao-e-mei | 三杯土雞 | 土雞
+@kind 宮保雞丁
+jin-din-rou-taipei | 宮保雞丁
+xiao-e-mei | 宮保雞丁
+wan-zhen-lou-taipei | 宮保雞丁
+@kind 紹興醉雞
+hao-ji-dan-zai-noodles | 紹興醉雞
+jin-din-rou-taipei | 紹興醉雞:小 | 小份
+xiao-e-mei | 紹興醉雞
+@kind 麻婆豆腐
+xiao-e-mei | 麻婆豆腐
+jin-din-rou-taipei | 麻婆豆腐
+wan-zhen-lou-taipei | 豆腐類»麻婆豆腐
+@kind 五更腸旺
+wan-zhen-lou-taipei | 五更腸旺
+xiao-e-mei | 五更腸旺
+@kind 客家小炒
+hao-ji-dan-zai-noodles | 客家小炒
+xiao-e-mei | 客家小炒
+wan-zhen-lou-taipei | 客家小炒
+@kind 鳳梨蝦球
+jiabon-taiwanese-table | 鳳梨蝦球:小 | 小份
+hao-ji-dan-zai-noodles | 水果蝦球（鳳梨）
+jin-din-rou-taipei | 鳳梨蝦球
+xiao-e-mei | 鳳梨蝦仁 | 蝦仁
+wan-zhen-lou-taipei | 鳳梨蝦球
+xin-xin-restaurant-tainan | 鳳梨蝦球
+@kind 麻油腰花
+hao-ji-dan-zai-noodles | 麻油炒腰花
+mr-goose-hualien | 麻油腰花:小 | 小份
+jiabon-taiwanese-table | 麻油腰花:小 | 小份
+xiao-e-mei | 麻油腰花
+@kind 蒜泥白肉
+xiao-e-mei | 蒜泥白肉
+wan-zhen-lou-taipei | 蒜泥白肉
+@kind 菜脯蛋
+jiabon-taiwanese-table | 炒菜脯蛋:小 | 小份
+hao-ji-dan-zai-noodles | 菜脯煎蛋
+jin-din-rou-taipei | 菜脯蛋
+wan-zhen-lou-taipei | 蛋類»菜脯蛋
+@kind 炒高麗菜
+mr-goose-hualien | 炒高麗菜:小 | 小份
+jin-din-rou-taipei | 炒高麗菜
+xiao-e-mei | 炒高麗菜
+xin-xin-restaurant-tainan | 高麗菜
+amei-restaurant-tainan | 高麗菜
+@kind 烏魚子
+hao-ji-dan-zai-noodles | 烤烏魚子
+jiabon-taiwanese-table | 烏魚子:小 | 小份
+jin-din-rou-taipei | 烏魚子
+xin-xin-restaurant-tainan | 炭烤烏魚子
+amei-restaurant-tainan | 烏魚子:小 | 小份
+@kind 魷魚螺肉蒜
+hao-ji-dan-zai-noodles | 古早味魷魚螺肉蒜:大 | 大份
+xin-xin-restaurant-tainan | 魷魚螺肉蒜
+amei-restaurant-tainan | 魷魚螺肉蒜 | 要先預約
+@kind 紅蟳米糕
+hao-ji-dan-zai-noodles | 阿美牌紅蟳米糕
+xin-xin-restaurant-tainan | 紅蟳米糕:起 | 起，要先訂
+amei-restaurant-tainan | 紅蟳米糕
+@kind 鱔魚意麵
+amei-restaurant-tainan | 鱔魚意麵:小 | 小份
+xin-xin-restaurant-tainan | 炒鱔魚意麵:起 | 起
+@kind 砂鍋鴨
+xin-xin-restaurant-tainan | 砂鍋鴨 | 要先訂
+amei-restaurant-tainan | 砂鍋鴨
+@kind 酸菜白肉鍋
+xiao-e-mei | 酸菜白肉鍋 | 沒寫幾人份
+wan-zhen-lou-taipei | 招牌菜»酸菜白肉鍋 | 小盤，沒寫幾人份
+@kind 豬腳
+gang-yuan-beef-noodles-zhonghua | 豬腳 | 一份
+a-ming-pork-heart | 蒜味豬腳 | 蒜味
+jiabon-taiwanese-table | 滷豬腳（3 塊） | 3 塊
+man-mei-pork-knuckle | 豬腳:小 | 小份
+amei-restaurant-tainan | 紅燒豬腳:小 | 紅燒，小份，可能要先訂
+@kind 燙青菜
+liang-xi-hao | 燙青菜
+gang-yuan-beef-noodles-zhonghua | 燙青菜
+mr-goose-hualien | 燙A菜:小 | 小份
+hao-ji-dan-zai-noodles | A菜 | A 菜，沒寫燙或炒
+@kind 皮蛋豆腐
+gang-yuan-beef-noodles-zhonghua | 皮蛋豆腐
+mr-goose-hualien | 皮蛋豆腐
+jin-din-rou-taipei | 皮蛋豆腐
+@kind 炸醬麵
+cai-jia-beef-noodles | 炸醬麵
+yong-kang-beef-noodles | 炸醬麵:小 | 小碗
+jin-din-rou-taipei | 酢醬麵
+wan-zhen-lou-taipei | 炸醬麵
+@kind 燒麻糬
+shuang-lian-sweet-rice-ball | 302 燒麻糬（甜）1粒 | 一粒
+chun-mei-ice | 春美燒麻糬（一大顆） | 一大顆
+@kind 四種料的刨冰
+chun-mei-ice | 黑糖刨冰（選 4 種配料） | 選 4 種料
+shuang-lian-sweet-rice-ball | 自選刨冰：任選四樣 | 選 4 種料
+@kind 四種料的甜湯
+chun-mei-ice | 四菓甜湯（選 4 種配料） | 選 4 種料
+shuang-lian-sweet-rice-ball | 404 紅豆、花生、蓮子、芋圓 | 紅豆、花生、蓮子、芋圓
+@kind 豆漿
+zhou-jia-steamed-dumplings | 香濃豆漿／無糖豆漿
+gong-zheng-bao-zi | 豆漿
+chun-mei-ice | 豆漿（有糖／無糖，杯裝） | 杯裝
+@kind 紅茶
+zhou-jia-steamed-dumplings | 古早味紅茶
+gong-zheng-bao-zi | 紅茶
+kebuke | 熟成紅茶:大 | 大杯，北部價
+louisa | 錫蘭紅茶(冰) | L 杯
+@kind 奶茶
+kebuke | 熟成奶茶:中 | 中杯，北部價
+louisa | 精選英式奶茶(冰):M | M 杯
+@kind 鮮奶茶
+gong-zheng-bao-zi | 鮮奶茶
+kebuke | 熟成歐蕾:大 | 大杯，北部價
+louisa | 伯爵鮮奶茶:L | L 杯
+@kind 糖醋排骨
+hao-ji-dan-zai-noodles | 糖醋排骨
+jiabon-taiwanese-table | 糖醋排骨:小 | 小份
+amei-restaurant-tainan | 糖醋排骨:小 | 小份
+@kind 京都排骨
+xiao-e-mei | 京都排骨
+wan-zhen-lou-taipei | 京都排骨
