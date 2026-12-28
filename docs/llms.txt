@@ -63,27 +63,33 @@
 - [Liang Xi Hao(兩喜號)](https://alpha-0619.github.io/taiwan-menus/ko/liang-xi-hao/): 兩喜號，店家自己的한국어菜單（2026-10-25）
 - [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ko/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的한국어菜單（2026-12-28）
 - [Yong Kang Beef Noodles(永康牛肉麵館)](https://alpha-0619.github.io/taiwan-menus/ko/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的한국어菜單（2026-10-23）
-- [2027 年菜價格比較](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/): 114 家餐廳自己公布的 2027 年菜菜單，幾人份、每人多少錢
-- [2027 年菜價格分析](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/price-analysis/): 114 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售
+- [2027 年菜價格比較](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/): 139 家餐廳自己公布的 2027 年菜菜單，幾人份、每人多少錢
+- [2027 年菜價格分析](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/price-analysis/): 139 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售
 - [鹿港阿福師辦桌外燴 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/a-fu-shi-lukang/): 店家公布的年菜菜單（2026-12-28 查證）
 - [阿美飯店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/amei-restaurant-tainan/): 店家公布的年菜菜單（2026-12-23 查證）
 - [安哥台菜海產 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/an-ge-tainan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [八德素食 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ba-de-su-shi/): 店家公布的年菜菜單（2026-12-23 查證）
+- [八甲休閒魚場 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ba-jia-yuanshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [花蓮白米甕缸雞 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bai-mi-weng-xincheng/): 店家公布的年菜菜單（2026-12-28 查證）
 - [白玉樓（高雄夢時代） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bai-yu-lou-kaohsiung/): 店家公布的年菜菜單（2026-12-16 查證）
 - [白玉樓（台北統一時代） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bai-yu-lou-taipei/): 店家公布的年菜菜單（2026-12-16 查證）
 - [爆炸雞台灣料理餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bao-zha-ji-huatan/): 店家公布的年菜菜單（2026-12-28 查證）
+- [碧海樓 海鮮景觀餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bi-hai-lou-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [菜挫婚宴美食館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cai-cuo-caotun/): 店家公布的年菜菜單（2026-12-28 查證）
 - [藏鱘味 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cang-xun-wei-daya/): 店家公布的年菜菜單（2026-12-28 查證）
 - [艸木川蔬食 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cao-mu-chuan-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [炒不停 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chao-bu-ting-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [宸軒園 粵菜海鮮 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chen-xuan-yuan-xindian/): 店家公布的年菜菜單（2026-12-28 查證）
 - [初鈊（原小椿） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chu-qin-tainan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [川將蝦（泰國活蝦主題餐廳） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chuan-jiang-xia-guishan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [春金活海產 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chun-jin-shimen/): 店家公布的年菜菜單（2026-12-28 查證）
 - [春蕊會館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/chun-rui-toucheng/): 店家公布的年菜菜單（2026-12-28 查證）
 - [村料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cun-cuisine-tainan/): 店家公布的年菜菜單（2026-12-23 查證）
+- [大廚上菜 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-chu-shang-cai-xindian/): 店家公布的年菜菜單（2026-12-28 查證）
 - [大發生猛海鮮 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-fa-seafood-beitou/): 店家公布的年菜菜單（2026-12-28 查證）
 - [大同橋甕仔雞 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-tong-qiao-chicken/): 店家公布的年菜菜單（2026-12-23 查證）
 - [大隱休閒餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-yin-sanxing/): 店家公布的年菜菜單（2026-12-28 查證）
+- [大中華國際美食館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-zhong-hua-hemei/): 店家公布的年菜菜單（2026-12-28 查證）
 - [帝一嶺活海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/di-yi-ling-seafood/): 店家公布的年菜菜單（2026-12-23 查證）
 - [東山棧 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/dong-shan-zhen/): 店家公布的年菜菜單（2026-12-23 查證）
 - [豐川菜館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/feng-chuan-hualien/): 店家公布的年菜菜單（2026-12-28 查證）
@@ -91,6 +97,7 @@
 - [金湖飯店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/golden-lake-kinmen/): 店家公布的年菜菜單（2026-12-28 查證）
 - [古都活海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/gu-du-tucheng/): 店家公布的年菜菜單（2026-12-28 查證）
 - [冠良海產餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guan-liang-alian/): 店家公布的年菜菜單（2026-12-28 查證）
+- [觀音山土雞園 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guan-yin-shan-wugu/): 店家公布的年菜菜單（2026-12-28 查證）
 - [廣德海鮮餐廳（桃園大興店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guang-de-seafood-taoyuan/): 店家公布的年菜菜單（2026-12-23 查證）
 - [郭鵝肉海產（30 年創始店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guo-e-rou-xinwu/): 店家公布的年菜菜單（2026-12-28 查證）
 - [海霸王 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hai-ba-wang/): 店家公布的年菜菜單（2026-12-23 查證）
@@ -99,6 +106,8 @@
 - [海饕四季主流宴 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hai-tao-toucheng/): 店家公布的年菜菜單（2026-12-23 查證）
 - [海之鄉海產餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hai-zhi-xiang-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [好記擔仔麵 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hao-ji-dan-zai-noodles/): 店家公布的年菜菜單（2026-12-23 查證）
+- [好運來洲際宴展中心 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hao-yun-lai-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [紅居館 台菜 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hong-ju-guan-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
 - [鴻益餐廳（內門） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hong-yi-neimen/): 店家公布的年菜菜單（2026-12-23 查證）
 - [新悦花園酒店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hsin-hotel-chiayi/): 店家公布的年菜菜單（2026-12-28 查證）
 - [花田素食 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hua-tian-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
@@ -106,6 +115,7 @@
 - [吉恩素食（熱年菜） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ji-en-kaohsiung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [極品鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ji-pin-xian-qidu/): 店家公布的年菜菜單（2026-12-28 查證）
 - [薺元小館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ji-yuan-xiao-guan/): 店家公布的年菜菜單（2026-12-15 查證）
+- [轉角。家常園 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jia-chang-yuan-pingzhen/): 店家公布的年菜菜單（2026-12-28 查證）
 - [喫飯食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jiabon-taiwanese-table/): 店家公布的年菜菜單（2026-12-23 查證）
 - [八番・晉來居酒舖 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jin-lai-nantou/): 店家公布的年菜菜單（2026-12-28 查證）
 - [金蓬萊遵古台菜 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jin-peng-lai/): 店家公布的年菜菜單（2026-12-23 查證）
@@ -113,6 +123,7 @@
 - [九三川菜館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jiu-san-xizhi/): 店家公布的年菜菜單（2026-12-28 查證）
 - [酒足也飯飽 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jiu-zu-fan-bao-xitun/): 店家公布的年菜菜單（2026-12-28 查證）
 - [新店開喜閣再來海鮮餐廳（閣再來） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/kai-xi-ge-xindian/): 店家公布的年菜菜單（2026-12-28 查證）
+- [客倌食館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ke-guan-xizhi/): 店家公布的年菜菜單（2026-12-28 查證）
 - [基隆港海產樓 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/keelunggang-seafood/): 店家公布的年菜菜單（2026-12-18 查證）
 - [來得福 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lai-de-fu/): 店家公布的年菜菜單（2026-12-23 查證）
 - [藍象廷泰鍋（新竹巨城店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lan-xiang-ting/): 店家公布的年菜菜單（2026-12-28 查證）
@@ -124,10 +135,14 @@
 - [上海陸家嘴 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lu-jia-zui-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [呂桑食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lu-sang-shi-tang/): 店家公布的年菜菜單（2026-12-28 查證）
 - [滿客鱻熱炒食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/man-ke-xian-shilin/): 店家公布的年菜菜單（2026-12-28 查證）
+- [美兆廚房 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/mei-zhao-hualien/): 店家公布的年菜菜單（2026-12-28 查證）
 - [南海漁村餐廳（萬華店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/nan-hai-yu-cun-wanhua/): 店家公布的年菜菜單（2026-12-28 查證）
+- [儂來台菜宴 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/nong-lai-zhongshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [胖奇活海鮮 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/pang-qi-dongshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [胖子小吃安東總店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/pang-zi-andong/): 店家公布的年菜菜單（2026-12-28 查證）
 - [彭園 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/peng-yuan/): 店家公布的年菜菜單（2026-12-17 查證）
+- [柒77 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/qi-77-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [沁園春 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/qin-yuan-chun-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [慶祥樓 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/qing-xiang-lou-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
 - [全家福海鮮餐廳（新店店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/quan-jia-fu-xindian/): 店家公布的年菜菜單（2026-12-21 查證）
 - [榮榮園浙寧餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/rong-rong-yuan/): 店家公布的年菜菜單（2026-12-20 查證）
@@ -140,6 +155,7 @@
 - [十里香私房料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shi-li-xiang-taoyuan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [石園古早味餐館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shi-yuan-jiaoxi/): 店家公布的年菜菜單（2026-12-28 查證）
 - [蔬壽司 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shu-shou-si-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [水蛙師私廚料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shui-wa-shi-linkou/): 店家公布的年菜菜單（2026-12-28 查證）
 - [四海一家餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/si-hai-yi-jia/): 店家公布的年菜菜單（2026-12-28 查證）
 - [太發生猛海鮮（太發海鮮） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/tai-fa-seafood-zhonghe/): 店家公布的年菜菜單（2026-12-28 查證）
 - [泰之雲泰式料理（瑞光店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/tai-zhi-yun-neihu/): 店家公布的年菜菜單（2026-12-28 查證）
@@ -150,6 +166,8 @@
 - [基隆外木山烤鴨 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/wai-mu-shan-duck/): 店家公布的年菜菜單（2026-12-28 查證）
 - [萬珍樓 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/wan-zhen-lou-taipei/): 店家公布的年菜菜單（2026-12-21 查證）
 - [吳師傅活海鮮料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/wu-shi-fu-seafood-xinzhuang/): 店家公布的年菜菜單（2026-12-23 查證）
+- [五葉松庭園餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/wu-ye-song-shulin/): 店家公布的年菜菜單（2026-12-28 查證）
+- [喜臨門時尚會館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/xi-lin-men-sanxia/): 店家公布的年菜菜單（2026-12-28 查證）
 - [淡水鮮味快炒店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/xian-wei-tamsui/): 店家公布的年菜菜單（2026-12-28 查證）
 - [鄉村之家（中和） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/xiang-cun-zhi-jia-zhonghe/): 店家公布的年菜菜單（2026-12-28 查證）
 - [小峨嵋川菜館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/xiao-e-mei/): 店家公布的年菜菜單（2026-12-21 查證）
@@ -166,18 +184,25 @@
 - [野店（鄉野小吃） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ye-dian-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [內門宜辦桌王筵席團 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yi-ban-zhuo-wang-neimen/): 店家公布的年菜菜單（2026-12-28 查證）
 - [義料之中Pasta（林廚師外燴年菜） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yi-liao-zhi-zhong-hsinchu/): 店家公布的年菜菜單（2026-12-28 查證）
+- [一品鮮水產 萬里蟹漁夫料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yi-pin-xian-wanli/): 店家公布的年菜菜單（2026-12-28 查證）
 - [懿文餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yi-wen-taichung/): 店家公布的年菜菜單（2026-12-23 查證）
 - [漁夫先生海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yu-fu-jinshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [御品鮮餐廳（王子飯店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yu-pin-xian-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [漁品軒海鮮木桶魚餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yu-pin-xuan-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [漁香園港式餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yu-xiang-yuan-yuanli/): 店家公布的年菜菜單（2026-12-28 查證）
 - [魚之莊生猛海鮮 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yu-zhi-zhuang-tucheng/): 店家公布的年菜菜單（2026-12-28 查證）
 - [願景軒餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yuan-jing-xuan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [元味素食坊 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yuan-wei-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
 - [悅品中餐廳（Hotel dùa 林森館） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yue-pin-kaohsiung/): 店家公布的年菜菜單（2026-12-14 查證）
+- [勻鰭日式料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/yun-qi-tucheng/): 店家公布的年菜菜單（2026-12-28 查證）
 - [台中讚鬥雞海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zan-dou-ji-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [灶咔手作料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zao-ka-hualien/): 店家公布的年菜菜單（2026-12-28 查證）
 - [灶咖食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zao-ka-nangang/): 店家公布的年菜菜單（2026-12-28 查證）
+- [展苑素菜餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhan-yuan-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
+- [真福記 脆皮烤鴨餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhen-fu-ji-songshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [珍品小館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhen-pin-taipei/): 店家公布的年菜菜單（2026-12-28 查證）
 - [真鮮活海產手作料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhen-xian-huo-keelung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [朱記食府 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhu-ji-taitung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [壯圍海之味現撈海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/zhuang-wei-hai-zhi-wei/): 店家公布的年菜菜單（2026-12-28 查證）
 - [吃到飽價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/): 5 家店家自己公布的吃到飽價錢，含實付金額
 - [海城牛排火鍋 吃到飽價格](https://alpha-0619.github.io/taiwan-menus/chi-dao-bao/hai-cheng-steak-hotpot/): 店家公布的吃到飽價錢（2026-12-19 查證）
