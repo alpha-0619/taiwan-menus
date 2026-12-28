@@ -63,18 +63,22 @@
 - [Liang Xi Hao(兩喜號)](https://alpha-0619.github.io/taiwan-menus/ko/liang-xi-hao/): 兩喜號，店家自己的한국어菜單（2026-10-25）
 - [門前隱味 WUMAMII](https://alpha-0619.github.io/taiwan-menus/ko/wumamii-beef-noodles/): 門前隱味牛肉麵，店家自己的한국어菜單（2026-12-28）
 - [Yong Kang Beef Noodles(永康牛肉麵館)](https://alpha-0619.github.io/taiwan-menus/ko/yong-kang-beef-noodles/): 永康牛肉麵館，店家自己的한국어菜單（2026-10-23）
-- [2027 年菜價格比較](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/): 51 家餐廳自己公布的 2027 年菜菜單，幾人份、每人多少錢
-- [2027 年菜價格分析](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/price-analysis/): 51 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售
+- [2027 年菜價格比較](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/): 61 家餐廳自己公布的 2027 年菜菜單，幾人份、每人多少錢
+- [2027 年菜價格分析](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/price-analysis/): 61 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售
 - [阿美飯店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/amei-restaurant-tainan/): 店家公布的年菜菜單（2026-12-23 查證）
 - [安哥台菜海產 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/an-ge-tainan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [八德素食 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/ba-de-su-shi/): 店家公布的年菜菜單（2026-12-23 查證）
 - [白玉樓（高雄夢時代） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bai-yu-lou-kaohsiung/): 店家公布的年菜菜單（2026-12-16 查證）
 - [白玉樓（台北統一時代） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bai-yu-lou-taipei/): 店家公布的年菜菜單（2026-12-16 查證）
+- [爆炸雞台灣料理餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/bao-zha-ji-huatan/): 店家公布的年菜菜單（2026-12-28 查證）
+- [藏鱘味 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cang-xun-wei-daya/): 店家公布的年菜菜單（2026-12-28 查證）
 - [村料理 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/cun-cuisine-tainan/): 店家公布的年菜菜單（2026-12-23 查證）
 - [大發生猛海鮮 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-fa-seafood-beitou/): 店家公布的年菜菜單（2026-12-28 查證）
 - [大同橋甕仔雞 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/da-tong-qiao-chicken/): 店家公布的年菜菜單（2026-12-23 查證）
 - [帝一嶺活海鮮餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/di-yi-ling-seafood/): 店家公布的年菜菜單（2026-12-23 查證）
 - [東山棧 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/dong-shan-zhen/): 店家公布的年菜菜單（2026-12-23 查證）
+- [富鄉古早味美食館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/fu-xiang-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
+- [冠良海產餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guan-liang-alian/): 店家公布的年菜菜單（2026-12-28 查證）
 - [廣德海鮮餐廳（桃園大興店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/guang-de-seafood-taoyuan/): 店家公布的年菜菜單（2026-12-23 查證）
 - [海霸王 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hai-ba-wang/): 店家公布的年菜菜單（2026-12-23 查證）
 - [海釣族真味園 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/hai-diao-zu-banqiao/): 店家公布的年菜菜單（2026-12-28 查證）
@@ -87,20 +91,26 @@
 - [喫飯食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jiabon-taiwanese-table/): 店家公布的年菜菜單（2026-12-23 查證）
 - [金蓬萊遵古台菜 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jin-peng-lai/): 店家公布的年菜菜單（2026-12-23 查證）
 - [錦霞樓（南紡店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jin-xia-lou-tainan/): 店家公布的年菜菜單（2026-12-23 查證）
+- [酒足也飯飽 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/jiu-zu-fan-bao-xitun/): 店家公布的年菜菜單（2026-12-28 查證）
 - [新店開喜閣再來海鮮餐廳（閣再來） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/kai-xi-ge-xindian/): 店家公布的年菜菜單（2026-12-28 查證）
 - [基隆港海產樓 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/keelunggang-seafood/): 店家公布的年菜菜單（2026-12-18 查證）
 - [來得福 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lai-de-fu/): 店家公布的年菜菜單（2026-12-23 查證）
+- [老夫子小館（岡山） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lao-fu-zi-gangshan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [老新台菜 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lao-xin-tai-cai/): 店家公布的年菜菜單（2026-12-23 查證）
+- [老正興菜館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lao-zheng-xing-kaohsiung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [上海陸家嘴 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lu-jia-zui-taichung/): 店家公布的年菜菜單（2026-12-28 查證）
 - [呂桑食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/lu-sang-shi-tang/): 店家公布的年菜菜單（2026-12-28 查證）
+- [滿客鱻熱炒食堂 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/man-ke-xian-shilin/): 店家公布的年菜菜單（2026-12-28 查證）
 - [胖子小吃安東總店 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/pang-zi-andong/): 店家公布的年菜菜單（2026-12-28 查證）
 - [彭園 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/peng-yuan/): 店家公布的年菜菜單（2026-12-17 查證）
 - [全家福海鮮餐廳（新店店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/quan-jia-fu-xindian/): 店家公布的年菜菜單（2026-12-21 查證）
 - [榮榮園浙寧餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/rong-rong-yuan/): 店家公布的年菜菜單（2026-12-20 查證）
 - [五股三和大盤熱炒 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/san-he-wugu/): 店家公布的年菜菜單（2026-12-23 查證）
+- [山水緣庭園景觀餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shan-shui-yuan-longtan/): 店家公布的年菜菜單（2026-12-28 查證）
 - [上海鄉村 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shang-hai-xiang-cun/): 店家公布的年菜菜單（2026-12-14 查證）
 - [上介青海鮮餐廳（新泰店） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/shang-jie-qing-xintai/): 店家公布的年菜菜單（2026-12-28 查證）
 - [四海一家餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/si-hai-yi-jia/): 店家公布的年菜菜單（2026-12-28 查證）
+- [太發生猛海鮮（太發海鮮） 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/tai-fa-seafood-zhonghe/): 店家公布的年菜菜單（2026-12-28 查證）
 - [台南海鮮會館 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/tainan-seafood-lounge/): 店家公布的年菜菜單（2026-12-28 查證）
 - [桃花源餐廳 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/tao-hua-yuan-yunlin/): 店家公布的年菜菜單（2026-12-20 查證）
 - [萬珍樓 2027 年菜](https://alpha-0619.github.io/taiwan-menus/nian-cai-2027/wan-zhen-lou-taipei/): 店家公布的年菜菜單（2026-12-21 查證）
