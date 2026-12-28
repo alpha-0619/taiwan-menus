@@ -1,4 +1,5 @@
-"""2027 New Year dishes (年菜): a comparison page and one page per restaurant, built from data/newyear2027/*.json.
+"""2027 New Year dishes (年菜): a comparison page, one page per county (tw/ny_county.py) and a page for each restaurant in
+data/newyear2027_own.txt, built from data/newyear2027/*.json.
 Each record is typed out by a person from what the restaurant posted itself on Facebook, with the date and a link to the
 post (or, when its posts give no prices, from its own online shop, with the day we read it: 彭園; or from a notice on its own
 website when the menu is only pictures there and its Facebook pages have not posted it, with the day we read it: 桃花源); no photo. What these pages add: the cost per person (the price, plus the service charge where the restaurant adds
@@ -11,6 +12,7 @@ from pathlib import Path
 from tw.pages import GOAT, HOME, SITE_URL, esc, foot_links, head
 
 DIR, YEAR = "nian-cai-2027", "2027"
+ANALYSIS = "price-analysis"  # the page 2027 年菜價格分析, under the comparison page (2026-12-23)
 URL = f"{SITE_URL}/{DIR}/"
 EVE = "2027 年 2 月 5 日（五）"
 CITIES = ("台北", "新北", "基隆", "桃園", "新竹", "苗栗", "台中", "彰化", "南投", "雲林", "嘉義", "台南", "高雄", "屏東", "宜蘭",
@@ -22,7 +24,20 @@ CSS = "h2{font-size:1.15rem;margin:1.5em 0 .4em} td:not(:first-child){text-align
 
 
 def load(root):
-    return [json.loads(p.read_text(encoding="utf-8")) for p in sorted((Path(root) / "data" / "newyear2027").glob("*.json"))]
+    """Every record; own: it has a page of its own (else it is a part of the page of its county, 2026-12-28); guide: what
+    we wrote about it (tw/ny_guide.py), only for those with a page of their own."""
+    data = Path(root) / "data"
+    own = set((data / "newyear2027_own.txt").read_text(encoding="utf-8").split())
+    recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((data / "newyear2027").glob("*.json"))]
+    assert own <= {r["slug"] for r in recs} and not {r["slug"] for r in recs} & {*AT.values(), ANALYSIS}
+    for r in recs:
+        r["own"] = r["slug"] in own
+    return recs
+
+
+def href(rec, base=""):
+    """Where the New Year menu of a restaurant is, from a page whose way to the comparison page is base"""
+    return f"{base}{rec['slug']}/" if rec["own"] else f"{base}{AT[rec['city']]}/#{rec['slug']}"
 
 
 def divide(a, b):
@@ -178,15 +193,16 @@ def summary(rec):
     return out
 
 
+def fewer(k, unit, word):
+    return f"比它{word}的有 {k} {unit}" if k else f"沒有比它{word}的"
+
+
 def standing(rec, recs):
     """The section 跟其他 N 家比 (2026-12-23): this restaurant's cheapest set per person, takeaway and dine-in apart, against
     every set of the same kind with a number of people that no restaurant has said is sold out (compared by the middle of
-    the range, as on the analysis page); the other restaurants in its city; its last day to order against the others'.
+    the range, as on the analysis page), and its last day to order against the others'.
     check_newyear.py works every figure out again from the transcriptions."""
     n, out = len(recs), []
-
-    def fewer(k, unit, word):
-        return f"比它{word}的有 {k} {unit}" if k else f"沒有比它{word}的"
     for pick, what in ((takeaway, "外帶整組"), (dine_in, "內用桌菜和套餐")):
         pool = [s for r in recs for s in r["sets"] if pick(s) and s["people"] and not sold_out(s)]
         mine = sorted((s for s in rec["sets"] if pick(s) and s["people"] and not sold_out(s)), key=lambda s: (mid(s), s["price"]))
@@ -194,18 +210,13 @@ def standing(rec, recs):
             s, m = mine[0], mid(mine[0])
             out.append(f"這家還能訂、有寫幾人份的{what}裡，最便宜的是{esc(s['name'])}，每人約 {span(*each(s))} 元。{n} 家同樣的 {len(pool)} 組裡，"
                        f"每人{fewer(sum(mid(x) < m for x in pool), '組', '便宜')}、{fewer(sum(mid(x) > m for x in pool), '組', '貴')}。")
-    same = sorted((r for r in recs if r["city"] == rec["city"] and r["slug"] != rec["slug"]), key=lambda r: r["slug"])
-    town = "連鎖店" if rec["city"] == "連鎖" else rec["city"]
-    out.append(f"{town}的 {YEAR} 年菜，我們還收了 {len(same)} 家：" + "、".join(
-        f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>（{esc(from_price(r))}）' for r in same) + "。" if same
-        else f"{town}的 {YEAR} 年菜，我們目前只收了這一家。")
     if rec.get("deadline"):
         day = re.search(r"\d{4}-\d\d-\d\d", rec["deadline"])[0]
         days = [re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline")]
         out.append(f"{n} 家裡有寫最晚訂購日的 {len(days)} 家，這家是 {day}，"
                    f"{fewer(sum(d < day for d in days), '家', '早截止')}、{fewer(sum(d > day for d in days), '家', '晚')}。")
     return (f'<h2 id="compare">跟其他 {n - 1} 家比</h2>\n' + "".join(f"<p>{x}</p>\n" for x in out)
-            + f"<p><small>這一段用收錄的 {n} 家店家自己公布的價錢算：每人約是價錢（有服務費的加進去）除以店家寫的人數，寫一個範圍的用中間算。</small></p>\n")
+            + f"<p><small>這一段用收錄的 {n} 家店家自己公布的價錢算：每人約是價錢（有服務費的加進去）除以店家寫的人數，寫一個範圍的用中間算。</small></p>\n") if out else ""
 
 
 SHOPS = ("https://pengyuan.waca.ec/",)  # a restaurant's own online shop, the source when its posts give no prices (彭園, 2026-12-17)
@@ -233,6 +244,7 @@ def posts_text(rec):
 
 
 def shop(rec, recs, menu_page):
+    from tw import ny_guide  # it uses this module's figures
     name, day = rec["name_zh"], rec["checked"]
     info = "．".join([esc(rec["address"]), f"電話 {esc(rec['phone'])}"] + ([f"營業時間 {esc(rec['hours'])}"] if rec.get("hours") else []))
     offers = [{"@type": "MenuItem", "name": s["name"] + ("" if s["people"] is None else f"（{people(s)}）"), "description": "、".join(s["dishes"]),
@@ -254,7 +266,8 @@ def shop(rec, recs, menu_page):
         body += f"<h2>{esc(g['title'])}</h2>\n" + table(("品項", "價錢（新台幣）"), [
             (esc(it["name"]) + (f"<br><small>{esc(it['note'])}</small>" if it.get("note") else ""), f"{it['price']:,}") for it in g["items"]])
     also = (f'<p><a href="../../{rec["slug"]}/">{esc(name)}平常的菜單價格</a></p>\n' if menu_page else "")
-    others = " · ".join(f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>' for r in recs if r["slug"] != rec["slug"])
+    town = "連鎖餐廳" if rec["city"] == "連鎖" else rec["city"]
+    same = sum(r["city"] == rec["city"] for r in recs) - 1
     return (head(f"{name} {YEAR} 年菜菜單價格：{lead}（店家公布，{day} 查證）| Menu Check",
                  f"{rec['city']}{name} {YEAR} 年菜：{lead}，每一組有哪些菜、幾人份、每人約多少錢、什麼時候取餐、怎麼訂。"
                  f"照店家自己{ {'shop': '網路商店上的價錢', 'site': '官網公告的菜單', 'post': '在臉書公布的菜單'}[source(rec)] }抄成文字，{day} 查證。", ld, css=CSS)
@@ -263,73 +276,64 @@ def shop(rec, recs, menu_page):
             + f'<p class="meta">照店家自己{ {"shop": "網路商店上", "site": "官網上", "post": "在臉書"}[source(rec)] } {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
             + f"<p>{esc(summary(rec))}</p>\n<p><b>怎麼訂：</b>{esc(rec['order'])}</p>\n"
             + (f"<p><b>最晚訂購：</b>{esc(rec['deadline'])}</p>\n" if rec.get("deadline") else "")
-            + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + standing(rec, recs) + body + also
-            + f'<h2>其他店家的 {YEAR} 年菜</h2>\n<p><a href="../">{YEAR} 年菜價格比較（{len(recs)} 家）</a></p>\n<p>{others}</p>\n'
+            + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + ny_guide.before(rec, recs) + body + ny_guide.after(rec, recs) + also + standing(rec, recs)
+            + f'<h2>看別家</h2>\n<p><a href="../{AT[rec["city"]]}/">{town}其他 {same} 家 {YEAR} 年菜</a> · <a href="../">{YEAR} 年菜價格比較（{len(recs)} 家，輸入人數就算）</a></p>\n'
             + "<p><small>本頁只放文字，不放店家照片。「每人約」是價錢除以店家寫的人數，四捨五入到元。"
             + f"Menu Check 不是{esc(name)}的官方網站，跟店家沒有合作關係。</small></p>\n"
             + foot_links() + f"</main>{GOAT}</body></html>\n")
 
 
 def hub(recs):
-    days = sorted({r["checked"] for r in recs})
-    day = days[0] if len(days) == 1 else f"{days[0]} 到 {days[-1]}"  # the restaurants were not all read on the same day
-    link = {r["slug"]: f'<a href="{r["slug"]}/">{esc(r["name_zh"])}</a>（{r["city"]}）' for r in recs}
+    """The comparison page (rebuilt 2026-12-28): the tool that works out the cost for the reader's own number of people, a line
+    per county, the cheapest sets for each number of people, then what cuts across counties (佛跳牆, last days, vegetarian).
+    Every set of every restaurant is on the page of its county."""
+    from tw import ny_county as nc  # it uses this module's figures
+    n, day = len(recs), checked_days(recs)
+    link = {r["slug"]: f'<a href="{href(r)}">{esc(r["name_zh"])}</a>（{r["city"]}）' for r in recs}
     every = [(r, s) for r in recs for s in r["sets"]]
-    sized = sorted(((r, s) for r, s in every if takeaway(s) and s["people"]), key=lambda x: (sold_out(x[1]), each(x[1]), x[1]["price"], x[0]["slug"]))
-    bare = sorted(((r, s) for r, s in every if takeaway(s) and not s["people"]), key=lambda x: (x[1]["price"], x[0]["slug"]))
-    sit = sorted(((r, s) for r, s in every if dine_in(s)), key=lambda x: (each(x[1]) or (10**9,), x[0]["slug"]))
-    ask = sorted(((r, s) for r, s in every if unsaid(s)), key=lambda x: (each(x[1]) or (10**9,), x[0]["slug"]))
+    left = [s for _, s in every if takeaway(s) and s["people"] and not sold_out(s)]
+    lo, hi = min(each(s)[0] for s in left), max(each(s)[1] for s in left)
+    ta, di = nc.open_sets(recs, takeaway), nc.open_sets(recs, nc.eat_in)
     wall = sorted(((r, it) for r in recs for it in singles_of(r, True) if "佛跳牆" in it["name"]), key=lambda x: (x[1]["price"], x[0]["slug"]))
     late = sorted((re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0], r["slug"], r["deadline"]) for r in recs if r.get("deadline"))
-    left = [s for _, s in sized if not sold_out(s)]
-    lo, hi = min(each(s)[0] for s in left), max(each(s)[1] for s in left)
-    assert sized and bare and sit and wall and all(r["city"] in CITIES for r in recs)
+    green = sorted(((r, s) for r, s in every if vegetarian(s)), key=lambda x: (sold_out(x[1]), each(x[1]) or (10**9,), x[1]["price"], x[0]["slug"]))
+    assert ta and di and wall and all(r["city"] in CITIES for r in recs)
     here = [(c, [r for r in recs if r["city"] == c]) for c in CITIES if any(r["city"] == c for r in recs)]
     cities = "、".join(c for c, _ in here if c != "連鎖")
-    few = [(r, s) for r, s in sized if s["people"] != "each" and s["people"][1] <= 6 and not sold_out(s)]
-    green = sorted(((r, s) for r, s in every if vegetarian(s)), key=lambda x: (sold_out(x[1]), each(x[1]) or (10**9,), x[1]["price"], x[0]["slug"]))
-    places = ["臉書"] + [w for w, k in (("網路商店", "shop"), ("官網", "site")) if any(source(r) == k for r in recs)]
-    where = places[0] if len(places) == 1 else "、".join(places[:-1]) + "或" + places[-1]  # 臉書 / 臉書或網路商店 / 臉書、網路商店或官網
-    out = head(f"{YEAR} 年菜外帶價格比較：{len(recs)} 家餐廳公布的菜單，每人約 {lo:,}–{hi:,} 元 | Menu Check",
-               f"{cities} {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單抄成文字，排在一起比：幾人份、多少錢、每人約多少、取餐日、最晚哪天訂，"
-               f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=CSS, og=(URL, URL + "og.png"))
-    out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{YEAR} 年菜價格比較：{len(recs)} 家餐廳公布的菜單</h1>\n'
-            f'<p class="meta">{cities}．照每家餐廳自己在{where}公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
-            f"<p>外帶整組裡，店家有寫幾人份的有 {len(sized)} 組"
-            + (f"（{len(sized) - len(left)} 組店家說已完售）" if len(left) < len(sized) else "")
-            + f"，還能訂的每人約 {lo:,} 到 {hi:,} 元；沒寫幾人份的有 {len(bare)} 組，"
-            f"{bare[0][1]['price']:,} 到 {bare[-1][1]['price']:,} 元。佛跳牆單點 {wall[0][1]['price']:,} 到 {wall[-1][1]['price']:,} 元。"
-            "點店名看那一組有哪些菜、怎麼訂。</p>\n")
-    out += (f'<p><a href="{ANALYSIS}/">{YEAR} 年菜價格分析</a>：外帶和內用每人大概多少錢、幾人份最多、整組比分開點省多少、哪些已經賣完。</p>\n')
-    out += ("<p><b>照地區看：</b>" + " · ".join(f'<a href="#{AT[c]}">{c}年菜（{len(rs)} 家）</a>' for c, rs in here)
-            + f' · <a href="#vegetarian">素食年菜（{len({r["slug"] for r, _ in green})} 家）</a> · <a href="#small-family">小家庭年菜（{len(few)} 組）</a></p>\n')
-    row = lambda r, s: f"{link[r['slug']]}<br>{esc(s['name'])}<br>{when(s)}"  # noqa: E731
-    out += "<h2>外帶整組：有寫幾人份，照每人多少錢排</h2>\n" + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in sized])
-    out += "<h2>外帶整組：店家沒寫幾人份，照價錢排</h2>\n" + table(("餐廳、組合", "價錢", "分開點"), [
-        (row(r, s), f"{price(s)}<br><small>{sum(not d.endswith('（贈）') for d in s['dishes'])} 道</small>",
-         f"{one_by_one(r, s):,} 元" if one_by_one(r, s) else "—") for r, s in bare])
-    out += "<h2>內用桌菜和套餐，照每人多少錢排</h2>\n<p>有加服務費的，「每人約」已經加進去。</p>\n" + table(
-        ("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in sit])
-    if ask:
-        out += "<h2>店家沒寫內用還是外帶的整組</h2>\n<p>訂的時候要問店家能不能外帶。</p>\n" + table(
-            ("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in ask])
-    out += "<h2>佛跳牆單點多少錢</h2>\n" + table(("餐廳、品項", "價錢（新台幣）"), [(f"{link[r['slug']]}<br>{esc(it['name'])}", f"{it['price']:,}") for r, it in wall])
-    out += "<h2>最晚哪天訂</h2>\n<ul>" + "".join(
-        f'<li>{esc(text)}：<a href="{slug}/">{esc(next(r["name_zh"] for r in recs if r["slug"] == slug))}</a></li>' for _, slug, text in late) + "</ul>\n"
-    out += f"<p>其他 {len(recs) - len(late)} 家公布的菜單沒寫截止日，要打電話問。</p>\n"
-    out += '<h2 id="vegetarian">素食年菜，照每人多少錢排</h2>\n' + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in green])
-    out += ('<h2 id="small-family">小家庭年菜：6 人份以下還能訂的外帶，照每人多少錢排</h2>\n'
-            + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in few]))
+    of = lambda rows, i: middle([mid(s) for _, s in rows if nc.band(s) == i])  # noqa: E731
+    out = head(f"{YEAR} 年菜外帶價格比較：{n} 家餐廳公布的菜單，每人約 {lo:,}–{hi:,} 元 | Menu Check",
+               f"輸入你家幾個人，直接算出 {n} 家餐廳哪一組年菜最便宜。{cities}，照餐廳自己公布的 {YEAR} 年菜菜單：幾人份、每人約多少、取餐日、最晚哪天訂，"
+               f"佛跳牆單點 {span(wall[0][1]['price'], wall[-1][1]['price'])} 元。{day} 查證。", css=nc.CSS, og=(URL, URL + "og.png"))
+    out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{YEAR} 年菜價格比較：{n} 家餐廳公布的菜單</h1>\n'
+            f'<p class="meta">{cities}．照每家餐廳自己在{where_from(recs)}公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
+            f"<p>照這 {n} 家的菜單算：外帶 10 人份，排在正中間的每人約 {of(ta, 3):,} 元；5 到 6 人份每人約 {of(ta, 1):,} 元；"
+            f"在餐廳吃，10 個人一桌每人約 {of(di, 3):,} 元（服務費算進去）。人多的那一組，每人通常比較便宜。</p>\n")
+    out += nc.picker(recs, "")
+    rows = []
     for c, rs in here:
-        out += f'<h2 id="{AT[c]}">{c}年菜：{len(rs)} 家餐廳的菜單</h2>\n<ul>' + "".join(
-            f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，{said(r)}）</small></li>'
-            for r in sorted(rs, key=lambda r: r["slug"])) + "</ul>\n"
-    out += ("<p><small>「每人約」是價錢除以店家寫的人數，四捨五入到元；「分開點」是同樣的菜用店家寫的每道價錢加起來，店家有寫每道價錢才算得出來。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
+        mine = [x for x in ta if x[0]["city"] == c]
+        ten = [mid(s) for _, s in mine if nc.band(s) == 3]
+        low = nc.cheapest(mine)[:1]
+        rows.append((f'<a href="{AT[c]}/">{"連鎖餐廳" if c == "連鎖" else c}年菜</a><br><small>{len(rs)} 家</small>', f"{middle(ten):,} 元" if ten else "—",
+                     f"{span(*each(low[0][1]))} 元<br><small>{people(low[0][1])}</small>" if low else "—"))
+    out += ("<h2>照縣市看：每一家的菜、怎麼訂都在裡面</h2>\n" + table(("縣市", "外帶 10 人份<br>每人中間", "外帶每人<br>最便宜"), rows)
+            + f'<p><a href="{ANALYSIS}/">{YEAR} 年菜價格分析</a>：外帶和內用每人大概多少錢、幾人份最多、整組比分開點省多少、哪些已經賣完。</p>\n')
+    out += '<h2 id="small-family">外帶：照人數看每人多少錢</h2>\n' + nc.by_people(ta, "", 10, "外帶")
+    bare = sorted(s["price"] for _, s in every if takeaway(s) and not s["people"] and not sold_out(s))
+    out += f"<p>另外 {len(bare)} 組外帶店家沒寫幾人份，{bare[0]:,} 到 {bare[-1]:,} 元，在各縣市那頁；訂之前先問幾個人吃。</p>\n"
+    out += "<h2>在餐廳吃：照人數看每人多少錢</h2>\n<p>有加服務費的，「每人約」已經加進去。</p>\n" + nc.by_people(di, "", 10, "內用")
+    dish = [(f"{link[r['slug']]}<br>{esc(it['name'])}", f"{it['price']:,}") for r, it in wall]
+    out += (f"<h2>佛跳牆單點多少錢</h2>\n<p>{len({r['slug'] for r, _ in wall})} 家、{len(wall)} 道，排在正中間的 {middle([it['price'] for _, it in wall]):,} 元。份量各家不同，先看清楚幾人份。</p>\n"
+            + table(("餐廳、品項", "價錢（新台幣）"), dish[:15]) + f"<details><summary>其他 {len(dish) - 15} 道，照價錢排</summary>\n"
+            + table(("餐廳、品項", "價錢（新台幣）"), dish[15:]) + "</details>\n")
+    out += "<h2>最晚哪天訂</h2>\n<ul>" + "".join(
+        f'<li>{esc(text)}：<a href="{href(next(r for r in recs if r["slug"] == slug))}">{esc(next(r["name_zh"] for r in recs if r["slug"] == slug))}</a></li>' for _, slug, text in late) + "</ul>\n"
+    out += f"<p>其他 {n - len(late)} 家公布的菜單沒寫截止日，要打電話問。</p>\n"
+    row = lambda r, s: f"{link[r['slug']]}<br>{esc(s['name'])}<br>{when(s)}"  # noqa: E731
+    out += '<h2 id="vegetarian">素食年菜，照每人多少錢排</h2>\n' + table(("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in green])
+    out += ("<p><small>「每人約」是價錢（有服務費的加進去）除以店家寫的人數，四捨五入到元；店家寫一個範圍的，排順序用中間算。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
             "Menu Check 不是這些店家的官方網站，跟店家沒有合作關係。</small></p>\n")
     return out + foot_links() + f"</main>{GOAT}</body></html>\n"
-
-
-ANALYSIS = "price-analysis"  # the page 2027 年菜價格分析, under the comparison page (2026-12-23)
 
 
 def mid(s):
@@ -385,7 +389,7 @@ def analysis(recs):
     late = sorted(re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline"))
     gone = [(r, s) for r, s in every if sold_out(s)]
     shut = [r for r in by if r.get("closed")]
-    link = lambda r: f'<a href="../{r["slug"]}/">{esc(r["name_zh"])}</a>'  # noqa: E731
+    link = lambda r: f'<a href="{href(r, "../")}">{esc(r["name_zh"])}</a>'  # noqa: E731
     out = head(f"{YEAR} 年菜價格分析：{n} 家餐廳的外帶每人中間約 {tm:,} 元 | Menu Check",
                f"照 {n} 家餐廳自己公布的 {YEAR} 年菜菜單算：外帶每人中間約 {tm:,} 元、內用約 {dm:,} 元，整組比分開點少多少、"
                f"幾人份最多、哪些已完售、最晚哪天訂。{day} 查證。", css=CSS)
@@ -404,7 +408,7 @@ def analysis(recs):
         out += (f"<p>內用的菜和份量跟外帶不一樣，兩邊不能直接相比。同一家同時有這兩種的 {len(both)} 家，內用最便宜那組每人是外帶最便宜那組的 "
                 + (f"{tenth(min(both))} 到 {tenth(max(both))} 倍" if min(both) != max(both) else f"{tenth(both[0])} 倍") + "。</p>\n")
     out += (f"<h2>幾人份最多</h2>\n<p>全部 {len(every)} 組裡，寫「{top[0][0]}」的最多，有 {top[0][1]} 組；其次是「{top[1][0]}」，{top[1][1]} 組；"
-            f'沒寫幾人份的有 {unknown} 組，要問店家。家裡人少的，6 人份以下、還能訂的外帶有 {len(few)} 組，在比價頁的<a href="../#small-family">小家庭年菜</a>。</p>\n')
+            f'沒寫幾人份的有 {unknown} 組，要問店家。家裡人少的，6 人份以下、還能訂的外帶有 {len(few)} 組，在比價頁<a href="../#pick-h">輸入人數</a>就會列出來。</p>\n')
     out += (f"<h2>整組比分開點省多少</h2>\n<p>每道菜都有寫價錢、店家也沒說不單賣的整組有 {len(deals)} 組。整組比每道價錢加起來，最多少 {max(cut)}%；"
             f"有 {sum(a > s['price'] and c < 10 for (_, s, a), c in zip(deals, cut))} 組少不到 10%"
             + "".join(f"，有 {k} 組{w}" for k, w in ((sum(a == s["price"] for _, s, a in deals), "一樣"), (sum(a < s["price"] for _, s, a in deals), "反而比較貴")) if k)
@@ -427,37 +431,48 @@ def analysis(recs):
     return out + foot_links() + f"</main>{GOAT}</body></html>\n"
 
 
+def by_city(recs):
+    """[(city, its restaurants)] in the order of CITIES"""
+    return [(c, [r for r in recs if r["city"] == c]) for c in CITIES if any(r["city"] == c for r in recs)]
+
+
 def build(docs, recs, menu_slugs):
-    """Write the pages; returns [(url, date)] for the sitemap, the comparison first."""
+    """Write the pages; returns [(url, date)] for the sitemap, the comparison first. The restaurants in newyear2027_moved.txt
+    had a page of their own for a day (2026-12-28): their old addresses lead to the page of their county."""
     if not recs:
         return []
-    out = Path(docs) / DIR
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(hub(recs), encoding="utf-8", newline="\n")
-    (out / ANALYSIS).mkdir(exist_ok=True)
-    (out / ANALYSIS / "index.html").write_text(analysis(recs), encoding="utf-8", newline="\n")
-    for r in recs:
-        (out / r["slug"]).mkdir(exist_ok=True)
-        (out / r["slug"] / "index.html").write_text(shop(r, recs, r["slug"] in menu_slugs), encoding="utf-8", newline="\n")
+    from tw import ny_county as nc
+    out, files = Path(docs) / DIR, {"": hub(recs), ANALYSIS: analysis(recs)}
+    files |= {AT[c]: nc.county(c, rs, recs) for c, rs in by_city(recs)}
+    files |= {r["slug"]: shop(r, recs, r["slug"] in menu_slugs) for r in recs if r["own"]}
+    gone = (Path(docs).parent / "data" / "newyear2027_moved.txt").read_text(encoding="utf-8").split()
+    files |= {r["slug"]: nc.moved(r) for r in recs if r["slug"] in gone and not r["own"]}
+    for name, text in files.items():
+        (out / name).mkdir(parents=True, exist_ok=True)
+        (out / name / "index.html").write_text(text, encoding="utf-8", newline="\n")
+    (out / "sets.json").write_text(nc.sets_json(recs), encoding="utf-8", newline="\n")
+    (out / "pick.js").write_text(nc.PICK_JS, encoding="utf-8", newline="\n")
     return ([(URL, max(r["checked"] for r in recs)), (f"{URL}{ANALYSIS}/", max(r["checked"] for r in recs))]
-            + [(f"{URL}{r['slug']}/", r["checked"]) for r in recs])
+            + [(f"{URL}{AT[c]}/", max(r["checked"] for r in rs)) for c, rs in by_city(recs)]
+            + [(f"{URL}{r['slug']}/", r["checked"]) for r in recs if r["own"]])
 
 
 def shop_line(rec, recs):
     """The line on a restaurant's everyday page: its own New Year menu, or the note typed for it, or nothing."""
     mine = next((r for r in recs if r["slug"] == rec["slug"]), None)
     if mine:
-        return f'<p><a href="../{DIR}/{mine["slug"]}/">{esc(mine["name_zh"])} {YEAR} 年菜菜單與價格</a>（{said(mine)}，{from_price(mine)}）</p>\n'
+        return f'<p><a href="{href(mine, f"../{DIR}/")}">{esc(mine["name_zh"])} {YEAR} 年菜菜單與價格</a>（{said(mine)}，{from_price(mine)}）</p>\n'
     if rec.get("newyear_note") and recs:
         return f'<p>{esc(rec["newyear_note"])} <a href="../{DIR}/">{YEAR} 年菜價格比較（{len(recs)} 家）</a></p>\n'
     return ""
 
 
 def home_line(recs):
-    return (f'<p><a href="{DIR}/">{YEAR} 年菜價格比較</a>：{len(recs)} 家餐廳自己公布的年菜菜單，幾人份、每人多少錢、最晚哪天訂。</p>\n' if recs else "")
+    return (f'<p><a href="{DIR}/">{YEAR} 年菜價格比較</a>：{len(recs)} 家餐廳自己公布的年菜菜單，輸入幾個人就算出哪一組最便宜。</p>\n' if recs else "")
 
 
 def llms(recs):
     return "".join([f"- [{YEAR} 年菜價格比較]({URL}): {len(recs)} 家餐廳自己公布的 {YEAR} 年菜菜單，幾人份、每人多少錢\n",
-                    f"- [{YEAR} 年菜價格分析]({URL}{ANALYSIS}/): {len(recs)} 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售\n"] +
-                   [f"- [{r['name_zh']} {YEAR} 年菜]({URL}{r['slug']}/): 店家公布的年菜菜單（{r['checked']} 查證）\n" for r in recs]) if recs else ""
+                    f"- [{YEAR} 年菜價格分析]({URL}{ANALYSIS}/): {len(recs)} 家的數字放在一起看，外帶和內用每人多少、整組省多少、哪些已完售\n"]
+                   + [f"- [{'連鎖餐廳' if c == '連鎖' else c} {YEAR} 年菜]({URL}{AT[c]}/): {len(rs)} 家，每一組有哪些菜、多少錢、怎麼訂\n" for c, rs in by_city(recs)]
+                   + [f"- [{r['name_zh']} {YEAR} 年菜]({URL}{r['slug']}/): 店家公布的年菜菜單（{r['checked']} 查證）\n" for r in recs if r["own"]]) if recs else ""
