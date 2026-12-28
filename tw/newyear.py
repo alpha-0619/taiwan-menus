@@ -58,8 +58,17 @@ def price(s):
     return f"{s['price']:,} 元" + (f"＋{s['service']}%" if s["service"] else "")
 
 
+def unsaid(s):
+    """the restaurant does not say whether the set is to eat in or to take away (春金, 2026-12-28)"""
+    return s["how"].startswith("店家沒寫")
+
+
 def takeaway(s):
-    return "外帶" in s["how"] or "宅配" in s["how"]
+    return not unsaid(s) and ("外帶" in s["how"] or "宅配" in s["how"])
+
+
+def dine_in(s):
+    return not unsaid(s) and not takeaway(s)
 
 
 def vegetarian(s):
@@ -80,8 +89,10 @@ def one_by_one(rec, s):
     return sum(alone[d]["price"] for d in dishes)
 
 
-def singles_of(rec):
-    return [it for g in rec["singles"] for it in g["items"]]
+def singles_of(rec, only=None):
+    """Every priced dish; only=True those sold alone, only=False those with just a price printed next to them inside a set
+    (the title of the group says 標價: the restaurant does not say the dish can be ordered alone, 2026-12-28)."""
+    return [it for g in rec["singles"] if only is None or only == ("標價" not in g["title"]) for it in g["items"]]
 
 
 def table(headings, rows):
@@ -110,11 +121,14 @@ def from_price(rec):
     in that is not sold out; else that set; else the cheapest dish, saying every set is sold out; else just that."""
     if rec.get("closed"):
         return "店家說已額滿"
-    left, one = [s for s in rec["sets"] if not sold_out(s)], singles_of(rec)
+    left, one = [s for s in rec["sets"] if not sold_out(s)], singles_of(rec, True)
     sets = [s for s in left if takeaway(s)]
     if sets:
         s = min(sets, key=lambda x: (x["price"], "外帶" not in x["how"]))
         return f"{'外帶' if '外帶' in s['how'] else '宅配'}整組 {s['price']:,} 元起"
+    ask = [s["price"] for s in left if unsaid(s)]
+    if ask:
+        return f"整組 {min(ask):,} 元起"
     if left and one:
         return f"外帶單點 {min(it['price'] for it in one):,} 元起、桌菜 {min(s['price'] for s in left):,} 元起"
     if left:
@@ -131,14 +145,13 @@ def summary(rec):
         out += f"這家的 2027 年菜有 {len(rec['sets'])} 種組合：" + "；".join(
             f"{s['name']}，{people(s) if s['people'] else '店家沒寫幾人份'}，{price(s)}"
             + (f"（每人約 {span(*each(s))} 元）" if isinstance(s["people"], list) else "") for s in rec["sets"]) + "。"
-    one = singles_of(rec)
-    if one:
-        lo, hi = min(it["price"] for it in one), max(it["price"] for it in one)
-        out += f"單點 {len(one)} 樣，{span(lo, hi)} 元。"
+    for one, words in ((singles_of(rec, True), "單點 {} 樣，{} 元。"), (singles_of(rec, False), "菜單上標了 {} 道菜的價錢，{} 元，能不能單點要問店家。")):
+        if one:
+            out += words.format(len(one), span(min(it["price"] for it in one), max(it["price"] for it in one)))
     for s in rec["sets"]:
         alone = one_by_one(rec, s)
         if alone:
-            out += f"{s['name']}的菜一道一道點是 {alone:,} 元，整組少 {alone - s['price']:,} 元。"
+            out += f"{s['name']}每道菜的價錢加起來是 {alone:,} 元，整組少 {alone - s['price']:,} 元。"
     if any(s["service"] for s in rec["sets"]):
         out += "內用要另加服務費，「每人約」已經加進去。"
     return out
@@ -153,7 +166,7 @@ def standing(rec, recs):
 
     def fewer(k, unit, word):
         return f"比它{word}的有 {k} {unit}" if k else f"沒有比它{word}的"
-    for pick, what in ((takeaway, "外帶整組"), (lambda s: not takeaway(s), "內用桌菜和套餐")):
+    for pick, what in ((takeaway, "外帶整組"), (dine_in, "內用桌菜和套餐")):
         pool = [s for r in recs for s in r["sets"] if pick(s) and s["people"] and not sold_out(s)]
         mine = sorted((s for s in rec["sets"] if pick(s) and s["people"] and not sold_out(s)), key=lambda s: (mid(s), s["price"]))
         if mine:
@@ -243,8 +256,9 @@ def hub(recs):
     every = [(r, s) for r in recs for s in r["sets"]]
     sized = sorted(((r, s) for r, s in every if takeaway(s) and s["people"]), key=lambda x: (sold_out(x[1]), each(x[1]), x[1]["price"], x[0]["slug"]))
     bare = sorted(((r, s) for r, s in every if takeaway(s) and not s["people"]), key=lambda x: (x[1]["price"], x[0]["slug"]))
-    sit = sorted(((r, s) for r, s in every if not takeaway(s)), key=lambda x: (each(x[1]) or (10**9,), x[0]["slug"]))
-    wall = sorted(((r, it) for r in recs for it in singles_of(r) if "佛跳牆" in it["name"]), key=lambda x: (x[1]["price"], x[0]["slug"]))
+    sit = sorted(((r, s) for r, s in every if dine_in(s)), key=lambda x: (each(x[1]) or (10**9,), x[0]["slug"]))
+    ask = sorted(((r, s) for r, s in every if unsaid(s)), key=lambda x: (each(x[1]) or (10**9,), x[0]["slug"]))
+    wall = sorted(((r, it) for r in recs for it in singles_of(r, True) if "佛跳牆" in it["name"]), key=lambda x: (x[1]["price"], x[0]["slug"]))
     late = sorted((re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0], r["slug"], r["deadline"]) for r in recs if r.get("deadline"))
     left = [s for _, s in sized if not sold_out(s)]
     lo, hi = min(each(s)[0] for s in left), max(each(s)[1] for s in left)
@@ -275,6 +289,9 @@ def hub(recs):
          f"{one_by_one(r, s):,} 元" if one_by_one(r, s) else "—") for r, s in bare])
     out += "<h2>內用桌菜和套餐，照每人多少錢排</h2>\n<p>有加服務費的，「每人約」已經加進去。</p>\n" + table(
         ("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in sit])
+    if ask:
+        out += "<h2>店家沒寫內用還是外帶的整組</h2>\n<p>訂的時候要問店家能不能外帶。</p>\n" + table(
+            ("餐廳、組合", "每人約", "價錢"), [(row(r, s), person(s), cost(s)) for r, s in ask])
     out += "<h2>佛跳牆單點多少錢</h2>\n" + table(("餐廳、品項", "價錢（新台幣）"), [(f"{link[r['slug']]}<br>{esc(it['name'])}", f"{it['price']:,}") for r, it in wall])
     out += "<h2>最晚哪天訂</h2>\n<ul>" + "".join(
         f'<li>{esc(text)}：<a href="{slug}/">{esc(next(r["name_zh"] for r in recs if r["slug"] == slug))}</a></li>' for _, slug, text in late) + "</ul>\n"
@@ -286,7 +303,7 @@ def hub(recs):
         out += f'<h2 id="{AT[c]}">{c}年菜：{len(rs)} 家餐廳的菜單</h2>\n<ul>' + "".join(
             f'<li><a href="{r["slug"]}/">{esc(r["name_zh"])} {YEAR} 年菜</a> <small>（{r["city"]}，{from_price(r)}，{said(r)}）</small></li>'
             for r in sorted(rs, key=lambda r: r["slug"])) + "</ul>\n"
-    out += ("<p><small>「每人約」是價錢除以店家寫的人數，四捨五入到元；「分開點」是同樣的菜用店家的單點價加起來，店家有寫每道單價才算得出來。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
+    out += ("<p><small>「每人約」是價錢除以店家寫的人數，四捨五入到元；「分開點」是同樣的菜用店家寫的每道價錢加起來，店家有寫每道價錢才算得出來。只放文字，不放店家照片；價錢、數量、還能不能訂，以店家為準。"
             "Menu Check 不是這些店家的官方網站，跟店家沒有合作關係。</small></p>\n")
     return out + foot_links() + f"</main>{GOAT}</body></html>\n"
 
@@ -325,16 +342,16 @@ def analysis(recs):
     every = [(r, s) for r in by for s in r["sets"]]
     ok = lambda s: s["people"] and not sold_out(s)  # noqa: E731
     ta = [s for _, s in every if takeaway(s) and ok(s)]
-    di = [s for _, s in every if not takeaway(s) and ok(s)]
+    di = [s for _, s in every if dine_in(s) and ok(s)]
     tm, dm = middle([mid(s) for s in ta]), middle([mid(s) for s in di])
     both = []
     for r in by:
-        a, c = [mid(s) for s in r["sets"] if takeaway(s) and ok(s)], [mid(s) for s in r["sets"] if not takeaway(s) and ok(s)]
+        a, c = [mid(s) for s in r["sets"] if takeaway(s) and ok(s)], [mid(s) for s in r["sets"] if dine_in(s) and ok(s)]
         if a and c:
             both.append((20 * min(c) + min(a)) // (2 * min(a)))  # tenths, half up
     tenth = lambda x: f"{x // 10}.{x % 10}"  # noqa: E731
     bands = (("800 元以內", 0, 800), ("801 到 1,200 元", 801, 1200), ("1,201 到 1,600 元", 1201, 1600), ("1,601 元以上", 1601, 10 ** 9))
-    inside = [s for _, s in every if not takeaway(s)]
+    inside = [s for _, s in every if dine_in(s)]
     sizes = {}
     for _, s in every:
         sizes[people(s)] = sizes.get(people(s), 0) + 1
@@ -343,7 +360,7 @@ def analysis(recs):
     few = [s for s in ta if s["people"] != "each" and s["people"][1] <= 6]
     deals = [(r, s, one_by_one(r, s)) for r, s in every if one_by_one(r, s)]
     cut = [100 * (a - s["price"]) // a for _, s, a in deals]  # percent saved, rounded down
-    wall = [(r, it) for r in by for it in singles_of(r) if "佛跳牆" in it["name"]]
+    wall = [(r, it) for r in by for it in singles_of(r, True) if "佛跳牆" in it["name"]]
     late = sorted(re.search(r"\d{4}-\d\d-\d\d", r["deadline"])[0] for r in recs if r.get("deadline"))
     gone = [(r, s) for r, s in every if sold_out(s)]
     shut = [r for r in by if r.get("closed")]
@@ -367,7 +384,7 @@ def analysis(recs):
                 + (f"{tenth(min(both))} 到 {tenth(max(both))} 倍" if min(both) != max(both) else f"{tenth(both[0])} 倍") + "。</p>\n")
     out += (f"<h2>幾人份最多</h2>\n<p>全部 {len(every)} 組裡，寫「{top[0][0]}」的最多，有 {top[0][1]} 組；其次是「{top[1][0]}」，{top[1][1]} 組；"
             f'沒寫幾人份的有 {unknown} 組，要問店家。家裡人少的，6 人份以下、還能訂的外帶有 {len(few)} 組，在比價頁的<a href="../#small-family">小家庭年菜</a>。</p>\n')
-    out += (f"<h2>整組比分開點省多少</h2>\n<p>店家每道菜都有寫單點價、也都能單點的整組有 {len(deals)} 組。整組比一道一道點，最多少 {max(cut)}%；"
+    out += (f"<h2>整組比分開點省多少</h2>\n<p>每道菜都有寫價錢、店家也沒說不單賣的整組有 {len(deals)} 組。整組比每道價錢加起來，最多少 {max(cut)}%；"
             f"有 {sum(c < 10 for c in cut)} 組少不到 10%。</p>\n" + table(("餐廳、組合", "分開點", "整組"), [
                 (f"{link(r)}<br>{esc(s['name'])}", f"{a:,} 元", f"{s['price']:,} 元<br><small>少 {a - s['price']:,} 元（{f'{c}%' if c else '不到 1%'}）</small>")
                 for (r, s, a), c in zip(deals, cut)]))
