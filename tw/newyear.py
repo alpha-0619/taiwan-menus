@@ -209,7 +209,7 @@ def standing(rec, recs):
 
 
 SHOPS = ("https://pengyuan.waca.ec/",)  # a restaurant's own online shop, the source when its posts give no prices (彭園, 2026-12-17)
-SITES = ("https://www.peach-restaurant.com.tw/",)  # a restaurant's own website: notices whose menus are pictures, not on its Facebook pages (桃花源, 2026-12-20)
+SITES = ("https://www.peach-restaurant.com.tw/", "https://suhung.com.tw/")  # a restaurant's own website: menus that are pictures there and not on its Facebook pages (桃花源, 2026-12-20; 蘇杭, 2026-12-28)
 
 
 def kind(url):
