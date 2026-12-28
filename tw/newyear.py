@@ -89,6 +89,14 @@ def one_by_one(rec, s):
     return sum(alone[d]["price"] for d in dishes)
 
 
+def saving(alone, price):
+    """How a set compares with its dishes one by one, in the table of the analysis page (the same price: 宜辦桌王, 2026-12-28)."""
+    if alone <= price:
+        return f"多 {price - alone:,} 元" if alone < price else "一樣"
+    c = 100 * (alone - price) // alone  # percent, rounded down
+    return f"少 {alone - price:,} 元（{f'{c}%' if c else '不到 1%'}）"
+
+
 def singles_of(rec, only=None):
     """Every priced dish; only=True those sold alone, only=False those with just a price printed next to them inside a set
     (the title of the group says 標價: the restaurant does not say the dish can be ordered alone, 2026-12-28)."""
@@ -151,7 +159,9 @@ def summary(rec):
     for s in rec["sets"]:
         alone = one_by_one(rec, s)
         if alone:
-            out += f"{s['name']}每道菜的價錢加起來是 {alone:,} 元，整組少 {alone - s['price']:,} 元。"
+            less = alone - s["price"]
+            out += f"{s['name']}每道菜的價錢加起來是 {alone:,} 元，" + (
+                f"整組少 {less:,} 元。" if less > 0 else f"整組反而多 {-less:,} 元。" if less else "跟整組一樣。")
     if any(s["service"] for s in rec["sets"]):
         out += "內用要另加服務費，「每人約」已經加進去。"
     return out
@@ -385,9 +395,11 @@ def analysis(recs):
     out += (f"<h2>幾人份最多</h2>\n<p>全部 {len(every)} 組裡，寫「{top[0][0]}」的最多，有 {top[0][1]} 組；其次是「{top[1][0]}」，{top[1][1]} 組；"
             f'沒寫幾人份的有 {unknown} 組，要問店家。家裡人少的，6 人份以下、還能訂的外帶有 {len(few)} 組，在比價頁的<a href="../#small-family">小家庭年菜</a>。</p>\n')
     out += (f"<h2>整組比分開點省多少</h2>\n<p>每道菜都有寫價錢、店家也沒說不單賣的整組有 {len(deals)} 組。整組比每道價錢加起來，最多少 {max(cut)}%；"
-            f"有 {sum(c < 10 for c in cut)} 組少不到 10%。</p>\n" + table(("餐廳、組合", "分開點", "整組"), [
-                (f"{link(r)}<br>{esc(s['name'])}", f"{a:,} 元", f"{s['price']:,} 元<br><small>少 {a - s['price']:,} 元（{f'{c}%' if c else '不到 1%'}）</small>")
-                for (r, s, a), c in zip(deals, cut)]))
+            f"有 {sum(a > s['price'] and c < 10 for (_, s, a), c in zip(deals, cut))} 組少不到 10%"
+            + "".join(f"，有 {k} 組{w}" for k, w in ((sum(a == s["price"] for _, s, a in deals), "一樣"), (sum(a < s["price"] for _, s, a in deals), "反而比較貴")) if k)
+            + "。</p>\n" + table(("餐廳、組合", "分開點", "整組"), [
+                (f"{link(r)}<br>{esc(s['name'])}", f"{a:,} 元", f"{s['price']:,} 元<br><small>{saving(a, s['price'])}</small>")
+                for r, s, a in deals]))
     out += (f"<h2>佛跳牆單點多少錢</h2>\n<p>{len({r['slug'] for r, _ in wall})} 家的菜單上有佛跳牆單點，共 {len(wall)} 道，"
             f"{min(it['price'] for _, it in wall):,} 到 {max(it['price'] for _, it in wall):,} 元，排在正中間的約 {middle([it['price'] for _, it in wall]):,} 元。"
             '份量各家不同，買之前看清楚幾人份。每一道的價錢在<a href="../">比價頁</a>。</p>\n')
