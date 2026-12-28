@@ -124,8 +124,10 @@ def load(root, recs):
             except Gone as e:
                 print("guide: left out a comparison, dish not found:", e)
                 continue
+            n = more[1] if len(more) > 1 else "0"
             kinds[-1][1].append({"slug": slug, "name": by[slug]["name_zh"], "price": with_service(price, pct) if pct else price,
-                                 "pct": pct, "label": more[0] if more else "", "pieces": int(more[1]) if len(more) > 1 else 0})
+                                 "pct": pct, "label": more[0] if more else "", "pieces": 0 if n.endswith("人") else int(n),
+                                 "heads": int(n[:-1]) if n.endswith("人") else 0})
     return out, kinds
 
 
@@ -238,6 +240,8 @@ def price_of(e):
         more.append(f"{e['pieces']} 個，一個 {piece(e['price'] / e['pieces'])} 元")
     elif e["pieces"] == 1:
         more.append("一個")
+    if e["heads"]:
+        more.append(f"坐 {e['heads']} 人，每人約 {num(e['price'] / e['heads'])} 元")
     if e["pct"]:
         more.append("含服務費")
     return f"{e['price']:,} 元" + (f"（{'，'.join(more)}）" if more else "")

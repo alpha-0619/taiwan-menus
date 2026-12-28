@@ -1,4 +1,4 @@
-# The same dish at different restaurants. slug | dish, dish:size or section»dish:size | words shown beside the price | pieces
+# The same dish at different restaurants. slug | dish, dish:size or section»dish:size | words shown beside the price | pieces, or 10人: a table for ten
 @kind 牛肉麵
 yong-kang-beef-noodles | 紅燒牛肉麵:小 | 紅燒，小碗
 cai-jia-beef-noodles | 紅燒牛肉麵 | 紅燒
@@ -185,3 +185,13 @@ amei-restaurant-tainan | 糖醋排骨:小 | 小份
 @kind 京都排骨
 xiao-e-mei | 京都排骨
 wan-zhen-lou-taipei | 京都排骨
+@kind 一大桌的合菜，各家最便宜的
+man-mei-pork-knuckle | 3000 元合菜（九菜一湯）：豬腳、土雞、結腸（豬小腸打結）、筍干（客家福菜＋麻竹筍）、青菜（依現場提供）、熱湯（苦瓜鑲肉）、山蘇或水蓮、滷牛腱（冷盤）、燙白蝦、蒸魚（鱸魚） | 花蓮鳳林，九菜一湯，沒寫幾人份
+xiao-e-mei | 4000 元桌菜（9 道）：鹽焗雞、紅燒什錦、鳳梨蝦球、魚香元寶、豆酥扁鱈、京都排骨、素炒時蔬、酸菜肚片湯、炸銀絲卷（三） | 基隆，9 道，沒寫幾人份
+lin-hai-lou | 4000 元桌菜（11 道）：魚蛋沙拉拼河豚皮、金瓜炒米粉、油淋鮮海魚、鹽蒸海蝦、酸瓜炒五花、黑糖炒石鮔、海鮮蒸蛋、酥炸海鮮捲、季節時蔬、海菜魚丸湯、季節水果 | 澎湖，11 道，沒寫幾人份
+mr-goose-hualien | 豪華海陸（10 人） | 花蓮 | 10人
+wan-zhen-lou-taipei | 全鴨B餐:10人份 | 台北，沒寫要不要服務費 | 10人
+quan-jia-fu-xindian | 5,000 元合菜（10 道） | 新北，10 道，沒寫幾人份
+lu-sang-shi-tang | 6,000 元合菜（10 道） | 台北，10 道 | 10人
+jiabon-taiwanese-table | 8,800 元桌菜 | 台北，11 道 | 10人
+amei-restaurant-tainan | 8,000 元全席（10 人份） | 台南，10 樣 | 10人
