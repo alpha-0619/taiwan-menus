@@ -53,6 +53,12 @@ def total(s):
     return divide(s["price"] * (100 + s["service"]), 100)
 
 
+def had(s, inside):
+    """The set as it costs one way, eaten there or not. Some restaurants add the service charge only to eat in: that percent
+    is in service_in, and service (to take away) is 0 (2026-12-28)."""
+    return {**{k: v for k, v in s.items() if k != "service_in"}, "service": s.get("service_in", s["service"]) if inside else s["service"]}
+
+
 def each(s):
     """(lowest, highest) cost per person, or None where the restaurant does not say for how many the set is"""
     if s["people"] is None:
@@ -74,7 +80,12 @@ def people(s):
 
 
 def price(s):
-    return f"{s['price']:,} 元" + (f"＋{s['service']}%" if s["service"] else "")
+    return f"{s['price']:,} 元" + (f"＋{s['service']}%" if s["service"] else "") + (f"，內用＋{s['service_in']}%" if "service_in" in s else "")
+
+
+def extra(s):
+    """The service charge, as small print under a price"""
+    return "".join(f"<br><small>{w}另加 {k}%</small>" for w, k in (("", s["service"]), ("內用<br>", s.get("service_in"))) if k)
 
 
 def unsaid(s):
@@ -141,10 +152,12 @@ def when(s):
 
 
 def cost(s):
-    return f"{s['price']:,} 元<br><small>{people(s)}</small>" + (f"<br><small>另加 {s['service']}%</small>" if s["service"] else "")
+    return f"{s['price']:,} 元<br><small>{people(s)}</small>" + extra(s)
 
 
 def person(s):
+    if "service_in" in s and s["people"]:
+        return "<br>".join(f"<small>{w}</small> {person(had(s, w == '內用'))}" for w in ("外帶", "內用"))
     lo, hi = each(s) or (0, 0)
     return "—" if not hi else f"{lo:,} 元" if lo == hi else f'<span class="r">{lo:,}–{hi:,} 元</span>'  # a range may break over two lines
 
@@ -180,7 +193,8 @@ def summary(rec):
     if rec["sets"]:
         out += f"這家的 2027 年菜有 {len(rec['sets'])} 種組合：" + "；".join(
             f"{s['name']}，{people(s) if s['people'] else '店家沒寫幾人份'}，{price(s)}"
-            + (f"（每人約 {span(*each(s))} 元）" if isinstance(s["people"], list) else "") for s in rec["sets"]) + "。"
+            + (f"（每人約 {span(*each(s))} 元" + (f"，內用 {span(*each(had(s, True)))} 元" if "service_in" in s else "") + "）" if isinstance(s["people"], list) else "")
+            for s in rec["sets"]) + "。"
     eat = [it for g in rec["singles"] if "標價" not in g["title"] and sold_as(g) == "內用" for it in g["items"]]
     for one, words in (([it for it in singles_of(rec, True) if not any(it is x for x in eat)], "單點 {} 樣，{} 元。"), (eat, "內用單點 {} 樣，{} 元。"),
                        (singles_of(rec, False), "菜單上標了 {} 道菜的價錢，{} 元，能不能單點要問店家。")):
@@ -194,6 +208,8 @@ def summary(rec):
                 f"整組少 {less:,} 元。" if less > 0 else f"整組反而多 {-less:,} 元。" if less else "跟整組一樣。")
     if any(s["service"] for s in rec["sets"]):
         out += "內用要另加服務費，「每人約」已經加進去。"
+    elif any("service_in" in s for s in rec["sets"]):
+        out += "內用要另加服務費，內用的「每人約」已經加進去。"
     return out
 
 
@@ -311,7 +327,7 @@ def hub(recs):
     out += (f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../">台灣菜單</a></p>\n<h1>{YEAR} 年菜價格比較：{n} 家餐廳公布的菜單</h1>\n'
             f'<p class="meta">{cities}．照每家餐廳自己在{where_from(recs)}公布的菜單抄成文字，{day} 查證．除夕是 {EVE}</p>\n'
             f"<p>照這 {n} 家的菜單算：外帶 10 人份，排在正中間的每人約 {of(ta, 3):,} 元；5 到 6 人份每人約 {of(ta, 1):,} 元；"
-            f"在餐廳吃，10 個人一桌每人約 {of(di, 3):,} 元（服務費算進去）。人多的那一組，每人通常比較便宜。</p>\n")
+            f"在餐廳吃，10 個人一桌每人約 {of(di, 3):,} 元（店家有寫的服務費算進去）。人多的那一組，每人通常比較便宜。</p>\n")
     out += nc.picker(recs, "")
     rows = []
     for c, rs in here:
@@ -325,7 +341,7 @@ def hub(recs):
     out += '<h2 id="small-family">外帶：照人數看每人多少錢</h2>\n' + nc.by_people(ta, "", 10, "外帶")
     bare = sorted(s["price"] for _, s in every if takeaway(s) and not s["people"] and not sold_out(s))
     out += f"<p>另外 {len(bare)} 組外帶店家沒寫幾人份，{bare[0]:,} 到 {bare[-1]:,} 元，在各縣市那頁；訂之前先問幾個人吃。</p>\n"
-    out += "<h2>在餐廳吃：照人數看每人多少錢</h2>\n<p>有加服務費的，「每人約」已經加進去。</p>\n" + nc.by_people(di, "", 10, "內用")
+    out += "<h2>在餐廳吃：照人數看每人多少錢</h2>\n" + nc.CHARGED + nc.by_people(di, "", 10, "內用")
     dish = [(f"{link[r['slug']]}<br>{esc(it['name'])}", f"{it['price']:,}") for r, it in wall]
     out += (f"<h2>佛跳牆單點多少錢</h2>\n<p>{len({r['slug'] for r, _ in wall})} 家、{len(wall)} 道，排在正中間的 {middle([it['price'] for _, it in wall]):,} 元。份量各家不同，先看清楚幾人份。</p>\n"
             + table(("餐廳、品項", "價錢（新台幣）"), dish[:15]) + f"<details><summary>其他 {len(dish) - 15} 道，照價錢排</summary>\n"

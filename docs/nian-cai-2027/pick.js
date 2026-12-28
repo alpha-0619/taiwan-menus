@@ -10,8 +10,8 @@
       var shop = D.shops[s[0]];
       if ((city && shop[2] !== city) || (s[6] !== way && s[6] < 2) || (wall && !s[7]) || (green && !s[8])) return;
       if (!s[3]) { bare += 1; return; }
-      var k = Math.ceil(p / s[3]), cost = k * s[4];
-      if (!most || cost <= most) rows.push({ cost: cost, k: k, s: s, shop: shop });
+      var i = !way && s.length > 11 ? 11 : 4, k = Math.ceil(p / s[3]), cost = k * s[i];
+      if (!most || cost <= most) rows.push({ cost: cost, k: k, pct: s[i + 1], s: s, shop: shop });
     });
     rows.sort(function (a, b) { return a.cost - b.cost || a.k - b.k || a.s[0] - b.s[0]; });
     return { rows: rows, bare: bare };
@@ -33,7 +33,7 @@
       [(r.s[3] === 1 ? "每位計價" : (r.s[2] === r.s[3] ? r.s[3] : r.s[2] + "–" + r.s[3]) + " 人份"), r.s[6] === 2 ? "店家沒寫內用還是外帶，先問" : r.s[6] === 3 ? "內用、外帶都可以" : "", r.s[9], r.s[10]]
         .forEach(function (x) { if (x) { put("br", null, a); put("small", x, a); } });
       c.appendChild(document.createTextNode(n(r.cost) + " 元")); put("br", null, c);
-      put("small", (r.s[3] === 1 ? r.k + " 位" : r.k + " 組") + (r.s[5] ? "，含 " + r.s[5] + "% 服務費" : ""), c);
+      put("small", (r.s[3] === 1 ? r.k + " 位" : r.k + " 組") + (r.pct ? "，含 " + r.pct + "% 服務費" : ""), c);
       put("td", n(Math.floor((2 * r.cost + p) / (2 * p))) + " 元", tr);
     });
   }

@@ -7,7 +7,7 @@ The words are written by hand in data/newyear2027_guide/<slug>.txt; every price 
   @combo 四個人，單點 | 4 | dish; dish; 組:set x2 | a remark       an order of ours, with its total and the cost per person
   @say 大組比小組多 {=<組:大組（9 道）>-<組:小組（6 道）>} 元          {dish} a price, {=...} worked out from prices
 
-What stands for a price: a dish sold alone; 組:set, the price of a set; 全:set, that with the service charge; 單:set, its
+What stands for a price: a dish sold alone; 組:set, the price of a set; 全:set, that with the service charge (to eat in); 單:set, its
 dishes one by one; 常:dish, the price on the restaurant's ordinary menu; #10 after a set when two sets have one name (the
 one for 10 people); another-restaurant/ in front of any of them."""
 import re
@@ -50,7 +50,7 @@ def value(rec, recs, ref):
     how, _, name = ref.partition(":")
     if name and how in ("組", "全", "單"):
         s = sets_named(rec, name)
-        return s["price"] if how == "組" else ny.total(s) if how == "全" else ny.one_by_one(rec, s)
+        return s["price"] if how == "組" else ny.total(ny.had(s, True)) if how == "全" else ny.one_by_one(rec, s)
     if name and how == "常":
         got = {next(iter(it["prices"].values())) for g in rec["menu"]["sections"] for it in g["items"] if it["name_zh"] == name}
     else:
@@ -108,6 +108,7 @@ def cost_table(rec):
     sets = [s for s in rec["sets"] if not ny.sold_out(s) and s["people"] != "each"]
     if not sets or rec.get("closed"):
         return ""
+    sets = [x for s in sets for x in (({**ny.had(s, False), "how": "外帶"}, {**ny.had(s, True), "how": "內用"}) if "service_in" in s else (s,))]  # a row for each way
     rows = []
     for s in sets:
         few, many = s["people"] or (0, 0)

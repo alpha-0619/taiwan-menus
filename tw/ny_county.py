@@ -10,6 +10,7 @@ from tw.pages import GOAT, HOME, esc, foot_links, head
 
 BIG = ("台北", "新北", "基隆", "桃園", "台中", "台南", "高雄")  # cities whose districts all end in 區
 MANY, NONE = "不只一個地點", "店家沒寫哪一區"
+CHARGED = "<p>店家有寫要加服務費的，「每人約」已經加進去；沒寫的，訂的時候問一聲。</p>\n"
 BANDS = (("4 個人以下", 1, 4), ("5 到 6 個人", 5, 6), ("7 到 9 個人", 7, 9), ("10 個人", 10, 11), ("12 個人以上", 12, 999))
 CSS = (ny.CSS + " h3{font-size:1.05rem;margin:1.6em 0 .3em} section{border-top:1px solid var(--line)} details{margin:.5em 0}"
        " summary{cursor:pointer;color:var(--accent)} #pick{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;"
@@ -35,8 +36,8 @@ def band(s):
 
 
 def open_sets(recs, kind):
-    """Every set of a kind (ny.takeaway / ny.dine_in) that can still be ordered and says for how many people it is"""
-    return [(r, s) for r in recs if not r.get("closed") for s in r["sets"] if kind(s) and isinstance(s["people"], list) and not ny.sold_out(s)]
+    """Every set of a kind (ny.takeaway / eat_in) that can still be ordered and says for how many people it is, as it costs that way"""
+    return [(r, ny.had(s, kind is eat_in)) for r in recs if not r.get("closed") for s in r["sets"] if kind(s) and isinstance(s["people"], list) and not ny.sold_out(s)]
 
 
 def eat_in(s):
@@ -103,7 +104,8 @@ def picker(recs, base, city=""):
 def sets_json(recs):
     """What pick.js reads: [address, name, place] of every restaurant and, for every set that can still be ordered, [restaurant,
     name, fewest people, most people (0: the restaurant does not say), cost with the service charge, service charge in
-    percent, way(), 佛跳牆 in it, vegetarian, when, what the restaurant adds]."""
+    percent, way(), 佛跳牆 in it, vegetarian, when, what the restaurant adds]; then, for a set that costs more to eat in, the
+    cost and the charge to eat in."""
     shops, sets = [], []
     for r in recs:
         mine = [] if r.get("closed") else [s for s in r["sets"] if not ny.sold_out(s)]
@@ -112,7 +114,8 @@ def sets_json(recs):
         for s in mine:
             lo, hi = (1, 1) if s["people"] == "each" else s["people"] or (0, 0)
             sets.append([len(shops) - 1, s["name"], lo, hi, ny.total(s), s["service"], way(s),
-                         int(any("佛跳牆" in d for d in s["dishes"])), int(ny.vegetarian(s)), s["when"], s["status"]])
+                         int(any("佛跳牆" in d for d in s["dishes"])), int(ny.vegetarian(s)), s["when"], s["status"]]
+                        + ([ny.total(ny.had(s, True)), s["service_in"]] if "service_in" in s else []))
     return json.dumps({"shops": shops, "sets": sets}, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
@@ -128,8 +131,8 @@ PICK_JS = """(function () {
       var shop = D.shops[s[0]];
       if ((city && shop[2] !== city) || (s[6] !== way && s[6] < 2) || (wall && !s[7]) || (green && !s[8])) return;
       if (!s[3]) { bare += 1; return; }
-      var k = Math.ceil(p / s[3]), cost = k * s[4];
-      if (!most || cost <= most) rows.push({ cost: cost, k: k, s: s, shop: shop });
+      var i = !way && s.length > 11 ? 11 : 4, k = Math.ceil(p / s[3]), cost = k * s[i];
+      if (!most || cost <= most) rows.push({ cost: cost, k: k, pct: s[i + 1], s: s, shop: shop });
     });
     rows.sort(function (a, b) { return a.cost - b.cost || a.k - b.k || a.s[0] - b.s[0]; });
     return { rows: rows, bare: bare };
@@ -151,7 +154,7 @@ PICK_JS = """(function () {
       [(r.s[3] === 1 ? "每位計價" : (r.s[2] === r.s[3] ? r.s[3] : r.s[2] + "–" + r.s[3]) + " 人份"), r.s[6] === 2 ? "店家沒寫內用還是外帶，先問" : r.s[6] === 3 ? "內用、外帶都可以" : "", r.s[9], r.s[10]]
         .forEach(function (x) { if (x) { put("br", null, a); put("small", x, a); } });
       c.appendChild(document.createTextNode(n(r.cost) + " 元")); put("br", null, c);
-      put("small", (r.s[3] === 1 ? r.k + " 位" : r.k + " 組") + (r.s[5] ? "，含 " + r.s[5] + "% 服務費" : ""), c);
+      put("small", (r.s[3] === 1 ? r.k + " 位" : r.k + " 組") + (r.pct ? "，含 " + r.pct + "% 服務費" : ""), c);
       put("td", n(Math.floor((2 * r.cost + p) / (2 * p))) + " 元", tr);
     });
   }
@@ -183,7 +186,7 @@ def intro(city, recs, everyone):
     table10 = [x for x in di if band(x[1]) == 3]
     if len(table10) >= 3:
         r, s = cheapest(table10)[0]
-        out.append(f"在餐廳吃，10 個人一桌的有 {len(table10)} 組，服務費算進去，排在正中間的每人約 {ny.middle([ny.mid(x) for _, x in table10]):,} 元，"
+        out.append(f"在餐廳吃，10 個人一桌的有 {len(table10)} 組，店家有寫的服務費算進去，排在正中間的每人約 {ny.middle([ny.mid(x) for _, x in table10]):,} 元，"
                    f"最便宜的是{esc(r['name_zh'])}的{esc(s['name'])}，每人約 {ny.span(*ny.each(s))} 元。")
     late = sorted((day_of(r), r["slug"], r["name_zh"]) for r in recs if r.get("deadline") and not r.get("closed"))
     if late:
@@ -260,11 +263,11 @@ def county(city, recs, everyone):
         out += "<p><b>照地區看：</b>" + " · ".join(f'<a href="#area-{i}">{head_of(d)}（{len(groups[d])} 家）</a>' for i, d in enumerate(order, 1)) + "</p>\n"
     for rows, name, title in ((ta, "外帶", "外帶：照人數看每人多少錢"), (di, "內用", "在餐廳吃：照人數看每人多少錢")):
         if len(rows) > 3:
-            out += f"<h2>{title}</h2>\n" + ("<p>有加服務費的，「每人約」已經加進去。</p>\n" if name == "內用" and any(s["service"] for _, s in rows) else "") + by_people(rows, "../", 5, name)
+            out += f"<h2>{title}</h2>\n" + (CHARGED if name == "內用" and any(s["service"] for _, s in rows) else "") + by_people(rows, "../", 5, name)
     bare = unsized(recs)
     if len(bare) > 3:
         out += (f"<h2>店家沒寫幾人份的 {len(bare)} 組，照價錢排</h2>\n" + (f"<p>先列最便宜的 10 組，其他的在下面每一家裡。</p>\n" if len(bare) > 10 else "")
-                + ny.table(("餐廳、組合", "價錢", "幾樣菜"), [(a, f"{s['price']:,} 元" + (f"<br><small>另加 {s['service']}%</small>" if s["service"] else ""), f"{len(s['dishes'])} 樣")
+                + ny.table(("餐廳、組合", "價錢", "幾樣菜"), [(a, f"{s['price']:,} 元" + ny.extra(s), f"{len(s['dishes'])} 樣")
                                                       for (a, _, _), (_, s) in zip(rows_of(bare[:10], "../"), bare[:10])]))
     for i, d in enumerate(order, 1):
         if len(groups) > 1 and n > 4:
