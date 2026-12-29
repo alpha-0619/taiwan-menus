@@ -251,6 +251,11 @@ def source(rec):
     return kind(rec["posts"][0]["url"])
 
 
+def both(rec):
+    """a restaurant whose menus are on its own website and, some of them, in its Facebook posts too (桃花源, 2026-12-29)"""
+    return {kind(p["url"]) for p in rec["posts"]} == {"site", "post"}
+
+
 def said(rec):
     """'店家 2026-11-22 公布' for a Facebook post (the day it was posted); '店家網路商店 2026-12-17 讀' for a shop and
     '店家官網 2026-12-20 讀' for a website (the day we read it)"""
@@ -290,10 +295,10 @@ def shop(rec, recs, menu_page):
     same = sum(r["city"] == rec["city"] for r in recs) - 1
     return (head(f"{name} {YEAR} 年菜菜單價格：{lead}（店家公布，{day} 查證）| Menu Check",
                  f"{rec['city']}{name} {YEAR} 年菜：{lead}，每一組有哪些菜、幾人份、每人約多少錢、什麼時候取餐、怎麼訂。"
-                 f"照店家自己{ {'shop': '網路商店上的價錢', 'site': '官網公告的菜單', 'post': '在臉書公布的菜單'}[source(rec)] }抄成文字，{day} 查證。", ld, css=CSS)
+                 f"照店家自己{'在官網和臉書公布的菜單' if both(rec) else {'shop': '網路商店上的價錢', 'site': '官網公告的菜單', 'post': '在臉書公布的菜單'}[source(rec)]}抄成文字，{day} 查證。", ld, css=CSS)
             + f'<p class="meta"><a href="{HOME}">Menu Check</a> › <a href="../../">台灣菜單</a> › <a href="../">{YEAR} 年菜價格比較</a></p>\n'
             + f"<h1>{esc(name)} {YEAR} 年菜菜單與價格</h1>\n<p class=\"meta\">{info}</p>\n"
-            + f'<p class="meta">照店家自己{ {"shop": "網路商店上", "site": "官網上", "post": "在臉書"}[source(rec)] } {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
+            + f'<p class="meta">照店家自己{"在官網和臉書上" if both(rec) else {"shop": "網路商店上", "site": "官網上", "post": "在臉書"}[source(rec)]} {posts_text(rec)}抄成文字，{day} 查證．價錢、數量、還能不能訂，以店家為準</p>\n'
             + f"<p>{esc(summary(rec))}</p>\n<p><b>怎麼訂：</b>{esc(rec['order'])}</p>\n"
             + (f"<p><b>最晚訂購：</b>{esc(rec['deadline'])}</p>\n" if rec.get("deadline") else "")
             + (f"<p>{esc(rec['note'])}</p>\n" if rec.get("note") else "") + ny_guide.before(rec, recs) + body + ny_guide.after(rec, recs) + also + standing(rec, recs)
