@@ -6,7 +6,10 @@ note for that item (<span class="Note-Text">: 蛋奶素, (無咖啡因), 僅供�
 <h5 class="uppercase"> (早餐派對, 英國百年茶莊系列 ...). Both are marked before the text is taken so they cannot be
 mistaken for items. Price lines: 'M $90' / 'L $110' (drinks), '$75' (food), '$80/單片' (pastries), '$ $50',
 '$85/單片 (限定門市販售)', and the page's own typo '$$65/單個'. Page notes start with '．' or name where the meat is from.
-Left out on purpose: 濾掛／浸泡咖啡系列 (boxed retail coffee), 會議型糕點 (catering, no prices), 商品 (merchandise).
+Which categories there are, and their names, is read from the official product page each time (2027-01-01): a fixed list
+made every run fail from 2026-12-30, when Louisa took 'La Merenda食光點心' off, and the page kept the prices from before the
+rise of that same day. Left out on purpose: 濾掛／浸泡咖啡系列 (boxed retail coffee), 會議型糕點 (catering, no prices),
+商品 (merchandise).
 Checked 2026-10-23 in a browser: 燕麥拿鐵(冰) M $90 / L $110 on 經典義式咖啡.
 """
 import re
@@ -16,9 +19,9 @@ from tw.text import page_text
 SLUG = "louisa"
 NAME = "路易莎咖啡"
 URL = "https://www.louisacoffee.co/products"
-CATEGORIES = [(8, "經典義式咖啡"), (10, "精品咖啡"), (11, "嚴選在地小農牧場系列"), (12, "茶與其他飲品"),
-              (17, "享瘦低醣新食感"), (13, "輕食"), (14, "軟歐藏心貝果"), (6, "糕點"), (20, "La Merenda食光點心")]
-URLS = [f"https://www.louisacoffee.co/products_list/{cid}" for cid, _ in CATEGORIES]
+ORDER = [8, 10, 11, 12, 17, 13, 14, 6]  # the order on our page; a category that is new on the official list comes last
+LEFT_OUT = [18, 15, 19]
+MENU_LINK = re.compile(r'<a[^>]*href="(https://www\.louisacoffee\.co/products_list/(\d+))"[^>]*>(.*?)</a>', re.S)
 LIST = "價格"
 NOTE, SUB = "＃備註：", "＃小標："
 
@@ -26,9 +29,22 @@ CJK = re.compile(r"[一-鿿]")
 SIZE = re.compile(r"^[ML]$")
 DOLLAR = re.compile(r"^\$$")
 # 'M $90', '$ $50', '$$65/單個', '$80/單片', '$35 / 原味', '$75', '$85/單片 (限定門市販售)'
-PRICE = re.compile(r"^(?:([ML])\s+)?(?:\$\s+)?\$+\s?(\d{2,4})(?:\s*/\s*([^\s(（]+))?\s*(?:[（(]([^)）]*)[)）])?$")
+PRICE = re.compile(r"^(?:([ML])\s+)?(?:\$\s+)?\$+\s?(\d{1,4})(?:\s*/\s*([^\s(（]+))?\s*(?:[（(]([^)）]*)[)）])?$")
 VARIANT = re.compile(r"^\$([^\d$\s][^\d]*[一-鿿][^\d]*)$")  # '$培根蔬食／三杯杏鮑菇': flavours above the price
 ORIGIN = re.compile(r"產地[:：]")
+
+
+def categories(raw):
+    """[(official url, name)] from the links on the official product page, without the categories left out on purpose."""
+    found = {}
+    for url, cid, name in MENU_LINK.findall(raw.decode("utf-8", "replace")):
+        name = page_text(name.encode()).replace("\n", " ").strip()
+        if name:
+            found.setdefault(int(cid), (url, name))
+    if not set(found) & set(ORDER):
+        raise ValueError("no menu categories on the official product page: it did not load or changed shape")
+    rank = {cid: n for n, cid in enumerate(ORDER)}
+    return [found[cid] for cid in sorted(found, key=lambda c: (rank.get(c, len(rank)), c)) if cid not in LEFT_OUT]
 
 
 def _sub_heading(m):
@@ -126,14 +142,16 @@ def parse_page(text, category, url):
 
 
 def parse(raws):
-    """{official url: page bytes} -> (record without dates, combined page text)."""
+    """{official url: page bytes}, the product page first -> (record without dates, combined page text)."""
     sections, notes, texts, unpriced = [], [], [], []
-    for (cid, category), url in zip(CATEGORIES, URLS):
+    for url, category in categories(raws[URL]):
         text = marked_text(raws[url])
         texts.append(f"=== {url}\n{text}")
         secs, page_notes, page_unpriced = parse_page(text, category, url)
-        if not secs:
-            raise ValueError(f"no priced items on {url}")
+        said = int(re.search(r"總共有\s*(\d+)\s*項產品", text).group(1))
+        read = sum(len(s["items"]) for s in secs) + len(page_unpriced)
+        if not secs or read < said:  # the page's own count can be too low (2 for 5 bagels until 2026-12-29)
+            raise ValueError(f"{url} says {said} items, {read} were read")
         sections += secs
         notes += [n for n in page_notes if n not in notes]
         unpriced += page_unpriced

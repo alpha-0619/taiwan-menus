@@ -67,15 +67,22 @@ def fill(rec, text):
     return re.sub(r"\{([^{}]+)\}", one, text)
 
 
+def shown(ref, name):
+    """A dish in an order: 'section»dish' reads section（dish）, and a drink loses the （冰 / 熱） the shop prints behind it."""
+    sec = ref.rpartition("»")[0]
+    return f"{sec}（{name}）" if sec else re.sub(r"\s*（冰 / 熱）$", "", name)
+
+
 def order(rec, line):
     """One worked-out order: who, how many, [(dish, size, how many of it)], the total with the service charge, a remark."""
     who, n, what, *note = [x.strip() for x in line.split("|")]
-    rows, plain, served, pct = [], 0, 0, 0
+    rows, words, plain, served, pct = [], [], 0, 0, 0
     for part in what.split(";"):
         m = re.fullmatch(r"(.+?)(?: x(\d+))?", part.strip())
         name, size, price, p = find(rec, m.group(1))
         k = int(m.group(2) or 1)
         rows.append((name, size, k))
+        words.append((shown(m.group(1), name), size, k))
         if p:
             served, pct = served + price * k, p
         else:
@@ -86,7 +93,7 @@ def order(rec, line):
         by = {it["name_zh"]: it["prices_by_list"] for s in rec["sections"] for it in s["items"]}
         there = [(l, sum(by[a][l][b] * k for a, b, k in rows)) for l in lists[1:] if all(b in by[a].get(l, {}) for a, b, k in rows)]
         note = [f"{lists[0]}的價錢" + "".join(f"，{l} {v:,} 元" for l, v in there) + ("；" + note[0] if note else "")]
-    return {"who": who, "n": (int(lo), int(hi or lo)), "rows": rows, "total": plain + (with_service(served, pct) if served else 0),
+    return {"who": who, "n": (int(lo), int(hi or lo)), "rows": words, "total": plain + (with_service(served, pct) if served else 0),
             "served": bool(served), "note": fill(rec, note[0]) if note else ""}
 
 

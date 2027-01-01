@@ -170,14 +170,14 @@ chun-mei-ice | 豆漿（有糖／無糖，杯裝） | 杯裝
 zhou-jia-steamed-dumplings | 古早味紅茶
 gong-zheng-bao-zi | 紅茶
 kebuke | 熟成紅茶:大 | 大杯，北部價
-louisa | 錫蘭紅茶(冰) | L 杯
+louisa | 錫蘭紅茶（冰 / 熱） | L 杯
 @kind 奶茶
 kebuke | 熟成奶茶:中 | 中杯，北部價
-louisa | 精選英式奶茶(冰):M | M 杯
+louisa | 精選英式奶茶（冰 / 熱）:M | M 杯
 @kind 鮮奶茶
 gong-zheng-bao-zi | 鮮奶茶
 kebuke | 熟成歐蕾:大 | 大杯，北部價
-louisa | 伯爵鮮奶茶:L | L 杯
+louisa | 泰勒伯爵鮮奶茶（冰 / 熱）:L | L 杯
 @kind 糖醋排骨
 hao-ji-dan-zai-noodles | 糖醋排骨
 jiabon-taiwanese-table | 糖醋排骨:小 | 小份

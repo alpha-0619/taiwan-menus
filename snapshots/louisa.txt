@@ -4,7 +4,7 @@
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -14,157 +14,81 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 30 項產品
+總共有 15 項產品
 ＃小標：
-抹茶風味拿鐵 (熱)
-Matcha Latte
-M $95
-L $115
+美式黑咖啡 （冰 / 熱）
+Americano
+M $65
+L $80
 ＃備註：
-燕麥拿鐵(冰)
-Coffee Oat Latte
-M $90
-L $110
-＃備註：
-燕麥拿鐵(熱)
-Coffee Oat Latte
-M $90
-L $110
-＃備註：
-抹茶風味拿鐵 (冰)
-Matcha Latte
-M $95
-L $115
-＃備註：
-生椰美式(冰)
-Coconut Americano
-M $75
-＃備註：
-生椰拿鐵(冰)
-Coconut Latte
+咖啡拿鐵（冰 / 熱）
+Coffee Latte
 M $85
+L $105
 ＃備註：
-咖啡拿鐵 (冰)
-Coffee Latte
+生椰美式（冰）
+Coconut Americano
 M $80
-L $100
 ＃備註：
-咖啡拿鐵 (熱)
-Coffee Latte
-M $80
-L $100
+生椰拿鐵（冰）
+Coconut Latte
+M $90
 ＃備註：
-卡布奇諾 (冰)
+路易莎特調咖啡（冰 / 熱）
+Louisa Special
+M $75
+L $95
+＃備註：
+卡布奇諾 （冰 / 熱）
 Cappuccino
-M $80
-L $100
+M $85
+L $105
 ＃備註：
-卡布奇諾 (熱)
-Cappuccino
-M $80
-L $100
-＃備註：
-焦糖風味拿鐵 (冰)
-Flavored Coffee / Caramel
-M $90
-L $110
-＃備註：
-焦糖風味拿鐵 (熱)
-Flavored Coffee / Caramel
-M $90
-L $110
-＃備註：
-焦糖瑪奇朵 (熱)
+焦糖瑪奇朵（冰 / 熱）
 Caramel Macchiato
-M $90
-L $110
+M $95
+L $115
 ＃備註：
-焦糖瑪奇朵 (冰)
-Caramel Macchiato
-M $90
-L $110
+焦糖風味拿鐵（冰 / 熱）
+Flavored Coffee / Caramel
+M $95
+L $115
 ＃備註：
-榛果風味拿鐵 (冰)
+榛果風味拿鐵（冰 / 熱）
 Flavored Coffee / Hazelnut
-M $90
-L $110
-＃備註：
-榛果風味拿鐵 (熱)
-Flavored Coffee / Hazelnut
-M $90
-L $110
-＃備註：
-香草風味拿鐵 (冰)
-Flavored Coffee / Vanilla
-M $90
-L $110
+M $95
+L $115
 ＃備註：
 香草風味拿鐵 (熱)
 Flavored Coffee / Vanilla
-M $90
-L $110
+M $95
+L $115
 ＃備註：
-橘皮風味拿鐵 (冰)
-Flavored Coffee / Orange Peel
-M $90
-L $110
-＃備註：
-橘皮風味拿鐵 (熱)
-Flavored Coffee / Orange Peel
-M $90
-L $110
-＃備註：
-黑糖風味拿鐵 (冰)
+黑糖風味拿鐵（冰 / 熱）
 Flavored Coffee / Brown Sugar
-M $90
-L $110
+M $95
+L $115
 ＃備註：
-黑糖風味拿鐵 (熱)
-Flavored Coffee / Brown Sugar
-M $90
-L $110
-＃備註：
-義式摩卡 (冰)
-Mochacino
-M $90
-L $110
-＃備註：
-義式摩卡 (熱)
-Mochacino
-M $90
-L $110
-＃備註：
-鴛鴦咖啡 (冰)
+鴛鴦咖啡（冰 / 熱）
 Milk Tea Coffee
-M $70
-L $90
+M $75
+L $95
 ＃備註：
-鴛鴦咖啡 (熱)
-Milk Tea Coffee
-M $70
-L $90
+義式摩卡（冰 / 熱）
+Mochacino
+M $95
+L $115
 ＃備註：
-路易莎特調咖啡 (冰)
-Louisa Special
-M $70
-L $90
+抹茶拿鐵（冰 / 熱）
+Matcha Latte
+M $100
+L $120
 ＃備註：
-路易莎特調咖啡 (熱)
-Louisa Special
-M $70
-L $90
-＃備註：
-美式黑咖啡 (冰)
-Americano
-M $60
-L $75
-＃備註：
-美式黑咖啡 (熱)
-Americano
-M $60
-L $75
+燕麥拿鐵（冰 / 熱）
+Coffee Oat Latte
+M $95
+L $115
 ＃備註：
 ．刊載之商品僅供參考，實際商品販售以各門市為主。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
@@ -174,7 +98,7 @@ L $75
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -184,98 +108,51 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 21 項產品
+總共有 10 項產品
 ＃小標：
-莊園級美式 (冰)
+莊園級美式（冰 / 熱）
 Specialty Americano
-M $70
-L $90
-＃備註：莊園濃縮系列
-莊園級美式 (熱)
-Specialty Americano
-M $70
-L $90
-＃備註：莊園濃縮系列
-莊園級拿鐵 (冰)
-Specialty Coffee Latte
-M $90
-L $110
-＃備註：莊園濃縮系列
-莊園級拿鐵 (熱)
-Specialty Coffee Latte
-M $90
-L $110
-＃備註：莊園濃縮系列
-特濃小卡布 (4oz)
-Piccolo (4oz)
-M $70
-＃備註：莊園濃縮系列 / 僅供內用熱飲
-澳洲小拿鐵 (8oz)
-Flat White (8oz)
 M $75
+L $95
+＃備註：莊園濃縮系列
+莊園級拿鐵（冰 / 熱）
+Specialty Coffee Latte
+M $95
+L $115
+＃備註：莊園濃縮系列
+澳洲小拿鐵8oz（熱）
+Flat White (8oz)
+M $80
 ＃備註：莊園濃縮系列 / 僅供熱飲
+特濃小卡布 4oz（熱）
+Piccolo (4oz)
+M $75
+＃備註：莊園濃縮系列 / 僅供內用熱飲
 義式濃縮
 Espresso
-M $65
+M $70
 ＃備註：莊園濃縮系列 / 僅供內用熱飲
-完美日曬耶加雪菲 G1 (冰)
-Yirgacheffe G1 Natural
-M $110
-＃備註：典藏手沖咖啡
-完美日曬耶加雪菲 G1 (熱)
-Yirgacheffe G1 Natural
-M $110
-＃備註：典藏手沖咖啡
-黃金曼特寧 G1 (三次手選) (冰)
+黃金曼特寧 G1 (三次手選) （冰 / 熱）
 Golden Mandheling G1(TP)
+M $120
+＃備註：典藏手沖咖啡
+完美日曬耶加雪菲 G1（冰 / 熱）
+Yirgacheffe G1 Natural
 M $115
 ＃備註：典藏手沖咖啡
-黃金曼特寧 G1 (三次手選) (熱)
-Golden Mandheling G1(TP)
-M $115
-＃備註：典藏手沖咖啡
-水洗耶加雪菲 科契爾 G1 (冰)
+水洗耶加雪菲 科契爾 G1（冰 / 熱）
 Yirgacheffe Kochere G1
-M $95
+M $100
 ＃備註：典藏手沖咖啡
-水洗耶加雪菲 科契爾 G1 (熱)
-Yirgacheffe Kochere G1
-M $95
-＃備註：典藏手沖咖啡
-肯亞 精選小農 (冰)
-Kenya Small holders
-M $95
-＃備註：典藏手沖精品
-肯亞 精選小農 (熱)
-Kenya Small holders
-M $95
-＃備註：典藏手沖精品
-哥倫比亞 薇拉 (冰)
-Colombia Huila
-M $95
-＃備註：典藏手沖咖啡
-哥倫比亞 薇拉 (熱)
-Colombia Huila
-M $95
-＃備註：典藏手沖咖啡
-曼巴 (冰)
+曼巴 （冰 / 熱）
 Mandheling / Brazil blend
-M $95
+M $100
 ＃備註：典藏手沖咖啡
-曼巴 (熱)
-Mandheling / Brazil blend
-M $95
-＃備註：典藏手沖咖啡
-莊園老饕深焙 (冰)
-Choice Blended(Dark)
-M $95
-＃備註：典藏手沖咖啡
-莊園老饕深焙 (熱)
-Choice Blended(Dark)
-M $95
-＃備註：典藏手沖咖啡
+肯亞 精選小農 （冰 / 熱）
+Kenya Small holders
+M $100
+＃備註：典藏手沖精品
 ．刊載之商品僅供參考，實際商品販售以各門市為主。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
 === https://www.louisacoffee.co/products_list/11
@@ -284,7 +161,7 @@ M $95
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -294,53 +171,25 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 10 項產品
+總共有 4 項產品
 ＃小標：
-小農經典拿鐵 (冰)
-Farmer's Choice Light Latte
-M $90
-L $110
-＃備註：
-小農經典拿鐵 (熱)
-Farmer's Choice Light Latte
-M $90
-L $110
-＃備註：
-小農輕奶拿鐵 (冰)
+小農雪點鮮奶茶（冰 / 熱）
 Farmer's Choice Tea Latte
-M $80
-L $100
-＃備註：
-小農輕奶拿鐵 (熱)
-Farmer's Choice Tea Latte
-M $80
-L $100
-＃備註：
-小農雪點鮮奶茶 (冰)
-Farmer's Choice Tea Latte
-M $70
+M $75
 ＃備註：(含黑糖)
-小農雪點鮮奶茶 (熱)
-Farmer's Choice Tea Latte
+小農經典拿鐵 （冰 / 熱）
+Farmer's Choice Light Latte
+M $95
+L $115
+＃備註：
+風味小農鮮奶（冰 / 熱）
+Farmer's Choice Flavored Milk / Original
 M $70
-＃備註：(含黑糖)
-黑糖風味小農鮮奶 (冰)
+＃備註：
+黑糖風味小農鮮奶（冰 / 熱）
 Farmer's Choice Flavored Milk / Brown Sugar
-M $65
-＃備註：
-黑糖風味小農鮮奶 (熱)
-Farmer's Choice Flavored Milk / Brown Sugar
-M $65
-＃備註：
-風味小農鮮奶 (冰)
-Farmer's Choice Flavored Milk / Original
-M $65
-＃備註：
-風味小農鮮奶 (熱)
-Farmer's Choice Flavored Milk / Original
-M $65
+M $70
 ＃備註：
 ．刊載之商品僅供參考，實際商品販售以各門市為主。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
@@ -350,7 +199,7 @@ M $65
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -360,216 +209,128 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 49 項產品
+總共有 28 項產品
 ＃小標：英國百年茶莊系列
-伯爵鮮奶茶
-Earl Grey Tea Latte
-M $65
-L $80
+精選英式紅茶（冰 / 熱）
+English Black Tea
+M $55
 ＃備註：
-伯爵紅茶
+精選英式奶茶（冰 / 熱）
+English Black Milk Tea
+M $65
+L $75
+＃備註：
+精選英式紅茶拿鐵（冰 / 熱）
+English Black Tea Latte
+M $70
+L $85
+＃備註：
+黑糖雪點奶茶（冰 / 熱）
+Brown Sugar Milk Tea
+M $65
+＃備註：
+泰勒伯爵紅茶（冰 / 熱）
 Earl Grey Tea
-M $50
+M $55
 ＃備註：
-精選英式紅茶(冰)
-English Black Tea
-M $50
+泰勒伯爵鮮奶茶（冰 / 熱）
+Earl Grey Tea Latte
+M $70
+L $85
 ＃備註：
-精選英式紅茶(熱)
-English Black Tea
-M $50
-＃備註：
-精選英式奶茶(冰)
-English Black Milk Tea
-M $60
-L $70
-＃備註：
-精選英式奶茶(熱)
-English Black Milk Tea
-M $60
-L $70
-＃備註：
-精選英式紅茶拿鐵(冰)
-English Black Tea Latte
-M $65
-L $80
-＃備註：
-精選英式紅茶拿鐵(熱)
-English Black Tea Latte
-M $65
-L $80
-＃備註：
-黑糖雪點奶茶(冰)
-Brown Sugar Milk Tea
-M $60
-＃備註：
-黑糖雪點奶茶(熱)
-Brown Sugar Milk Tea
-M $60
-＃備註：
-＃小標：世界知名茶飲系列
-南非國寶青檸茶(冰)
-Lime & Rooibos Tea
-M $50
-＃備註：(無咖啡因)
-南非國寶青檸茶(熱)
-Lime & Rooibos Tea
-M $50
-＃備註：(無咖啡因)
-紅蜜鮮奶茶(冰)
-Honey & Rooibos Latte
-M $65
-＃備註：(無咖啡因)
-紅蜜鮮奶茶(熱)
-Honey & Rooibos Latte
-M $65
-＃備註：(無咖啡因)
-泰式鮮奶茶(冰)
+＃小標：世界茶飲系列
+泰式鮮奶茶（冰 / 熱）
 Thai Tea Latte
-M $65
+M $70
 ＃備註：
-泰式鮮奶茶(熱)
-Thai Tea Latte
-M $65
-＃備註：
-大臣賞 焙茶鮮奶茶 (冰)
-Hojicha Latte
+100%一番抹茶鮮奶茶（冰 / 熱）
+First Flush Matcha Latte
 M $80
 ＃備註：
-大臣賞 焙茶鮮奶茶 (熱)
-Hojicha Latte
-M $80
-＃備註：
-100%一番抹茶鮮奶茶 (冰)
-First Flush Matcha Latte
-M $75
-＃備註：
-100%一番抹茶鮮奶茶 (熱)
-First Flush Matcha Latte
-M $75
-＃備註：
-＃小標：嚴選經典風味茶系列
-錫蘭紅茶(冰)
+南非國寶青檸茶（冰 / 熱）
+Lime & Rooibos Tea
+M $55
+＃備註：(無咖啡因)
+紅蜜鮮奶茶（冰 / 熱）
+Honey & Rooibos Latte
+M $70
+＃備註：(無咖啡因)
+＃小標：經典風味茶系列
+錫蘭紅茶（冰 / 熱）
 Ceylon Black Tea
-L $45
+L $50
 ＃備註：
-錫蘭紅茶(熱)
-Ceylon Black Tea
-L $45
-＃備註：
-薰香綠茶(冰)
+薰香綠茶（冰 / 熱）
 Green Tea
-L $45
+L $50
 ＃備註：
-薰香綠茶(熱)
-Green Tea
-L $45
+四季翠玉青茶（冰 / 熱）
+Turquoise tea
+L $55
 ＃備註：
-經典水果茶(冰)
+蕎麥茶
+Buckwheat tea
+L $55
+＃備註：(無咖啡因)
+太妃糖風味紅茶（冰）
+Toffee Black Tea
+L $60
+＃備註：
+經典水果茶（冰）
 Classic Fruit Tea
-L $65
+L $70
 ＃備註：
-經典水果茶(熱)
-Classic Fruit Tea
-L $65
-＃備註：
-柳橙鮮果風味綠茶(冰)
+柳橙鮮果風味綠茶（冰）
 Orange Green Tea
-L $65
+L $70
 ＃備註：
-檸檬鮮果風味綠茶(冰)
+檸檬鮮果風味綠茶（冰）
 Lemon Green Tea
-L $65
+L $70
 ＃備註：
-百香鮮果風味綠茶(冰)
-Granadilla Green Tea
-L $65
-＃備註：
-芒果鮮果風味綠茶(冰)
+芒果鮮果風味綠茶（冰）
 Mango Green Tea
-L $65
-＃備註：
-太妃糖風味紅茶(冰)
-Toffee Black Tea
-L $55
-＃備註：
-太妃糖風味紅茶(熱)
-Toffee Black Tea
-L $55
-＃備註：
-貴妃荔枝風味紅茶(冰)
-Litchi Black Tea
-L $55
-＃備註：
-貴妃荔枝風味紅茶(熱)
-Litchi Black Tea
-L $55
-＃備註：
-四季翠玉青茶(冰)
-Turquoise tea
-L $50
-＃備註：
-四季翠玉青茶(熱)
-Turquoise tea
-L $50
+L $70
 ＃備註：
 ＃小標：冰沙系列
+100%一番抹茶鮮奶冰沙
+First Flush Matcha Latte Frappe
+M $85
+＃備註：
 英國百年茶莊紅茶冰沙
 British Tea Frappe
-M $65
+M $70
 ＃備註：
 義式巧克力冰沙
 Chocolate Frappe
-M $75
+M $80
 ＃備註：
 拿鐵咖啡冰沙
 Coffee Latte Frappe
-L $90
+L $95
 ＃備註：
 摩卡咖啡冰沙
 Mochaccino Frappe
-L $95
-＃備註：
-大臣賞 焙茶鮮奶冰沙
-Hojicha Latte Frappe
-M $80
-＃備註：
-100%一番抹茶鮮奶冰沙
-First Flush Matcha Latte Frappe
-M $80
+L $100
 ＃備註：
 ＃小標：其他風味飲品
-愛丁堡女王紅茶 (冰)
-Ceylon & Apple Tea
-L $60
-＃備註：
-愛丁堡女王紅茶 (熱)
-Ceylon & Apple Tea
-L $60
-＃備註：
-義式巧克力(冰)
-Chocolate
-M $70
-L $85
-＃備註：
-義式巧克力(熱)
-Chocolate
-M $70
-L $85
-＃備註：
-水蜜桃蘋果風味茶 (冰)
-Peach & Apple Tea
-M $65
-＃備註：(無咖啡因)
-水蜜桃蘋果風味茶 (熱)
-Peach & Apple Tea
-L $65
-＃備註：(無咖啡因)
-西西里咖啡
+西西里咖啡（冰 ）
 Espresso Romano
+M $80
+＃備註：
+愛丁堡女王紅茶（冰 / 熱）
+Ceylon & Apple Tea
+L $65
+＃備註：
+水蜜桃蘋果風味茶（冰 / 熱）
+Peach & Apple Tea
+M $70
+＃備註：(無咖啡因)
+義式巧克力（冰 / 熱）
+Chocolate
 M $75
+L $90
 ＃備註：
 ．刊載之商品僅供參考，商品以實品為準。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
@@ -579,7 +340,7 @@ M $75
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -589,73 +350,87 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 12 項產品
+總共有 15 項產品
 豬肉產地：巴拉圭、丹麥、加拿大
 牛肉產地：美國
 ＃小標：活力新食感系列
 打拋好好豬
 Thai Basil Minced Pork
 $
-$120
+$125
 ＃備註：
 打拋雞好好
 Thai Basil Minced Chicken
 $
-$120
+$125
 ＃備註：
 味噌真好豬
 Miso Pork
 $
-$120
+$125
 ＃備註：
 雞胸好好吃
 Rosemary Chicken Breast
 $
-$135
-＃備註：
-薑薑好燒肉
-Ginger Pork
-$
-$135
+$140
 ＃備註：
 照燒好吃雞
 Teriyaki Chicken Leg
 $
-$135
+$140
 ＃備註：
 雞腿好棒棒
 Braised Chicken Leg
 $
-$135
+$140
 ＃備註：
-照燒魚兒游
-Teriyaki Fish
+薑薑好燒肉
+Ginger Pork
 $
 $140
+＃備註：
+椒麻益活雞
+Spicy Holy Chicken
+$
+$150
 ＃備註：
 鮭魚游兒游
 Grilled Salmon
 $
-$170
+$175
 ＃備註：
 菜多好元氣
 Boiled Vegetables
 $
-$110
+$115
 ＃備註：
 ＃小標：路易莎美味經典
+川味牛肉燴飯
+Sichuan-Style Beef Stewed Rice
+$
+$145
+＃備註：牛肉產地：澳洲、美國、巴拉圭
+松露奶醬培根義大利麵
+Truffle Cream Bacon Pasta
+$
+$135
+＃備註：豬肉產地：丹麥、加拿大、台灣
+波隆那肉醬燻雞義大利麵
+Smoked Chicken Bolognese Pasta
+$
+$135
+＃備註：
 菠菜奶油千層麵
 Creamy Spinach Lasagna
 $
-$140
+$145
 ＃備註：(植物五辛素)
 義式肉醬千層麵
 Lasagna Bolognese
 $
-$140
-＃備註：
+$145
+＃備註：豬肉產地：丹麥、加拿大、台灣
 ．限定門市販售，販售時間、數量依門市實際供應為準。
 ．刊載之商品僅供參考，商品以實品為準。
 ．經調理非原塊肉僅供熱食。
@@ -667,7 +442,7 @@ $140
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -677,250 +452,99 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 86 項產品
+總共有 71 項產品
 豬肉產地：加拿大、西班牙、台灣、丹麥；牛肉產地：巴拉圭、澳洲
 ＃小標：早餐派對
-法式花生巧克力吐司
+蜂蜜麻糬磚壓
 New
-Peanut Butter & Hazelnut Chocolate French Toast
-$75
-＃備註：蛋奶素
-鮪魚歐姆蛋堡
-New
-Tuna, Omelette & Cheese Burger
-$75
-＃備註：
-火腿蛋鬆餅堡
-New
-Ham & Egg Pancake
+Honey & Mochi Wrapanini
 $80
-＃備註：
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
+鮪魚歐姆蛋鬆餅堡
+New
+Tuna, Omelette & Cheese Pancake
+$80
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
+火腿起司瑪芬堡
+New
+Ham , Cheese & Egg English Muffin
+$85
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
 麥香火腿玉米蛋磚壓
 New
 Ham, Corn & Omelette Wrapanini
-$85
-＃備註：
+$90
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
 法式培根蔬菜三明治
 New
 Bacon & Vegetable French Toast
-$90
-＃備註：
-麥香青醬燻雞磚壓
+$95
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
+麥香打拋豬磚壓
 New
-Smoked Chicken with Pesto Wrapanini
-$90
-＃備註：
-＃小標：義式磚壓三明治
-青醬野菇磚壓
-Mushroom With Pesto
-$65
-＃備註：奶素
-火腿起司
-Ham & Cheese
-$65
-＃備註：
-鮪魚玉米
-Tuna & Corn
-$70
-＃備註：
-培根起司蛋
-Bacon, Egg & Cheese
-$70
-＃備註：
-薑汁燒肉
-Ginger Roasted Pork
-$85
-＃備註：
-墨西哥辣椒豬肉
-Jalapeño Pork
-$80
-＃備註：
-墨西哥辣椒牛肉
-Jalapeño Beef
-$90
-＃備註：
-法式紅酒牛肉
-Beef Bourguignon
-$90
-＃備註：
-＃小標：經典植物肉排系列
-經典植物肉排風味吐司磚壓
-wrapanini
-$70
-＃備註：奶素
-植物肉排麥香三明治
-Whole Wheat Sandwich
-$70
-＃備註：全素
-植物肉排瑪芬堡
-English Muffin
-$75
-＃備註：奶素
-植物肉排炊米堡
-Rice Burger
-$80
-＃備註：全素
-植物肉排風味三明治
-Flavored Sandwich
-$75
-＃備註：全素
-植物肉排貝果
-Bagel
-$80
-＃備註：全素
-＃小標：法式吐司系列
-榛果可可
-Hazelnut Cocoa
-$59
-＃備註：蛋奶素
-脆粒花生
-Peanut Butter
-$59
-＃備註：蛋奶素
-藍莓
-Blueberry
-$59
-＃備註：蛋奶素
-草莓
-Strawberry
-$59
-＃備註：蛋奶素
-蜂蜜
-Honey
-$59
-＃備註：
-火腿
-Ham
-$72
-＃備註：
-鮪魚
-Tuna
-$72
-＃備註：
-蔬菜
-Vegetables
-$72
-＃備註：蛋奶素
-燻雞
-Smoked Chicken
-$82
-＃備註：
-烤腿排
-Quarter BBQ
-$86
-＃備註：
-義式里肌豬
-Italian Pork Loin
-$82
-＃備註：
-＃小標：瑪芬堡
-豬肉起司瑪芬堡
-Pork & Cheese
-$65
-＃備註：
-豬肉瑪芬堡加蛋
-Pork, Egg & Cheese
-$75
-＃備註：
-雙層豬肉瑪芬堡
-Double Pork & Cheese
-$89
-＃備註：
-雙層豬肉瑪芬堡加蛋
-Double Pork, Egg & Cheese
-$99
-＃備註：
-＃小標：蛋堡系列
-起司蛋堡
-Cheese with Peanut Butter
-$60
-＃備註：蛋奶素/含花生醬
-火腿起司
-Ham & Cheese with Peanut Butter
-$65
-＃備註：含花生醬
-培根起司
-Bacon & Cheese with Peanut Butter
-$70
-＃備註：含花生醬
-＃小標：甜磚壓
-蜂蜜
-Honey
-$55
-＃備註：
-藍莓
-Blueberry
-$55
-＃備註：全素
-草莓
-Strawberry
-$55
-＃備註：全素
-榛果可可
-Hazelnut Cocoa
-$55
-＃備註：奶素
-脆粒花生
-Peanut Butter
-$55
-＃備註：全素
-(加一份麻糬)
-add Mochi
-$15
-＃備註：
+Pad Krapow Moo Wrapanini
+$95
+＃備註：餐點皆附中杯錫蘭紅茶 / 薰香綠茶 Meals include Louisa Black Tea (M) or Louisa Green Tea (M).
 ＃小標：麥香三明治
 火腿
 Ham
-$60
+$65
 ＃備註：
 蔬菜
 Vegetables
-$60
-＃備註：全素
+$65
+＃備註：全素 Pure Vegetarian
 鮪魚
 Tuna
-$60
+$65
 ＃備註：
 燻雞
 Smoked chicken
-$70
-＃備註：
-烤腿排
-Quarter BBQ
-$74
+$75
 ＃備註：
 義式里肌豬
 Italian Pork Loin
-$70
+$75
 ＃備註：
+烤腿排
+Quarter BBQ
+$80
+＃備註：
+植物肉排
+Vegetarian Meat
+$75
+＃備註：全素 Pure Vegetarian
 ＃小標：風味三明治
 火腿
 Ham
-$65
+$70
 ＃備註：
 蔬菜
 Vegetables
-$65
-＃備註：全素
+$70
+＃備註：全素 Pure Vegetarian
 鮪魚
 Tuna
-$65
+$70
 ＃備註：
 燻雞
 Smoked Chicken
-$75
-＃備註：
-烤腿排
-Quarter BBQ
-$79
+$80
 ＃備註：
 義式里肌豬
 Italian Pork Loin
-$75
+$80
 ＃備註：
-＃小標：貝果系列
+烤腿排
+Quarter BBQ
+$85
+＃備註：
+植物肉排
+Vegetarian Meat
+$80
+＃備註：全素 Pure Vegetarian
+＃小標：法式吐司
 火腿
 Ham
 $75
@@ -928,7 +552,7 @@ $75
 蔬菜
 Vegetables
 $75
-＃備註：全素
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
 鮪魚
 Tuna
 $75
@@ -943,107 +567,199 @@ $85
 ＃備註：
 烤腿排
 Quarter BBQ
-$89
+$90
 ＃備註：
-蜂蜜
-Honey
-$59
+植物肉排
+Vegetarian Meat
+$85
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+＃小標：貝果
+火腿
+Ham
+$80
 ＃備註：
-草莓
-Strawberry
-$59
-＃備註：全素
-藍莓
-Blueberry
-$59
-＃備註：全素
-榛果可可
-Hazelnut Cocoa
-$59
-＃備註：奶素
-脆粒花生
-Peanut Butter
-$59
-＃備註：全素
-＃小標：炊米堡系列
-培根起司
-Bacon & Cheese
+蔬菜
+Vegetables
+$80
+＃備註：全素 Pure Vegetarian
+鮪魚
+Tuna
+$80
+＃備註：
+燻雞
+Smoked Chicken
+$90
+＃備註：
+義式里肌豬
+Italian Pork Loin
+$90
+＃備註：
+烤腿排
+Quarter BBQ
+$95
+＃備註：
+植物肉排
+Vegetarian Meat
+$90
+＃備註：全素 Pure Vegetarian
+＃小標：活力口袋歐姆堡
+起司
+Cheese
 $70
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+蔬菜
+Vegetables
+$75
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+培根
+Bacon
+$80
 ＃備註：
+鮪魚
+Tuna
+$80
+＃備註：
+＃小標：義式磚壓三明治
 火腿起司
 Ham & Cheese
-$65
+$70
 ＃備註：
-豬肉起司
-Pork & Cheese
+青醬玉米
+Corn With Pesto
+$70
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+培根起司蛋
+Bacon, Egg & Cheese
+$75
+＃備註：
+鮪魚玉米
+Tuna & Corn
 $75
 ＃備註：
 墨西哥辣椒豬肉
 Jalapeño Pork
-$90
-＃備註：
-薑汁燒肉
-Ginger Roasted Pork
-$95
+$85
 ＃備註：
 墨西哥辣椒牛肉
 Jalapeño Beef
-$99
+$95
 ＃備註：
-法式紅酒牛肉
-Beef Bourguignon
-$99
+薑汁燒肉
+Ginger Roasted Pork
+$90
+＃備註：
+植物肉排
+New
+Vegetarian Meat
+$75
+＃備註：奶素Lacto Vegetarian
+＃小標：瑪芬堡
+豬肉起司
+Pork & Cheese
+$70
+＃備註：
+豬肉瑪芬堡加蛋
+Pork, Egg & Cheese
+$80
+＃備註：
+植物肉排
+Vegetarian Meat
+$80
+＃備註：奶素Lacto Vegetarian
+＃小標：經典花生蛋堡
+起司
+Cheese
+$65
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+火腿起司
+Ham & Cheese
+$70
+＃備註：
+培根起司
+Bacon & Cheese
+$75
+＃備註：
+＃小標：鬆餅堡
+寶寶蛋鬆餅堡
+Double Cheese & Egg
+$75
+＃備註：
+培根蛋鬆餅堡
+Bacon, Egg & Cheese
+$80
+＃備註：
+豬肉蛋鬆餅堡
+Pork, Egg & Cheese
+$90
 ＃備註：
 ＃小標：漢堡
 墨西哥辣椒豬肉堡
 Jalapeño Pork
-$85
-＃備註：
-日式燒肉堡
-Japanese Roasted Pork
 $90
 ＃備註：
-墨西哥辣椒牛肉堡
+日式燒肉
+Japanese Roasted Pork
+$95
+＃備註：
+起司雞腿堡
+Cheese Chicken
+$95
+＃備註：
+墨西哥辣椒牛肉
 Jalapeño Beef
-$95
+$100
 ＃備註：
-法式紅酒牛肉堡
-Beef Bourguignon
-$95
-＃備註：
-雙層起司雞腿堡
-Double Cheese Chicken
-$95
-＃備註：
-＃小標：口袋歐姆蛋
-起司歐姆蛋
-Cheese
-$65
-＃備註：蛋奶素
-培根歐姆蛋
-Bacon
-$75
-＃備註：
-鮪魚歐姆蛋
-Tuna
-$75
-＃備註：
-蔬菜歐姆蛋
-Vegetables
-$70
-＃備註：蛋奶素
-＃小標：鬆餅堡
-寶寶蛋鬆餅堡
-Double Cheese & Egg
+＃小標：炊米堡
+火腿起司
+Ham & Cheese
 $70
 ＃備註：
-培根蛋鬆餅堡
-Bacon, Egg & Cheese
+培根起司
+Bacon & Cheese
 $75
 ＃備註：
-豬肉蛋鬆餅堡
-Pork, Egg & Cheese
+豬肉起司
+Pork & Cheese
+$80
+＃備註：
+墨西哥辣椒豬肉起司
+Jalapeño Pork & Cheese
+$95
+＃備註：
+薑汁燒肉
+Ginger Roasted Pork & Cheese
+$100
+＃備註：
+植物肉排
+Vegetarian Meat
 $85
+＃備註：全素 Pure Vegetarian
+＃小標：炊米堡系列
+墨西哥辣椒牛肉起司
+Jalapeño Beef & Cheese
+$105
+＃備註：
+＃小標：香甜抹醬系列
+貝果佐甜醬（草莓 / 藍莓 / 蜂蜜 / 榛果可可 / 脆粒花生 ）
+Bagel（Strawberry / Blueberry / Honey / Hazelnut / Peanut Butter ）
+$65
+＃備註：全素 Pure Vegetarian
+甜磚壓（草莓 / 藍莓 / 蜂蜜 / 榛果可可 / 脆粒花生 ）
+Wrapanini（Strawberry / Blueberry / Honey / Hazelnut / Peanut Butter ）
+$60
+＃備註：
+＃小標：香甜抹醬系列 多一份
+多一份甜醬
+Add Jam
+$5
+＃備註：（草莓Strawberry / 藍莓Blueberry / 蜂蜜 Honey / 榛果可可Hazelnut / 脆粒花生Peanut Butte ）
+多一份脆粒花生
+Add Peanut Butter
+$10
+＃備註：
+多一份麻糬
+Add Mochi
+$15
 ＃備註：
 ．限定門市販售，販售時間、數量依門市實際供應為準。
 ．刊載之商品僅供參考，商品以實品為準。
@@ -1056,7 +772,7 @@ $85
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -1066,32 +782,35 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 2 項產品
-＃小標：軟歐貝果
+總共有 5 項產品
+＃小標：
 原味
-Plain
-$ $50
-＃備註：(全素)
-紅麴蔓越莓
-Red Yeast Rice with Cranberry
-$ $50
-＃備註：(全素)
+Plain Bagel
+$
+$55
+＃備註：全素 Pure Vegetarian
+起司知心雙色乳酪
+Double Cheese Bagel
+$
+$75
+＃備註：奶素Lacto Vegetarian
 藍莓
 Blueberry
-$ $55
-＃備註：(全素)
-＃小標：藏心貝果
-起司知心雙色乳酪
-Double Cheese
-$ $70
-＃備註：(奶素)
+$
+$60
+＃備註：全素 Pure Vegetarian
+紅麴蔓越莓
+Red Yeast Rice with Cranberry
+$
+$55
+＃備註：全素 Pure Vegetarian
 黑可可知心
-Double Chocolate
-$ $65
-＃備註：(全素)
-．刊載之商品僅供參考，商品以實品為準。
+Double Chocolate Bagel
+$
+$70
+＃備註：全素 Pure Vegetarian
+．刊載之商品僅供參考，實際商品販售以各門市為主。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
 === https://www.louisacoffee.co/products_list/6
 路易莎咖啡 LOUISA COFFEE
@@ -1099,7 +818,7 @@ $ $65
 Home
 商品介紹
 商品專區
-濾掛 / 浸泡咖啡系列
+濾掛 / 浸泡式咖啡系列
 精品咖啡
 經典義式咖啡
 嚴選在地小農牧場系列
@@ -1109,164 +828,168 @@ Home
 軟歐藏心貝果
 糕點
 會議型糕點
-La Merenda食光點心
 商品
-總共有 27 項產品
-伯爵柚香波士頓派
-Earl Grapefruit Boston Pie
-$80/單片
+總共有 32 項產品
+青檸塔
+Lime Tart
+$60/單個
+$110/兩個
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+提拉米蘇
+Tiramisu
+$100/單個
+$265/盒
+＃備註：葷Non-vegetarian (含酒與豬明膠contains alcohol and pork gelatin)
+原味法式布蕾
+Brulee
+$
+$65
 ＃備註：蛋奶素
-肉桂捲
-cinnamon roll
-$$65/單個
-＃備註：
-生酮乳酪捲
-Keto Cheese Rolls
+檸檬糖霜溫蛋糕
+Lemon Frosting Cake
+$
+$80/單個
+＃備註：蛋奶素
+法式頂級輕乳酪焦糖布丁
+$
 $75/單片
-＃備註：蛋奶素
-生酮伯爵茶乳酪捲
-Keto Earl Grey Cheese Rolls
-$75/單片
-＃備註：蛋奶素
-輕乳酪焦糖布丁蛋糕
-$70/單片
-＃備註：蛋奶素
-岩燒黃金乳酪派
-Cream Cheese Pie
-$70/單片
-＃備註：蛋奶素
-深黑巧克脆皮泡芙
-Chocolate Puff with Chocolate Cream
-$55/單顆
-＃備註：蛋奶素
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+經典起司
+Classic Cheesecake
+$
+$60/單片
+＃備註：葷Non-vegetarian (含豬明膠Pork gelatin)
 草莓脆皮泡芙
 Strawberry Puff
-$50/單顆
+$
+$55/單顆
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+黑森林波士頓派
+Black Forest Boston Pie
+$
+$90/單片 (限定門市販售)
+＃備註：蛋奶素 Ovo-Lacto Vegetarian (產品內可能含有籽，請小心食用)
+白蘭地生巧克力
+Brandy Chocolate Cake
+$
+$85/單片
+＃備註：葷Non-vegetarian (含酒與contains alcoho)
+柚香巧克力
+Chocolate Cake with Pomelo Cream
+$
+$65/單片
+＃備註：葷Non-vegetarian (含豬明膠contains pork gelatin)
+三杯杏鮑菇鹹派
+Quiche
+$
+$80/單個
+＃備註：葷Non-vegetarian
+瑪德蓮
+Madeleine
+$40 / 原味
+$50/ 伯爵茶
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+岩燒黃金乳酪派
+Cream Cheese Pie
+$
+$75/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+厚黑巧克力
+Chocolate Mousse Cake
+$
+$85/單片
+＃備註：葷Non-vegetarian (含豬明膠Pork gelatin) 產品內可能含有籽，請小心食用
+厚黑芝麻輕乳酪慕斯
+Black Sesame & Mascarpone Mousse Cake
+$
+$75/單片
+＃備註：葷Non-vegetarian (含豬明膠contains pork gelatin)
+生酮乳酪捲
+Keto Cheese Rolls
+$
+$80/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+慢熟乳酪蛋糕
+Cheese Cake
+$
+$90/單個
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+生銅提拉米蘇
+Keto Tiramisu
+$
+$80/單片 (限定門市販售)
+＃備註：葷Non-vegetarian (含酒與豬明膠contains alcohol and pork gelatin)
+焦糖蘋果派
+Caramel Apple Pie
+$
+$100/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+深黑巧克脆皮泡芙
+Chocolate Puff with Chocolate Cream
+$
+$60/單顆
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+肉桂捲
+cinnamon roll
+$
+$70/單個
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+伯爵柚香波士頓派
+Earl Grapefruit Boston Pie
+$
+$85/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+培根蔬食鹹派
+Bacon & Vegetable Quiche
+$
+$80/單片
+＃備註：
+香蕉核桃旅人蛋糕
+Banana& Walnut Pound Cake
+$
+$50/單片
 ＃備註：蛋奶素
 愛情靈藥
 Brownie
-$50/單個
-＃備註：葷(含酒)
-New
-橙酒優格蛋糕
 $
-$65/單個
-＃備註：葷(含酒與豬明膠)
-New
-草莓乳酪慕斯蛋糕
+$55/單個
+＃備註：葷Non-vegetarian (含酒contains alcohol)
+美式經典風味軟餅乾
+Fudge Cookies
 $
-$80/單個
-＃備註：葷(含豬明膠)
+$35/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+生酮伯爵茶乳酪捲
+Keto Earl Grey Cheese Rolls
+$
+$80/單片
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
 New
 抹茶達克瓦茲
 $
-$70/單個
-＃備註：葷(含豬明膠)
-黑森林波士頓派
-Black Forest Boston Pie
-$85/單片 (限定門市販售)
-＃備註：蛋奶素(產品內可能含有籽，請小心食用)
-白蘭地生巧克力蛋糕
-Brandy Chocolate Cake
-$80/單片
-＃備註：葷(含酒)
-慢熟乳酪
-Cheese Cake
+$75/單個
+＃備註：葷Non-vegetarian (含明膠containspork gelatin)
+New
+草莓乳酪慕斯蛋糕
+Strawberry Cheese Mousse
+$
 $85/單個
-＃備註：蛋奶素
-厚黑芝麻輕乳酪慕斯蛋糕
-Black Sesame & Mascarpone Mousse Cake
-$70/單片
-＃備註：葷(含豬明膠)
-厚黑巧克力慕斯蛋糕
-Chocolate Mousse Cake
+＃備註：葷Non-vegetarian (含豬明膠contains pork gelatin)
+New
+泰奶麻糬巴斯克
+Thai Milk Tea Mochi Basque Cheese cake
+$
 $80/單片
-＃備註：葷(含豬明膠)產品內可能含有籽，請小心食用
-柚香巧克力日常蛋糕
-Chocolate Cake with Pomelo Cream
-$60/單片
-＃備註：葷(含豬明膠)
-香蕉核桃旅人蛋糕
-Banana& Walnut Pound Cake
-$45/單片
-＃備註：蛋奶素
-旅人常溫蛋糕系列-瑪德蓮
-Madeleine
-$35 / 原味
-$45 / 伯爵茶
-＃備註：蛋奶素
-經典起司蛋糕
-Classic Cheesecake
-$$55/單片
-＃備註：葷(含牛明膠)
-檸檬糖霜溫蛋糕
-Lemon Frosting Cake
-$75/單個
-＃備註：蛋奶素
-焦糖蘋果派
-Caramel Apple Pie
-$95/單片
-＃備註：蛋奶素
-提拉米蘇
-Tiramisu
-$95/單個
-$250/盒
-＃備註：葷(含酒與豬明膠)
-法式鹹派
-Quiche
-$培根蔬食／三杯杏鮑菇
-$75/單個
-＃備註：葷
-青檸塔
-Lime Tart
-$55/單個
-$100/兩個
-＃備註：蛋奶素
-法式布蕾(原味)
-Brulee
-$60
-＃備註：蛋奶素
-．刊載之商品僅供參考，商品以實品為準。
-．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。
-=== https://www.louisacoffee.co/products_list/20
-路易莎咖啡 LOUISA COFFEE
-La Merenda食光點心
-Home
-商品介紹
-商品專區
-濾掛 / 浸泡咖啡系列
-精品咖啡
-經典義式咖啡
-嚴選在地小農牧場系列
-茶與其他飲品
-輕食生活新食感
-輕食
-軟歐藏心貝果
-糕點
-會議型糕點
-La Merenda食光點心
-商品
-總共有 5 項產品
-＃小標：
+＃備註：葷Non-vegetarian
 核桃酥
+Chinese Walnut Cookies
 $
-$55/單盒
-＃備註：蛋奶素
-伯爵紅糖
-$
-$55/單盒
-＃備註：蛋奶素
-台茶18號紅玉杏仁
-$
-$55/單盒
-＃備註：奶素
-黑糖吐司磚
-$
-$50/單盒
-＃備註：蛋奶素
+$60/單包
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
 可可海鹽
+Cocoa & Sea Salt
 $
-$60/單盒
-＃備註：奶素
-．刊載之商品僅供參考，實際商品販售以各門市為主。
+$65/單包
+＃備註：蛋奶素 Ovo-Lacto Vegetarian
+．刊載之商品僅供參考，商品以實品為準。
 ．網頁品項以台灣為主，其他國家會依當地做調整，欲了解請洽該地區路易莎門市。

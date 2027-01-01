@@ -127,12 +127,12 @@ def run_watched(mod, today, notes):
 
 
 def read_chain(chain):
-    """A chain with one menu page has URL; one with a page per category has URLS (fetched one at a time)."""
-    if hasattr(chain, "URLS"):
-        raws = {}
-        for n, url in enumerate(chain.URLS):
-            if n:
-                time.sleep(1.5)
+    """A chain with one menu page has URL; one with a page per category also has categories(), which reads from the page
+    at URL which ones there are today (they are fetched one at a time)."""
+    if hasattr(chain, "categories"):
+        raws = {chain.URL: fetch(chain.URL)}
+        for url, _ in chain.categories(raws[chain.URL]):
+            time.sleep(1.5)
             raws[url] = fetch(url)
         return chain.parse(raws)
     return chain.parse(fetch(chain.URL))
