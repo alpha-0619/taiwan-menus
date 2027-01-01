@@ -74,6 +74,7 @@ hao-ji-dan-zai-noodles | 紹興醉雞
 jin-din-rou-taipei | 紹興醉雞:小 | 小份
 xiao-e-mei | 紹興醉雞
 @kind 麻婆豆腐
+hao-ji-dan-zai-noodles | 麻婆豆腐
 xiao-e-mei | 麻婆豆腐
 jin-din-rou-taipei | 麻婆豆腐
 wan-zhen-lou-taipei | 豆腐類»麻婆豆腐
@@ -86,7 +87,7 @@ xiao-e-mei | 客家小炒
 wan-zhen-lou-taipei | 客家小炒
 @kind 鳳梨蝦球
 jiabon-taiwanese-table | 鳳梨蝦球:小 | 小份
-hao-ji-dan-zai-noodles | 水果蝦球（鳳梨）
+hao-ji-dan-zai-noodles | 鳳梨蝦球
 jin-din-rou-taipei | 鳳梨蝦球
 xiao-e-mei | 鳳梨蝦仁 | 蝦仁
 wan-zhen-lou-taipei | 鳳梨蝦球
@@ -143,7 +144,7 @@ amei-restaurant-tainan | 紅燒豬腳:小 | 紅燒，小份，可能要先訂
 liang-xi-hao | 燙青菜
 gang-yuan-beef-noodles-zhonghua | 燙青菜
 mr-goose-hualien | 燙A菜:小 | 小份
-hao-ji-dan-zai-noodles | A菜 | A 菜，沒寫燙或炒
+hao-ji-dan-zai-noodles | 燙A菜 | 燙
 @kind 皮蛋豆腐
 gang-yuan-beef-noodles-zhonghua | 皮蛋豆腐
 mr-goose-hualien | 皮蛋豆腐
